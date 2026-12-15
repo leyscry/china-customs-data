@@ -1,0 +1,99 @@
+Date of data,Commodity code,Commodity,US dollar
+202606,01,Live animals,35727273
+202606,02,Meat and edible meat offal,213372484
+202606,03,"Fish and crustaceans, molluscs and other aquatic invertebrates",1016341080
+202606,04,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",80362086
+202606,05,"roducts of animal origin,not elsewhere specified or included",185868064
+202606,06,"Live trees and other plants; bulbs, roots and the like; cut flowers and ornamental foliage",55778225
+202606,07,Edible vegetables and certain roots and tubers,874417459
+202606,08,Edible fruit and nuts; peel of citrus fruit or melons,562220970
+202606,09,"Coffee, tea, maté and spices",296650504
+202606,10,Cereals,91085259
+202606,11,Products of the milling industry;malt;starches; inulin; wheat gluten,99118339
+202606,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit; industrial or medicinal plants; straw and fodder",314580297
+202606,13,"Lac; gums, resins and other vegetable saps and extracts",182571343
+202606,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,29309196
+202606,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",798395742
+202606,16,"Preparations of meat, of fish, crustaceans, molluscs or other aquatic invertebrates, or of insects",983887468
+202606,17,Sugars and sugar confectionery,335695602
+202606,18,Cocoa and cocoa preparations,45635401
+202606,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",307290678
+202606,20,"Preparations of vegetables, fruit, nuts or other parts of plants",724113249
+202606,21,Miscellaneous edible preparations,670048959
+202606,22,"Beverages, spirits and vinegar",376397274
+202606,23,Residues and waste from the food industries; prepared animal fodder,465321558
+202606,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",750879406
+202606,25,"Salt; sulphur; earths and stone;plastering materials, lime and cement",411114562
+202606,26,"Ores, slag and ash",312864183
+202606,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",5655252223
+202606,28,"Inorganic chemicals; organic or inorganic compounds of precious metals, of rare-earth metals, of radioactive elements or of isotopes",3056850322
+202606,29,Organic chemicals,9982507128
+202606,30,Pharmaceutical products,1441552282
+202606,31,Fertilisers,602280026
+202606,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes,",1112926222
+202606,33,"Essential oils and resinoids; perfumery,",1039971408
+202606,34,"Soap, organic surfaceactive agents, washing preparations,artificial waxes, prepared waxes, polishing or scouring preparations, candles and similar articles, modelling pastes, “dental waxes” and dental preparations with a basis of plaster",1114594938
+202606,35,Albuminoidal substances; modified starches;,582564478
+202606,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,66487410
+202606,37,Photographic or cinematographic goods,163036718
+202606,38,Miscellaneous chemical products,3526636495
+202606,39,Plastics and articles thereof,16370071389
+202606,40,Rubber and articles thereof,3896951791
+202606,41,Raw hides and skins (other than furskins) and leather,111160444
+202606,42,"Articles of leather; saddlery and harness;travel goods, handbags and similar containers;  articles of animal gut (other than silkworm gut)",3283559311
+202606,43,Furskins and artificial fur; manufactures thereof,61751508
+202606,44,Wood and articles of wood; wood charcoal,1555501723
+202606,45,Cork and articles of cork,5541861
+202606,46,"Manufactures of straw, of esparto or of other plaiting materials; basketware and wickerwork",100143792
+202606,47,Pulp of wood or of other fibrous cellulosic material;recovered (waste and scrap) paper or paperboard,29222732
+202606,48,"aper and paperboard; articles of paper pulp, of paper or of paperboard",2952091122
+202606,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",458730229
+202606,50,ilk,70066106
+202606,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",187533689
+202606,52,Cotton,958204001
+202606,53,Other vegetable textile fibres;paper yarn and woven fabrics of paper yarn,77464720
+202606,54,Man-made filaments; strip and the like of man-made textile materials,2688920739
+202606,55,Man-made staple fibres,1351945509
+202606,56,"Wadding, felt and nonwovens; special yarns; twine, cordage, ropes and cables and articles thereof",869245070
+202606,57,Carpets and other textile floor coverings,406146576
+202606,58,Special woven fabrics; tufted textile fabrics; lace; tapestries; trimmings; embroidery,636984968
+202606,59,"Impregnated, coated, covered or laminated textile fabrics; textile articles of a kind suitable for industrial use",993845804
+202606,60,Knitted or crocheted fabrics,2498963941
+202606,61,"Articles of apparel and clothing accessories, knitted or crocheted",8501457899
+202606,62,"Men's or boys' overcoats, car-coats, capes, cloaks, anoraks (including ski-jackets), wind-cheaters, wind-jackets and similar articles, other than those of heading 62.03.",6539677436
+202606,63,Other made up textile articles; sets;worn clothing and worn textile articles; rags,3171972538
+202606,64,"Footwear, gaiters and the like; parts of such articles",4500415241
+202606,65,Headgear and parts thereof,591348530
+202606,66,"Umbrellas, sun umbrellas, walkingsticks, seatsticks,whips, ridingcrops and parts thereof",261331865
+202606,67,Prepared feathers and down and articles made of feathers or of down; artificial flowers; articles of human hair,884605946
+202606,68,"Articles of stone, plaster, cement, asbestos, mica or similar materials",662024743
+202606,69,Geramic products,1106003148
+202606,70,Glass and glassware,1633934408
+202606,71,"Natural or cultured pearls, precious or semiprecious stones,precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",5905319949
+202606,72,Iron and steel,7279951638
+202606,73,Articles of iron or steel,10176532256
+202606,74,Copper and articles thereof,2347502602
+202606,75,Nickel and articles thereof,144834036
+202606,76,Aluminium and articles thereof,5204109855
+202606,78,Lead and articles thereof,16485683
+202606,79,Zinc and articles thereof,34819625
+202606,80,Tin and articles thereof,87501230
+202606,81,Other base metals; cermets; articles thereof,598290865
+202606,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof of base metal",2739296489
+202606,83,Miscellaneous articles of base metal,2654079260
+202606,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",67108639740
+202606,85,"Electrical machinery and equipment and parts thereof;sound recorders and reproducers,television image and sound recorders and reproducers, and parts and accessories of such articles",119405315151
+202606,86,"Railway or tramway locomotives, rollingstock and parts thereof;railway or tramway track fixtures and fittings and parts thereof; mechanical (including electromechanical) traffic signalling equipment of all kinds",1692737900
+202606,87,"Vehicles other than railway or tramway rollingstock, and parts and accessories thereof",29993632582
+202606,88,"Aircraft, spacecraft, and parts thereof",1097906320
+202606,89,"Ships, boats and floating structures",6438694785
+202606,90,"Optical, photographic,cinematographic, measuring, checking,precision, medical or surgical instruments and apparatus; parts and accessories thereof",8156367047
+202606,91,Clocks and watches and parts thereof,484321340
+202606,92,Musical instruments; parts and accessories of such articles,193362665
+202606,93,Arms and ammunition; parts and accessories thereof,25414700
+202606,94,"Furniture; bedding, mattresses, mattress supports,cushions and similar stuffed furnishings; luminaires and lighting  fittings, not elsewhere specified or included; illuminated signs, illuminated nameplates and the like; prefabricated buildings",11308261722
+202606,95,"Toys, games and sports requisites;parts and accessories thereof",7789361377
+202606,96,Miscellaneous manufactured articles,2806827915
+202606,97,"Works of art, collectors' pieces and antiques",48551215
+202606,98,Commodities not classified accroding to kind,11613042053
+202606,99,Articles of B2B cross-border e-commerce in simplified customs procedures,388874339
