@@ -1,0 +1,99 @@
+Date of data,Commodity code,Commodity,US dollar
+202509,01,Live animals,40944651
+202509,02,Meat and edible meat offal,153535562
+202509,03,"Fish and crustaceans, molluscs and other aquatic invertebrates",894554208
+202509,04,"Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included",87280822
+202509,05,"roducts of animal origin,not elsewhere specified or included",168463885
+202509,06,"Live trees and other plants; bulbs, roots and the like; cut flowers and ornamental foliage",55281102
+202509,07,Edible vegetables and certain roots and tubers,928375664
+202509,08,Edible fruit and nuts; peel of citrus fruit or melons,673483445
+202509,09,"Coffee, tea, maté and spices",279273202
+202509,10,Cereals,98616058
+202509,11,Products of the milling industry;malt;starches; inulin; wheat gluten,107102284
+202509,12,"Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit; industrial or medicinal plants; straw and fodder",258069797
+202509,13,"Lac; gums, resins and other vegetable saps and extracts",163932685
+202509,14,Vegetable plaiting materials; vegetable products not elsewhere specified or included,28759965
+202509,15,"Animal, vegetable or microbial fats and oils and their cleavage products; prepared edible fats; animal or vegetable waxes",406810530
+202509,16,"Preparations of meat, of fish, crustaceans, molluscs or other aquatic invertebrates, or of insects",915313500
+202509,17,Sugars and sugar confectionery,282958102
+202509,18,Cocoa and cocoa preparations,78030815
+202509,19,"Preparations of cereals, flour, starch or milk; pastrycooks' products",286713430
+202509,20,"Preparations of vegetables, fruit, nuts or other parts of plants",701757911
+202509,21,Miscellaneous edible preparations,555913928
+202509,22,"Beverages, spirits and vinegar",315261061
+202509,23,Residues and waste from the food industries; prepared animal fodder,290820684
+202509,24,"Tobacco and manufactured tobacco substitutes; products, whether or not containing nicotine, intended for inhalation without combustion; other nicotine containing products intended for the intake of nicotine into the human body",729139866
+202509,25,"Salt; sulphur; earths and stone;plastering materials, lime and cement",285608575
+202509,26,"Ores, slag and ash",230619168
+202509,27,"Mineral fuels, mineral oils and products of their distillation; bituminous substances; mineral waxes",4281365508
+202509,28,"Inorganic chemicals; organic or inorganic compounds of precious metals, of rare-earth metals, of radioactive elements or of isotopes",2173507803
+202509,29,Organic chemicals,7082992852
+202509,30,Pharmaceutical products,1368735219
+202509,31,Fertilisers,1833548537
+202509,32,"Tanning or dyeing extracts; tannins and their derivatives; dyes,",839601147
+202509,33,"Essential oils and resinoids; perfumery,",804273061
+202509,34,"Soap, organic surfaceactive agents, washing preparations,artificial waxes, prepared waxes, polishing or scouring preparations, candles and similar articles, modelling pastes, “dental waxes” and dental preparations with a basis of plaster",769128581
+202509,35,Albuminoidal substances; modified starches;,444687819
+202509,36,Explosives; pyrotechnic products; matches; pyrophoric alloys; certain combustible preparations,66685450
+202509,37,Photographic or cinematographic goods,123914824
+202509,38,Miscellaneous chemical products,2627680322
+202509,39,Plastics and articles thereof,11308215617
+202509,40,Rubber and articles thereof,2964934478
+202509,41,Raw hides and skins (other than furskins) and leather,95300297
+202509,42,"Articles of leather; saddlery and harness;travel goods, handbags and similar containers;  articles of animal gut (other than silkworm gut)",2359420865
+202509,43,Furskins and artificial fur; manufactures thereof,67025781
+202509,44,Wood and articles of wood; wood charcoal,1334747188
+202509,45,Cork and articles of cork,3831434
+202509,46,"Manufactures of straw, of esparto or of other plaiting materials; basketware and wickerwork",84080347
+202509,47,Pulp of wood or of other fibrous cellulosic material;recovered (waste and scrap) paper or paperboard,22607872
+202509,48,"aper and paperboard; articles of paper pulp, of paper or of paperboard",2369516518
+202509,49,"Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans",335562559
+202509,50,ilk,71327283
+202509,51,"Wool, fine or coarse animal hair; horsehair yarn and woven fabric",142028940
+202509,52,Cotton,941524970
+202509,53,Other vegetable textile fibres;paper yarn and woven fabrics of paper yarn,210368644
+202509,54,Man-made filaments; strip and the like of man-made textile materials,2429997028
+202509,55,Man-made staple fibres,1163687188
+202509,56,"Wadding, felt and nonwovens; special yarns; twine, cordage, ropes and cables and articles thereof",676808412
+202509,57,Carpets and other textile floor coverings,358509930
+202509,58,Special woven fabrics; tufted textile fabrics; lace; tapestries; trimmings; embroidery,508176819
+202509,59,"Impregnated, coated, covered or laminated textile fabrics; textile articles of a kind suitable for industrial use",811192117
+202509,60,Knitted or crocheted fabrics,2135589921
+202509,61,"Articles of apparel and clothing accessories, knitted or crocheted",7104890766
+202509,62,"Men's or boys' overcoats, car-coats, capes, cloaks, anoraks (including ski-jackets), wind-cheaters, wind-jackets and similar articles, other than those of heading 62.03.",4872774566
+202509,63,Other made up textile articles; sets;worn clothing and worn textile articles; rags,2849320442
+202509,64,"Footwear, gaiters and the like; parts of such articles",3280286053
+202509,65,Headgear and parts thereof,461793248
+202509,66,"Umbrellas, sun umbrellas, walkingsticks, seatsticks,whips, ridingcrops and parts thereof",180977297
+202509,67,Prepared feathers and down and articles made of feathers or of down; artificial flowers; articles of human hair,657090978
+202509,68,"Articles of stone, plaster, cement, asbestos, mica or similar materials",777864502
+202509,69,Geramic products,1473691653
+202509,70,Glass and glassware,1934521498
+202509,71,"Natural or cultured pearls, precious or semiprecious stones,precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin",4217442863
+202509,72,Iron and steel,6297929360
+202509,73,Articles of iron or steel,8900843849
+202509,74,Copper and articles thereof,1146718751
+202509,75,Nickel and articles thereof,293569073
+202509,76,Aluminium and articles thereof,3365764396
+202509,78,Lead and articles thereof,10172144
+202509,79,Zinc and articles thereof,23891676
+202509,80,Tin and articles thereof,69141721
+202509,81,Other base metals; cermets; articles thereof,383837395
+202509,82,"Tools, implements, cutlery, spoons and forks, of base metal; parts thereof of base metal",1946971613
+202509,83,Miscellaneous articles of base metal,1962974567
+202509,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",50694584001
+202509,85,"Electrical machinery and equipment and parts thereof;sound recorders and reproducers,television image and sound recorders and reproducers, and parts and accessories of such articles",95624279060
+202509,86,"Railway or tramway locomotives, rollingstock and parts thereof;railway or tramway track fixtures and fittings and parts thereof; mechanical (including electromechanical) traffic signalling equipment of all kinds",1562317592
+202509,87,"Vehicles other than railway or tramway rollingstock, and parts and accessories thereof",21563846070
+202509,88,"Aircraft, spacecraft, and parts thereof",635484600
+202509,89,"Ships, boats and floating structures",9065674954
+202509,90,"Optical, photographic,cinematographic, measuring, checking,precision, medical or surgical instruments and apparatus; parts and accessories thereof",6636916179
+202509,91,Clocks and watches and parts thereof,463436501
+202509,92,Musical instruments; parts and accessories of such articles,183320026
+202509,93,Arms and ammunition; parts and accessories thereof,17120484
+202509,94,"Furniture; bedding, mattresses, mattress supports,cushions and similar stuffed furnishings; luminaires and lighting  fittings, not elsewhere specified or included; illuminated signs, illuminated nameplates and the like; prefabricated buildings",8834131644
+202509,95,"Toys, games and sports requisites;parts and accessories thereof",6707574341
+202509,96,Miscellaneous manufactured articles,2245893930
+202509,97,"Works of art, collectors' pieces and antiques",55989218
+202509,98,Commodities not classified accroding to kind,9486715046
+202509,99,Articles of B2B cross-border e-commerce in simplified customs procedures,331867708
