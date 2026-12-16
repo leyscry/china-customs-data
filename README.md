@@ -60,6 +60,25 @@ Date of data, Trading partner code, Trading partner, Commodity code, Commodity, 
 - 金额单位为元 / 美元，已去掉千分位逗号（整数）
 - `Quantity` / `Supplementary Quantity`：第一/第二计量单位下的数量
 
+## 数据质量说明
+
+2026-12-17 之前落盘的文件里，有一类**错列行**：原站导出的 CSV 中，商品名本身带逗号
+（`Coffee, tea, maté and spices`）、导出时又没加引号，于是一行被拆成多列、金额右移。
+按列名读（`pandas.read_csv`、`csv.DictReader`）会静默漏算——HS6 单月因此少 1.08%，
+HS8 更严重。所有受影响文件已在 2026-12-17 统一修复，抓取链路也改为落盘前就修，新文件不会再出现。
+
+排查方式（自己核对用）：
+
+```python
+import pandas as pd
+df = pd.read_csv("hs6-imp-rmb/hs6-imp-rmb_202506.csv")
+assert df.notna().all(axis=None)          # 有错列行时这里会挂
+print(df["Renminbi Yuan"].sum() / 1e8)    # 与 hs2-imp-rmb 同月合计应完全相等
+```
+
+一致性：`world-hs2-*`（伙伴 × 章）按伙伴加总 = `hs2-*`（按章）同一月份合计，
+142 个月（2015-01→2026-10）逐月核对，差 0.00%。
+
 ## 派生表（`_derived/`）
 
 | 文件 | 内容 |
