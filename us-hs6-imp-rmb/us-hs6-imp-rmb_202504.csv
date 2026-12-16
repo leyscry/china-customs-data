@@ -97,7 +97,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,120923,Fescue seeds,10864583
 202504,502,United States,120924,Kentucky blue grass (Poa pratensis L.) seeds,11982182
 202504,502,United States,120925,"Rye grass (Lolium multiflorum Lam., Lolium perenne L.) seeds",6355680
-202504,502,"United States,120929,Seeds of forage plants for sowing (excluding of cereals and of sugar beet, alfalfa, clover Trifolium spp.""",fescue,"Kentucky blue grass ""Poa pratensis L."" and ryegrass ""Lolium multiflorum lam. and Lolium perenne L."")""",1225783
+202504,502,United States,120929,"Seeds of forage plants for sowing (excluding of cereals and of sugar beet, alfalfa, clover Trifolium spp."",fescue,Kentucky blue grass ""Poa pratensis L."" and ryegrass ""Lolium multiflorum lam. and Lolium perenne L."")""",1225783
 202504,502,United States,120930,Seeds of herbaceous plants cultivated principally for their flowers,279730
 202504,502,United States,120991,Vegetable seeds,17608238
 202504,502,United States,120999,"Seeds, fruits and spores, for sowing (excluding leguminous vegetables and sweetcorn, coffee, tea, maté and spices, cereals, oil seeds and oleaginous fruits, beets, forage plants, vegetable seeds, and seeds of herbaceous plants cultivated mainly for flowers or used primarily in perfumery, medicaments or for insecticidal, fungicidal or similar purposes)",20170983
@@ -128,7 +128,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,151311,Crude coconut oil,32370
 202504,502,United States,151319,Other coconut oil and its fractions,10902
 202504,502,United States,151491,Crude oil of Rape or colza,89
-202504,502,"United States,151499,High erucic acid rape or colza oil fixed oil which has an erucic acid content of ≥ 2%"",and mustard oil,and fractions thereof",whether or not refined,"but not chemically modified (excluding crude)""",1830
+202504,502,United States,151499,"High erucic acid rape or colza oil fixed oil which has an erucic acid content of ≥ 2%"",and mustard oil,and fractions thereof,whether or not refined,but not chemically modified (excluding crude)""",1830
 202504,502,United States,151511,Crude linseed oil,7079
 202504,502,United States,151519,"Linseed oil and fractions thereof, whether or not refined, but not chemically modified (excluding crude)",5215
 202504,502,United States,151530,Castor oil and its fractions,150235
@@ -179,8 +179,8 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,200410,"Potatoes, prepared or preserved otherwise than by vinegar or acetic acid, frozen",5457367
 202504,502,United States,200510,"Homogenised vegetables put up for retail sale as infant food or for dietetic purposes, in containers of ≤ 250 g",10149
 202504,502,United States,200520,"Potatoes, prepared or preserved otherwise than by vinegar or acetic acid (excluding frozen)",2919208
-202504,502,"United States,200551,Shelled beans Vigna spp.","Phaseolus spp.""","prepared or preserved otherwise than by vinegar or acetic acid (excluding frozen)""",3668
-202504,502,"United States,200599,Vegetables and mixtures of vegetables, prepared or preserved otherwise than by vinegar, non-frozen (excluding preserved by sugar, homogenised vegetables of subheading 2005.10, and tomatoes, mushrooms, truffles, potatoes, peas Pisum sativum"",beans ""Vigna,Phaseolus"",asparagus,olives","sweetcorn ""Zea Mays var. Saccharata"" and bamboo shoots","unmixed)""",72196
+202504,502,United States,200551,"Shelled beans Vigna spp.,Phaseolus spp."",prepared or preserved otherwise than by vinegar or acetic acid (excluding frozen)""",3668
+202504,502,United States,200599,"Vegetables and mixtures of vegetables, prepared or preserved otherwise than by vinegar, non-frozen (excluding preserved by sugar, homogenised vegetables of subheading 2005.10, and tomatoes, mushrooms, truffles, potatoes, peas Pisum sativum"",beans ""Vigna,Phaseolus"",asparagus,olives,sweetcorn ""Zea Mays var. Saccharata"" and bamboo shoots,unmixed)""",72196
 202504,502,United States,200600,"Vegetables, fruit, nuts, fruitpeel and other parts of plants, preserved by sugar (drained, glacé or crystallised).",1294233
 202504,502,United States,200710,"Homogenised preparations of jams, fruit jellies, marmalades, fruit or nut purée and fruit or nut pastes, obtained by cooking, whether or not containing added sugar or other sweetening matter.",179377
 202504,502,United States,200799,"Jams, jellies, marmalades, purées or pastes of fruit, obtained by cooking, whether or not containing added sugar or other sweetening matter (excluding citrus fruit and homogenised preparations of subheading 2007.10)",146750
@@ -262,7 +262,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,251741,"Marble granules, chippings and powder, whether or not heat-treated",50350
 202504,502,United States,251749,"Granules, chippings and powder, whether or not heat-treated, of travertine, ecaussine, alabaster, basalt, granite, sandstone, porphyry, syenite, lava, gneiss, trachyte and other rocks of heading 2515 and 2516 (excluding marble)",1056
 202504,502,United States,251810,"Dolomite, not calcined or sintered",16181
-202504,502,"United States,251990","Fused magnesia; dead-burned sintered"" magnesia","whether or not containing small quantities of other oxides added before sintering; other magnesium oxide (excluding natural magnesium carbonate ""magnesite"")""",1985567
+202504,502,United States,251990,"Fused magnesia; dead-burned sintered"" magnesia,whether or not containing small quantities of other oxides added before sintering; other magnesium oxide (excluding natural magnesium carbonate ""magnesite"")""",1985567
 202504,502,United States,252010,Gypsum; anhydrite,218437
 202504,502,United States,252020,Plasters,1170309
 202504,502,United States,252100,"Limestone flux; limestone and other calcareous stone, of a kind used for the manufacture of lime or cement",9580
@@ -281,12 +281,12 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,261390,Molybdenum ores and concentrates (excluding roasted),36843198
 202504,502,United States,261400,Titanium ores and concentrates.,11017
 202504,502,United States,261510,Zirconium ores and concentrates,757
-202504,502,"United States,262190,Slag and ash, incl. seaweed ash kelp"" (excluding slag,incl. granulated,from the manufacture of iron or steel",ashes and residues containing arsenic,"metals or metal compounds and those from the incineration of municipal waste)""",1030274
+202504,502,United States,262190,"Slag and ash, incl. seaweed ash kelp"" (excluding slag,incl. granulated,from the manufacture of iron or steel,ashes and residues containing arsenic,metals or metal compounds and those from the incineration of municipal waste)""",1030274
 202504,502,United States,270112,Bituminous coal,64666742
 202504,502,United States,270400,"Coke and semicoke of coal, of lignite or of peat, whether or not  agglomerated; retort carbon.",87918
 202504,502,United States,270730,Xylol (xylenes),1721
 202504,502,United States,270750,Other aromatic hydrocarbon mixtures of which 65% or more by volume (including losses) distils at 250°C by the ISO 3405 method (equivalent to the ASTM D 86 method,947034
-202504,502,"United States,270799,Oils and other products of the distillation of high temperature coal tars; similar products in which the weight of the aromatic constituents exceeds that of the non-aromatic constituents (excluding chemically-defined compounds, benzol benzene"",toluol ""toluene"",xylol ""xylenes"",naphthalene",aromatic hydrocarbon mixtures of subheading 2707.50,"and creosote oils)""",4607016
+202504,502,United States,270799,"Oils and other products of the distillation of high temperature coal tars; similar products in which the weight of the aromatic constituents exceeds that of the non-aromatic constituents (excluding chemically-defined compounds, benzol benzene"",toluol ""toluene"",xylol ""xylenes"",naphthalene,aromatic hydrocarbon mixtures of subheading 2707.50,and creosote oils)""",4607016
 202504,502,United States,270810,Pitch,839
 202504,502,United States,270900,"Petroleum oils and oils obtained from bituminous minerals, crude.",2171678913
 202504,502,United States,271012,Light oils and preparations,204099906
@@ -320,7 +320,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,280920,Phosphoric acid and polyphosphoric acids,169870
 202504,502,United States,281000,Oxides of boron; boric acids.,47623177
 202504,502,United States,281111,Hydrogen fluoride (hydrofluoric acid),492614
-202504,502,"United States,281119,Inorganic acids (excluding hydrogen chloride hydrochloric acid"",chlorosulphuric acid,sulphuric acid,oleum,nitric acid,sulphonitric acids,phosphoric acid",polyphosphoric acids,"boric acids and hydrogen fluoride ""hydrofluoric acid"")""",1948114
+202504,502,United States,281119,"Inorganic acids (excluding hydrogen chloride hydrochloric acid"",chlorosulphuric acid,sulphuric acid,oleum,nitric acid,sulphonitric acids,phosphoric acid,polyphosphoric acids,boric acids and hydrogen fluoride ""hydrofluoric acid"")""",1948114
 202504,502,United States,281121,Carbon dioxide,2874
 202504,502,United States,281122,Silicon dioxide,7189722
 202504,502,United States,281129,"Inorganic oxygen compounds of non-metals (excluding diphosphorus pentaoxide, oxides of boron, carbon dioxide and silicon dioxide)",2456636
@@ -345,7 +345,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,282120,Earth colours,59046
 202504,502,United States,282300,Titanium oxides.,2072363
 202504,502,United States,282410,"Lead monoxide (litharge, massicot)",2629
-202504,502,"United States,282490",Lead oxides (excluding monoxide litharge,"massicot"")""",67256
+202504,502,United States,282490,"Lead oxides (excluding monoxide litharge,massicot"")""",67256
 202504,502,United States,282510,Hydrazine and hydroxylamine and their inorganic salts,8894
 202504,502,United States,282530,Vanadium oxides and hydroxides,1742
 202504,502,United States,282540,Nickel oxides and hydroxides,844
@@ -388,13 +388,13 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,283526,Other phosphates of calcium,348463
 202504,502,United States,283529,"Phosphates (excluding phosphates of monosodium, disodium, potassium, calcium and mercury)",37208
 202504,502,United States,283531,Sodium triphosphate (sodium tripolyphosphate),2245
-202504,502,"United States,283539","Polyphosphates, whether or not chemically defined (excluding sodium triphosphate sodium tripolyphosphate""","and inorganic or organic compounds of mercury whether or not chemically defined)""",2405410
+202504,502,United States,283539,"Polyphosphates, whether or not chemically defined (excluding sodium triphosphate sodium tripolyphosphate"",and inorganic or organic compounds of mercury whether or not chemically defined)""",2405410
 202504,502,United States,283620,Disodium carbonate,45651
 202504,502,United States,283630,Sodium hydrogencarbonate (sodium bicarbonate),386672
 202504,502,United States,283640,Potassium carbonates,32147
 202504,502,United States,283650,Calcium carbonate,92612
 202504,502,United States,283660,Barium carbonate,868
-202504,502,"United States,283699,Carbonates and peroxocarbonates percarbonates""; commercial ammonium carbonate containing ammonium carbamate (excluding disodium carbonate,sodium hydrogencarbonate ""sodium bicarbonate"",potassium carbonates,calcium carbonate,barium carbonate",lithium carbonates,"strontium carbonate and inorganic or organic compounds of mercury)""",3155241
+202504,502,United States,283699,"Carbonates and peroxocarbonates percarbonates""; commercial ammonium carbonate containing ammonium carbamate (excluding disodium carbonate,sodium hydrogencarbonate ""sodium bicarbonate"",potassium carbonates,calcium carbonate,barium carbonate,lithium carbonates,strontium carbonate and inorganic or organic compounds of mercury)""",3155241
 202504,502,United States,283720,Complex cyanides,585029
 202504,502,United States,283911,Sodium metasilicates,1614
 202504,502,United States,283919,"Silicates of sodium, incl. commercial silicates (excluding sodium metasilicates)",109757
@@ -429,7 +429,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,290110,Saturated acyclic hydrocarbons,1602223139
 202504,502,United States,290122,Propene (propylene),118537
 202504,502,United States,290124,"Buta1,3diene and isoprene",96246342
-202504,502,"United States,290129,Hydrocarbons, acyclic, unsaturated (excluding ethylene, propene propylene""","butene ""butylene"" and isomers thereof and Buta-1","3-diene and isoprene)""",92238619
+202504,502,United States,290129,"Hydrocarbons, acyclic, unsaturated (excluding ethylene, propene propylene"",butene ""butylene"" and isomers thereof and Buta-1,3-diene and isoprene)""",92238619
 202504,502,United States,290211,Cyclohexane,9531
 202504,502,United States,290219,"Cyclanes, cyclenes and cycloterpenes (excluding cyclohexane)",8951520
 202504,502,United States,290241,oXylene,533
@@ -440,7 +440,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,290312,Dichloromethane (methylene chloride),125851
 202504,502,United States,290315,"Ethylene dichloride (ISO) (1,2dichloroethane)",39027600
 202504,502,United States,290319,"Saturated chlorinated derivatives of acyclic hydrocarbons (excluding chloromethane [methyl chloride], chloroethane [ethyl chloride], dichloromethane [methylene chloride], chloroform [trichloromethane], carbon tetrachloride and ethylene dichloride [ISO] [1,2 dichloroethane])",4517
-202504,502,"United States,290329","Unsaturated chlorinated derivatives of acyclic hydrocarbons (excluding vinyl chloride chloroethylene""","trichloroethylene and tetrachloroethylene ""perchloroethylene"")""",918115
+202504,502,United States,290329,"Unsaturated chlorinated derivatives of acyclic hydrocarbons (excluding vinyl chloride chloroethylene"",trichloroethylene and tetrachloroethylene ""perchloroethylene"")""",918115
 202504,502,United States,290342,Difluoromethane (HFC-32),1669722
 202504,502,United States,290343,"Fluoromethane (HFC-41), 1,2-difluoroethane (HFC-152) and 1,1-difluoroethane (HFC-152a)",1892657
 202504,502,United States,290345,"1,1,1,2-Tetrafluoroethane (HFC-134a) and 1,1,2,2-tetrafluoroethane (HFC-134)",6743041
@@ -448,27 +448,27 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,290369,Other brominated or iodinated derivatives of acyclic hydrocarbons,4703
 202504,502,United States,290378,Other perhalogenated derivatives,16720
 202504,502,United States,290379,"Halogenated derivatives of acyclic hydrocarbons containing two or more different halogens (excluding perhalogenated, and chlorodifluoromethane, dichlorotrifluoroethanes, dichlorofluoroethanes, chlorodifluoroethanes, dichloropentafluoropropanes, bromochlorodifluoromethane, bromotrifluoromethane and dibromotetrafluoroethanes)",5485
-202504,502,"United States,290389,Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons (excluding 1,2,3,4,5,6-Hexachlorocyclohexane HCH [ISO]"",lindane [ISO,INN]",aldrin [ISO],"chlordane [ISO] and heptachlor [ISO)])""",2945
-202504,502,"United States,290399,Halogenated derivatives of aromatic hydrocarbons (excluding chlorobenzene, o-dichlorobenzene, p-dichlorobenzene, hexachlorobenzene [ISO] and DDT [ISO] clofenotane [INN],1,1",1-trichloro-2,"2-bis[p-chlorophenyl]ethane"")""",12108066
+202504,502,United States,290389,"Halogenated derivatives of cyclanic, cyclenic or cycloterpenic hydrocarbons (excluding 1,2,3,4,5,6-Hexachlorocyclohexane HCH [ISO]"",lindane [ISO,INN],aldrin [ISO],chlordane [ISO] and heptachlor [ISO)])""",2945
+202504,502,United States,290399,"Halogenated derivatives of aromatic hydrocarbons (excluding chlorobenzene, o-dichlorobenzene, p-dichlorobenzene, hexachlorobenzene [ISO] and DDT [ISO] clofenotane [INN],1,1,1-trichloro-2,2-bis[p-chlorophenyl]ethane"")""",12108066
 202504,502,United States,290410,"Derivatives containing only sulpho groups, their salts and ethyl esters",1755887
 202504,502,United States,290420,Derivatives containing only nitro or only nitroso groups,2995
-202504,502,"United States,290499,Sulphonated, nitrated or nitrosated derivatives of hydrocarbons, whether or not halogenated (excl. those containing only sulpho, nitro or nitroso groups, trichloronitromethane chloropicrin""",perfluorooctane sulphonic acid and its salts,"perfluorooctane sulphonyl fluoride and esters of glycerol formed with acid-function compounds)""",76795
+202504,502,United States,290499,"Sulphonated, nitrated or nitrosated derivatives of hydrocarbons, whether or not halogenated (excl. those containing only sulpho, nitro or nitroso groups, trichloronitromethane chloropicrin"",perfluorooctane sulphonic acid and its salts,perfluorooctane sulphonyl fluoride and esters of glycerol formed with acid-function compounds)""",76795
 202504,502,United States,290511,Methanol (methyl alcohol),664810
 202504,502,United States,290512,Propan1ol (propyl alcohol) and propan2ol (isopropyl alcohol),384875
 202504,502,United States,290513,Butan1ol (nbutyl alcohol),8924
 202504,502,United States,290514,Other butanols,208541
 202504,502,United States,290516,Octanol (octyl alcohol) and isomers thereof,12612650
 202504,502,United States,290517,"Dodecan1ol (lauryl alcohol), hexadecan1ol (cetyl alcohol) and octadecan1ol (stearyl alcohol)",387
-202504,502,"United States,290519,Saturated monohydric acyclic alcohols (excluding methanol methyl alcohol"",propan-1-ol ""propyl alcohol"",propan-2-ol ""isopropyl alcohol"",butanols,octanol ""octyl alcohol"" and isomers thereof","dodecan-1-ol ""lauryl alcohol""","hexadecan-1-ol ""cetyl alcohol"" and octadecan-1-ol ""stearyl alcohol"")""",1845228
+202504,502,United States,290519,"Saturated monohydric acyclic alcohols (excluding methanol methyl alcohol"",propan-1-ol ""propyl alcohol"",propan-2-ol ""isopropyl alcohol"",butanols,octanol ""octyl alcohol"" and isomers thereof,dodecan-1-ol ""lauryl alcohol"",hexadecan-1-ol ""cetyl alcohol"" and octadecan-1-ol ""stearyl alcohol"")""",1845228
 202504,502,United States,290522,Acyclic terpene alcohols,619252
 202504,502,United States,290529,Unsaturated monohydric acyclic alcohols (excluding acyclic terpene alcohols),783463
 202504,502,United States,290531,Ethylene glycol (ethanediol),381283691
 202504,502,United States,290532,"Propylene glycol (propane1,2diol)",8318954
-202504,502,"United States,290539","Diols (excluding ethylene glycol ethanediol"" and propylene glycol ""propane-1","2-diol"")""",25586911
+202504,502,United States,290539,"Diols (excluding ethylene glycol ethanediol"" and propylene glycol ""propane-1,2-diol"")""",25586911
 202504,502,United States,290543,Mannitol,1516490
 202504,502,United States,290544,Dglucitol (sorbitol),94684
 202504,502,United States,290545,Glycerol,112472
-202504,502,"United States,290549,Tri- and other polyhydric acyclic alcohols (excluding 2-ethyl-2-hydroxymethyl"" propane-1,3-diol ""trimethylolpropane"",pentaerythritol",mannitol,"d-glucitol ""sorbitol"" and glycerol)""",4202
+202504,502,United States,290549,"Tri- and other polyhydric acyclic alcohols (excluding 2-ethyl-2-hydroxymethyl"" propane-1,3-diol ""trimethylolpropane"",pentaerythritol,mannitol,d-glucitol ""sorbitol"" and glycerol)""",4202
 202504,502,United States,290559,"Halogenated, sulphonated, nitrated or nitrosated derivatives or acyclic alcohols (excluding ethchlorvynol INN"")""",643035
 202504,502,United States,290611,Menthol,2179
 202504,502,United States,290613,Sterols and inositols,2090592
@@ -477,23 +477,23 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,290629,"Aromatic cyclic alcohols and their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding benzyl alcohol)",141311
 202504,502,United States,290711,Phenol (hydroxybenzene) and its salts,2577
 202504,502,United States,290712,Cresols and their salts,1326
-202504,502,"United States,290719,Monophenols (excluding phenol hydroxybenzene"" and its salts,cresols and their salts",octylphenol,"nonylphenol and their isomers and salts thereof and naphthols and their salts)""",7931818
+202504,502,United States,290719,"Monophenols (excluding phenol hydroxybenzene"" and its salts,cresols and their salts,octylphenol,nonylphenol and their isomers and salts thereof and naphthols and their salts)""",7931818
 202504,502,United States,290721,Resorcinol and its salts,992
 202504,502,United States,290722,Hydroquinone (quinol) and its salts,2050
 202504,502,United States,290723,"4,4'Isopropylidenediphenol (bisphenol A, diphenylolpropane) and its salts",7503
-202504,502,"United States,290729,Polyphenols and phenol-alcohols (excluding resorcinol and hydroquinone quinol"" and their salts,and 4","4'-isopropylidenediphenol ""bisphenol A","diphenylolpropane"" and its salts)""",13403
+202504,502,United States,290729,"Polyphenols and phenol-alcohols (excluding resorcinol and hydroquinone quinol"" and their salts,and 4,4'-isopropylidenediphenol ""bisphenol A,diphenylolpropane"" and its salts)""",13403
 202504,502,United States,290819,"Derivatives containing only halogen substituents and their salts, of phenols or phenol-alcohols (excluding pentachlorophenol [ISO])",8335653
 202504,502,United States,290919,"Acyclic ethers and their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding diethyl ether)",36470365
 202504,502,United States,290930,"Aromatic ethers and their halogenated, sulphonated, nitrated or nitrosated derivatives",1472708
 202504,502,United States,290941,"2,2'Oxydiethanol (diethylene glycol, digol)",649
 202504,502,United States,290943,Monobutyl ethers of ethylene glycol or of diethylene glycol,29733411
 202504,502,United States,290944,Other monoalkylethers of ethylene glycol or of diethylene glycol,1397156
-202504,502,"United States,290949","Ether-alcohols and their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding 2,2'-Oxydiethanol diethylene glycol","digol"" and monoalkylethers of ethylene glycol or of diethylene glycol)""",5519874
+202504,502,United States,290949,"Ether-alcohols and their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding 2,2'-Oxydiethanol diethylene glycol,digol"" and monoalkylethers of ethylene glycol or of diethylene glycol)""",5519874
 202504,502,United States,290950,"Etherphenols, etheralcoholphenols and their halogenated, sulphonated, nitrated or nitrosated derivatives",133740
 202504,502,United States,290960,"Alcohol peroxides, ether peroxides, acetal and hemiacetal peroxides, ketone peroxides and their halogenated, sulphonated, nitrated or nitrosated derivatives",2473285
 202504,502,United States,291020,Methyloxirane (propylene oxide),8178994
 202504,502,United States,291030,"1Chloro2,3epoxypropane (epichlorohydrin)",230
-202504,502,"United States,291090,Epoxides, epoxyalcohols, epoxyphenols and epoxyethers, with a three-membered ring, and their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding oxirane ethylene oxide"",methyloxirane ""propylene oxide""",1-Chloro-2,"3-epoxypropane ""epichlorohydrin"" and dieldrin [ISO] [INN])""",3064484
+202504,502,United States,291090,"Epoxides, epoxyalcohols, epoxyphenols and epoxyethers, with a three-membered ring, and their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding oxirane ethylene oxide"",methyloxirane ""propylene oxide"",1-Chloro-2,3-epoxypropane ""epichlorohydrin"" and dieldrin [ISO] [INN])""",3064484
 202504,502,United States,291100,"Acetals and hemiacetals, whether or not with other oxygen  function, and their halogenated, sulphonated, nitrated or  nitrosated derivatives.",16952
 202504,502,United States,291211,Methanal (formaldehyde),46914
 202504,502,United States,291212,Ethanal (acetaldehyde),27902
@@ -561,9 +561,9 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,291829,"Carboxylic acids with phenol function but without other oxygen function, their anhydrides, halides, peroxides, peroxyacids and their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding salicylic acid and o-Acetylsalicylic acid, and their salts and esters)",1919326
 202504,502,United States,291830,"Carboxylic acids with aldehyde or ketone function but without other  oxygen function, their anhydrides, halides, peroxides, peroxyacids  and their derivatives",1301819
 202504,502,United States,291899,"Carboxylic acids with additional oxygen function and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding only with alcohol, phenol, aldehyde or ketone function, and 2,4,5-T [ISO] [2,4,5-trichlorophenoxyacetic acid] and its salts and esters)",59041
-202504,502,"United States,291990","Phosphoric esters and their salts, incl. lactophosphates; their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding tris2","3-dibromopropyl"" phosphate)""",2041275
+202504,502,United States,291990,"Phosphoric esters and their salts, incl. lactophosphates; their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding tris2,3-dibromopropyl"" phosphate)""",2041275
 202504,502,United States,292029,"Phosphite esters and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives (excl. dimethyl, diethyl, trimethyl and triethyl phosphites)",390120
-202504,502,"United States,292090,Esters of other inorganic acids of non-metals and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding esters of hydrogen halides, and thiophosphoric esters phosphorothioates"",their salts and their halogenated,sulphonated",nitrated or nitrosated derivatives,"and inorganic or organic compounds of mercury))""",4079292
+202504,502,United States,292090,"Esters of other inorganic acids of non-metals and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding esters of hydrogen halides, and thiophosphoric esters phosphorothioates"",their salts and their halogenated,sulphonated,nitrated or nitrosated derivatives,and inorganic or organic compounds of mercury))""",4079292
 202504,502,United States,292111,"Methylamine, di or trimethylamine and their salts",2969107
 202504,502,United States,292119,"Acyclic monoamines and their derivatives; salts thereof (excluding methylamine, dimethylamine, trimethylamine, and their salts)",76773163
 202504,502,United States,292121,Ethylenediamine and its salts,128794
@@ -573,21 +573,21 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,292143,Toluidines and their derivatives; salts thereof,574
 202504,502,United States,292144,Diphenylamine and its derivatives; salts thereof,17190
 202504,502,United States,292146,"Amfetamine (INN), benzfetamine (INN), dexamfetamine (INN),  etilamfetamine (INN), fencamfamin (INN), lefetamine (INN),  levamfetamine (INN), mefenorex (INN) and phentermine  (INN); salts thereof",6205
-202504,502,"United States,292149,Aromatic monoamines and derivatives; salts thereof (excluding aniline, toluidines, diphenylamine, 1-naphthylamine alpha-naphthylamine"",2-naphthylamine ""beta-naphthylamine"" and their derivatives,and salts thereof,and amfetamine ""INN"",benzfetamine ""INN"",dexamfetamine ""INN"",etilamfetamine ""INN"",fencamfamine ""INN"",lefetamine ""INN"",levamfetamine ""INN""","mefenorex ""INN"" and phentermine ""INN""","and salts thereof)""",29679
+202504,502,United States,292149,"Aromatic monoamines and derivatives; salts thereof (excluding aniline, toluidines, diphenylamine, 1-naphthylamine alpha-naphthylamine"",2-naphthylamine ""beta-naphthylamine"" and their derivatives,and salts thereof,and amfetamine ""INN"",benzfetamine ""INN"",dexamfetamine ""INN"",etilamfetamine ""INN"",fencamfamine ""INN"",lefetamine ""INN"",levamfetamine ""INN"",mefenorex ""INN"" and phentermine ""INN"",and salts thereof)""",29679
 202504,502,United States,292151,"o-, m-, p-Phenylenediamine, diaminotoluenes, and their derivatives; salts thereof",519809
 202504,502,United States,292159,"Aromatic polyamines and their derivatives; salts thereof (excluding o-phenylenediamine, m-phenylenediamine, p-phenylenediamine or diaminotoluenes and their derivatives, and salts thereof)",60513
 202504,502,United States,292211,Monoethanolamine and its salts,15120
 202504,502,United States,292212,Diethanolamine and its salts,13844
 202504,502,United States,292214,Dextropropoxyphene (INN) and its salts,5172
 202504,502,United States,292217,Methyldiethanolamine and ethyldiethanolamine,786872
-202504,502,"United States,292219","Amino-alcohols, their ethers and esters; salts thereof (other than those containing ＞ one kind of oxygen function and excluding monoethanolamine, diethanolamine, triethanolamine, dextropropoxyphene INN""","and salts thereof)""",22991699
+202504,502,United States,292219,"Amino-alcohols, their ethers and esters; salts thereof (other than those containing ＞ one kind of oxygen function and excluding monoethanolamine, diethanolamine, triethanolamine, dextropropoxyphene INN"",and salts thereof)""",22991699
 202504,502,United States,292221,Aminohydroxynaphthalenesulphonic acids and their salts,681
 202504,502,United States,292229,"Amino-naphthols and other amino-phenols, their ethers and esters; salts thereof (excluding those containing ＞ one kind of oxygen function; aminohydroxynaphthalenesulphonic acids and their salts)",44174
 202504,502,United States,292231,"Amfepramone (INN), methadone (INN) and normethadone (INN); salts thereof",321
-202504,502,"United States,292239,Amino-aldehydes, amino-ketones and amino-quinones; salts thereof (excluding those containing ＞ one kind of oxygen function, and amfepramone INN""","methadone ""INN"" and normethadone ""INN""","and salts thereof)""",2326
+202504,502,United States,292239,"Amino-aldehydes, amino-ketones and amino-quinones; salts thereof (excluding those containing ＞ one kind of oxygen function, and amfepramone INN"",methadone ""INN"" and normethadone ""INN"",and salts thereof)""",2326
 202504,502,United States,292241,Lysine and its esters; salts thereof,2434572
 202504,502,United States,292242,Glutamic acid and its salts,8461
-202504,502,"United States,292249","Amino-acids and their esters; salts thereof (excluding those with ＞ one kind of oxygen function, lysine and its esters, and salts thereof, and glutamic acid, anthranilic acid, tilidine INN""","and salts thereof)""",10085715
+202504,502,United States,292249,"Amino-acids and their esters; salts thereof (excluding those with ＞ one kind of oxygen function, lysine and its esters, and salts thereof, and glutamic acid, anthranilic acid, tilidine INN"",and salts thereof)""",10085715
 202504,502,United States,292250,"Aminoalcoholphenols, aminoacidphenols and other aminocompounds with oxygen function",4237610
 202504,502,United States,292310,Choline and its salts,183029
 202504,502,United States,292320,Lecithins and other phosphoaminolipids,9340569
@@ -600,7 +600,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,292519,"Imides and their derivatives; salts thereof (excluding saccharin and its salts, glutethimide [INN] and inorganic or organic compounds of mercury)",5450582
 202504,502,United States,292529,Imines and their derivatives; salts thereof (excluding chlordimeform [ISO]),5081485
 202504,502,United States,292620,1Cyanoguanidine (dicyandiamide),289784
-202504,502,"United States,292690,Nitrile-function compounds (excluding acrylonitrile, 1-cyanoguanidine dicyandiamide"",fenproporex ""INN"" and its salts","and methadone ""INN""-intermediate ""4-cyano-2-dimethylamino-4","4-diphenylbutane"")""",78771526
+202504,502,United States,292690,"Nitrile-function compounds (excluding acrylonitrile, 1-cyanoguanidine dicyandiamide"",fenproporex ""INN"" and its salts,and methadone ""INN""-intermediate ""4-cyano-2-dimethylamino-4,4-diphenylbutane"")""",78771526
 202504,502,United States,292700,"Diazo, azo or azoxycompounds.",38723
 202504,502,United States,292800,Organic derivatives of hydrazine or of hydroxylamine.,1474565
 202504,502,United States,292910,Isocyanates,5647901
@@ -614,10 +614,10 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,293212,2Furaldehyde (furfuraldehyde),19637
 202504,502,United States,293213,Furfuryl alcohol and tetrahydrofurfuryl alcohol,49075
 202504,502,United States,293214,Sucralose,2864255
-202504,502,"United States,293219","Heterocyclic compounds with oxygen hetero-atom[s] only, containing an unfused furan ring, whether or not hydrogenated, in the structure (excluding tetrahydrofuran, 2-furaldehyde furfuraldehyde""","furfuryl alcohol and tetrahydrofurfuryl alcohol)""",799656
+202504,502,United States,293219,"Heterocyclic compounds with oxygen hetero-atom[s] only, containing an unfused furan ring, whether or not hydrogenated, in the structure (excluding tetrahydrofuran, 2-furaldehyde furfuraldehyde"",furfuryl alcohol and tetrahydrofurfuryl alcohol)""",799656
 202504,502,United States,293220,Lactones,3426308
 202504,502,United States,293295,Tetrahydrocannabinols (all isomers),18334
-202504,502,"United States,293299","Heterocyclic compounds with oxygen hetero-atom[s] only (excluding compounds containing unfused furan ring, whether or not hydrogenated, in the structure, and lactones, isosafrole, 1-[1,3-benzodioxol-5-yl]propan-2-one, piperonal, safrole, tetrahydrocannabinols all isomers""","and inorganic or organic compounds of mercury)""",34583697
+202504,502,United States,293299,"Heterocyclic compounds with oxygen hetero-atom[s] only (excluding compounds containing unfused furan ring, whether or not hydrogenated, in the structure, and lactones, isosafrole, 1-[1,3-benzodioxol-5-yl]propan-2-one, piperonal, safrole, tetrahydrocannabinols all isomers"",and inorganic or organic compounds of mercury)""",34583697
 202504,502,United States,293311,Phenazone (antipyrin) and its derivatives,1606
 202504,502,United States,293319,"Heterocyclic compounds with nitrogen hetero-atom[s] only, containing an unfused pyrazole ring, whether or not hydrogenated, in the structure (excluding phenazone antipyrin"" and its derivatives)""",21823
 202504,502,United States,293321,Hydantoin and its derivatives,100170
@@ -625,20 +625,20 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,293331,Pyridine and its salts,7560
 202504,502,United States,293333,"Alfentanil (INN), anileridine (INN), bezitramide (INN), bromazepam (INN), carfentanil (INN), difenoxin (INN), diphenoxylate (INN), dipipanone (INN), fentanyl (INN), ketobemidone (INN), methylphenidate (INN), pentazocine (INN), pethidine (INN), pethidine (INN) intermediate A, phencyclidine (INN) (PCP), phenoperidine (INN), pipradrol (INN), piritramide (INN), propiram (INN), remifentanil (INN) and trimeperidine (INN); salts thereof",40843
 202504,502,United States,293334,Other fentanyls and their derivatives,63402
-202504,502,"United States,293339,Heterocyclic compounds with nitrogen hetero-atom[s] only, containing an unfused pyridine ring, whether or not hydrogenated, in the structure (excluding pyridine, piperidine, alfentanil INN"",anileridine ""INN"",bezitramide ""INN"",bromazepam ""INN"",difenoxin ""INN"",diphenoxylate ""INN"",dipipanone ""INN"",fentanyl ""INN"",ketobemidone ""INN"",methylphenidate ""INN"",pentazocine ""INN"",pethidine ""INN"",pethidine ""INN"" intermediate A,phencyclidine ""INN"" ""PCP"",phenoperidine ""INN"",pipradol ""INN"",piritramide ""INN"",propiram ""INN"",trimeperidine ""INN""",and salts thereof,"and inorganic or organic compounds of mercury)""",118948237
-202504,502,"United States,293349","Heterocyclic compounds with nitrogen hetero-atom[s] only, containing in the structure a quinoline or isoquinoline ring-system, whether or not hydrogenated, but not further fused (excluding levorphanol INN"" and its salts","and inorganic or organic compounds of mercury)""",113751
+202504,502,United States,293339,"Heterocyclic compounds with nitrogen hetero-atom[s] only, containing an unfused pyridine ring, whether or not hydrogenated, in the structure (excluding pyridine, piperidine, alfentanil INN"",anileridine ""INN"",bezitramide ""INN"",bromazepam ""INN"",difenoxin ""INN"",diphenoxylate ""INN"",dipipanone ""INN"",fentanyl ""INN"",ketobemidone ""INN"",methylphenidate ""INN"",pentazocine ""INN"",pethidine ""INN"",pethidine ""INN"" intermediate A,phencyclidine ""INN"" ""PCP"",phenoperidine ""INN"",pipradol ""INN"",piritramide ""INN"",propiram ""INN"",trimeperidine ""INN"",and salts thereof,and inorganic or organic compounds of mercury)""",118948237
+202504,502,United States,293349,"Heterocyclic compounds with nitrogen hetero-atom[s] only, containing in the structure a quinoline or isoquinoline ring-system, whether or not hydrogenated, but not further fused (excluding levorphanol INN"" and its salts,and inorganic or organic compounds of mercury)""",113751
 202504,502,United States,293353,"Allobarbital (INN), amobarbital (INN), barbital (INN), butalbital  (INN), butobarbital, cyclobarbital (INN), methylphenobarbital  (INN), pentobarbital (INN), phenobarbital (INN),  secbutabarbital (INN), secobarbital (INN) and vinylbital (INN);  salts thereof",4742
 202504,502,United States,293355,"Loprazolam (INN), mecloqualone (INN), methaqualone (INN) and zipeprol (INN); salts thereof",453
-202504,502,"United States,293359,Heterocyclic compounds with nitrogen hetero-atom[s] only, containing a pyrimidine ring, whether or not hydrogenated, or piperazine ring in the structure (excluding malonylurea barbituric acid"" and its derivatives,allobarbital ""INN"",amobarbital ""INN"",barbital ""INN"",butalbital ""INN"",butobarbital ""INN"",cyclobarbital ""INN"",methylphenobarbital ""INN"",pentobarbital ""INN"",phenobarbital ""INN"",secbutabarbital ""INN"",secobarbital ""INN"",vinylbital ""INN"",loprazolam ""INN"",mecloqualone ""INN""","methaqualone ""INN"" and zipeprol ""INN""","and salts thereof)""",3938238
+202504,502,United States,293359,"Heterocyclic compounds with nitrogen hetero-atom[s] only, containing a pyrimidine ring, whether or not hydrogenated, or piperazine ring in the structure (excluding malonylurea barbituric acid"" and its derivatives,allobarbital ""INN"",amobarbital ""INN"",barbital ""INN"",butalbital ""INN"",butobarbital ""INN"",cyclobarbital ""INN"",methylphenobarbital ""INN"",pentobarbital ""INN"",phenobarbital ""INN"",secbutabarbital ""INN"",secobarbital ""INN"",vinylbital ""INN"",loprazolam ""INN"",mecloqualone ""INN"",methaqualone ""INN"" and zipeprol ""INN"",and salts thereof)""",3938238
 202504,502,United States,293361,Melamine,178618
 202504,502,United States,293369,"Heterocyclic compounds with nitrogen hetero-atom[s] only, containing an unfused triazine ring, whether or not hydrogenated, in the structure (excluding melamine)",1709899
 202504,502,United States,293379,Other lactams,9701363
 202504,502,United States,293391,"Alprazolam (INN), camazepam (INN), chlordiazepoxide (INN),  clonazepam (INN), clorazepate, delorazepam (INN), diazepam  (INN), estazolam (INN), ethyl loflazepate (INN), fludiazepam  (INN), flunitrazepam (INN), flurazepam (INN), halazepam  (INN), lorazepam (INN), lormetazepam (INN), mazindol (INN),  medazepam (INN), midazolam (INN), nimetazepam (INN),  nitrazepam (INN), nordazepam (INN), oxazepam (INN),  pinazepam (INN), prazepam (INN), pyrovalerone (INN),  temazepam (INN), tetrazepam (INN) and triazolam (INN); salts  thereof",13176
-202504,502,"United States,293399,Heterocyclic compounds with nitrogen hetero-atom[s] only (excluding those containing an unfused pyrazole, imidazole, pyridine or triazine ring, whether or not hydrogenated, a quinoline or isoquinoline ring-system, not further fused, whether or not hydrogenated, a pyrimidine ring, whether or not hydrogenated, or piperazine ring in the structure, and lactams, alprazolam INN"",camazepam ""INN"",chlordiazepoxide ""INN"",clonazepam ""INN"",clorazepate,delorazepam ""INN"",diazepam ""INN"",estazolam ""INN"",ethyl loflazepate ""INN"",fludiazepam ""INN"",flunitrazepam ""INN"",flurazepam ""INN"",halazepam ""INN"",lorazepam ""INN"",lormetazepam ""INN"",mazindol ""INN"",medazepam ""INN"",midazolam ""INN"",nimetazepam ""INN"",nitrazepam ""INN"",nordazepam ""INN"",oxazepam ""INN"",pinazepam ""INN"",prazepam ""INN"",pyrovalerone ""INN"",temazepam ""INN""","tetrazepam ""INN"" and triazolam ""INN""","and salts thereof)""",15803669
+202504,502,United States,293399,"Heterocyclic compounds with nitrogen hetero-atom[s] only (excluding those containing an unfused pyrazole, imidazole, pyridine or triazine ring, whether or not hydrogenated, a quinoline or isoquinoline ring-system, not further fused, whether or not hydrogenated, a pyrimidine ring, whether or not hydrogenated, or piperazine ring in the structure, and lactams, alprazolam INN"",camazepam ""INN"",chlordiazepoxide ""INN"",clonazepam ""INN"",clorazepate,delorazepam ""INN"",diazepam ""INN"",estazolam ""INN"",ethyl loflazepate ""INN"",fludiazepam ""INN"",flunitrazepam ""INN"",flurazepam ""INN"",halazepam ""INN"",lorazepam ""INN"",lormetazepam ""INN"",mazindol ""INN"",medazepam ""INN"",midazolam ""INN"",nimetazepam ""INN"",nitrazepam ""INN"",nordazepam ""INN"",oxazepam ""INN"",pinazepam ""INN"",prazepam ""INN"",pyrovalerone ""INN"",temazepam ""INN"",tetrazepam ""INN"" and triazolam ""INN"",and salts thereof)""",15803669
 202504,502,United States,293410,Compounds containing an unfused thiazole ring (whether or not hydrogenated) in the structure,442655
 202504,502,United States,293420,"Compounds containing in the structure a benzothiazole ringsystem (whether or not hydrogenated), not further fused",40625
 202504,502,United States,293430,"Compounds containing in the structure a phenothiazine ringsystem (whether or not hydrogenated), not further fused",11053
-202504,502,"United States,293499,Nucleic acids and their salts, whether or not chemically defined; heterocyclic compounds (excluding with oxygen only or with nitrogen hetero-atom[s] only, compounds containing in the structure an unfused thiazole ring or a benzothiazole or phenothiazine ring-system, not further fused and aminorex INN"",brotizolam ""INN"",clotiazepam ""INN"",cloxazolam ""INN"",dextromoramide ""INN"",haloxazolam ""INN"",ketazolam ""INN"",mesocarb ""INN"",oxazolam ""INN"",pemoline ""INN"",phendimetrazine ""INN"",phenmetrazine ""INN"",sufentanil ""INN"",and salts thereof",and inorganic or organic compounds of mercury whether or not chemically defined,"and products of 3002 10)""",193412137
+202504,502,United States,293499,"Nucleic acids and their salts, whether or not chemically defined; heterocyclic compounds (excluding with oxygen only or with nitrogen hetero-atom[s] only, compounds containing in the structure an unfused thiazole ring or a benzothiazole or phenothiazine ring-system, not further fused and aminorex INN"",brotizolam ""INN"",clotiazepam ""INN"",cloxazolam ""INN"",dextromoramide ""INN"",haloxazolam ""INN"",ketazolam ""INN"",mesocarb ""INN"",oxazolam ""INN"",pemoline ""INN"",phendimetrazine ""INN"",phenmetrazine ""INN"",sufentanil ""INN"",and salts thereof,and inorganic or organic compounds of mercury whether or not chemically defined,and products of 3002 10)""",193412137
 202504,502,United States,293590,Other sulphonamides,20718114
 202504,502,United States,293621,"Vitamins A and their derivatives, unmixed",15850
 202504,502,United States,293622,"Vitamin B1 and its derivatives,unmixed",138
@@ -652,7 +652,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,293690,Other provitamins and vitamins and their derivatives and mixtures,1898684
 202504,502,United States,293712,Insulin and its salts,20736844
 202504,502,United States,293719,"Polypeptide hormones, protein hormones and glycoprotein hormones, their derivatives and structural analogues, used primarily as hormones (excluding somatropin, its derivatives and structural analogues, and insulin and its salts)",69438
-202504,502,"United States,293729,Steroidal hormones, their derivatives and structural analogues, used primarily as hormones (excluding cortisone, hydrocortisone, prednisone dehydrocortisone"",prednisolone ""dehydrohydrocortisone""",halogenated derivatives of corticosteroidal hormones,"oestrogens and progestogens)""",1002711
+202504,502,United States,293729,"Steroidal hormones, their derivatives and structural analogues, used primarily as hormones (excluding cortisone, hydrocortisone, prednisone dehydrocortisone"",prednisolone ""dehydrohydrocortisone"",halogenated derivatives of corticosteroidal hormones,oestrogens and progestogens)""",1002711
 202504,502,United States,293750,"Prostaglandins, thromboxanes and leukotrienes, their derivatives and structural analogues",2811
 202504,502,United States,293890,"Glycosides, natural or reproduced by synthesis, and their salts, ethers, esters and other derivatives (excluding rutoside rutin"" and its derivatives)""",2180932
 202504,502,United States,293911,"Concentrates of poppy straw; buprenorphine (INN), codeine,  dihydrocodeine (INN), ethylmorphine, etorphine (INN), heroin,  hydrocodone (INN), hydromorphone (INN), morphine,  nicomorphine (INN), oxycodone (INN), oxymorphone (INN),  pholcodine (INN), thebacon (INN) and thebaine; salts thereof",10491
@@ -660,7 +660,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,293945,"Levometamfetamine, metamfetamine (INN), metamfetamine racemate and their salts",11260
 202504,502,United States,293969,"Alkaloids of rye ergot and their derivatives; salts thereof (excluding lysergic acid, ergotamine and ergometrine, and their salts)",5539
 202504,502,United States,293972,"Cocaine, ecgonine; salts, esters and other derivatives thereof",2022
-202504,502,"United States,293979,Vegetable alkaloids, natural or reproduced by synthesis, and their salts, ethers, esters and other derivatives (excl. alkaloids of opium, alkaloids of cinchons, theophylline, aminophylline theophylline-ethylenediamine"" alkaloids of rye ergot and their salts and derivatives,cocaine,ecgonine,levometamfetamine,metamfetamine ""INN"",metamfetamine racemate,and salts,esters and other derivatives thereof",caffeine and ephedrines,"and their salts)""",1721
+202504,502,United States,293979,"Vegetable alkaloids, natural or reproduced by synthesis, and their salts, ethers, esters and other derivatives (excl. alkaloids of opium, alkaloids of cinchons, theophylline, aminophylline theophylline-ethylenediamine"" alkaloids of rye ergot and their salts and derivatives,cocaine,ecgonine,levometamfetamine,metamfetamine ""INN"",metamfetamine racemate,and salts,esters and other derivatives thereof,caffeine and ephedrines,and their salts)""",1721
 202504,502,United States,294000,"Sugars, chemically pure, other than sucrose, lactose, maltose,  glucose and fructose; sugar ethers, sugar acetals and sugar  esters, and their salts, other than products of heading 29.37,  29.38 or 29.39.",48131400
 202504,502,United States,294190,"Antibiotics (excluding penicillins and their derivatives with a penicillanic acid structure, salts thereof, streptomycins, tetracyclines, chloramphenicol and erythromycin, their derivatives and salts thereof)",1035255253
 202504,502,United States,294200,Other organic compounds,24737
@@ -700,7 +700,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,310420,Potassium chloride,351019
 202504,502,United States,310510,Goods of this Chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg,5953
 202504,502,United States,310520,"Mineral or chemical fertilisers containing the three fertilising elements nitrogen, phosphorus and potassium",3310664
-202504,502,"United States,310559,Mineral or chemical fertilisers containing the two fertilising elements nitrogen (excluding nitrate) and phosphorus but not nitrates (excluding ammonium dihydrogenorthophosphate monoammonium phosphate""","diammonium hydrogenorthophosphate ""diammonium phosphate"" in tablets or similar forms","or in packages with a gross weight of ≤ 10 kg)""",5814784
+202504,502,United States,310559,"Mineral or chemical fertilisers containing the two fertilising elements nitrogen (excluding nitrate) and phosphorus but not nitrates (excluding ammonium dihydrogenorthophosphate monoammonium phosphate"",diammonium hydrogenorthophosphate ""diammonium phosphate"" in tablets or similar forms,or in packages with a gross weight of ≤ 10 kg)""",5814784
 202504,502,United States,310560,Mineral or chemical fertilisers containing the two fertilising elements phosphorus and potassium,100117
 202504,502,United States,310590,"Mineral or chemical fertilisers containing the two fertilising elements nitrogen and potassium or one principal fertilising substance only, incl. mixtures of animal or vegetable fertilisers with chemical or mineral fertilisers (excluding those in tablets or similar forms, or in packages with a gross weight of ≤ 10 kg)",60322
 202504,502,United States,320290,"Inorganic tanning substances; tanning preparations, whether or not containing natural tanning substances; enzymatic preparations for pre-tanning",904060
@@ -844,7 +844,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,380610,Rosin and resin acids,1485440
 202504,502,United States,380620,"Salts of rosin, of resin acids or of derivatives of rosin or resin acids, other than salts of rosin adducts",29780
 202504,502,United States,380630,Ester gums,3365962
-202504,502,"United States,380690,Derivatives of rosin, incl. salts of rosin adducts, and of resin acids, light and heavy resin oils and modified natural resins obtained by heat treatment run gums"" (excluding salts of rosin",of resin acids or salts of derivatives of rosin or resin acids,"and ester gums)""",518204
+202504,502,United States,380690,"Derivatives of rosin, incl. salts of rosin adducts, and of resin acids, light and heavy resin oils and modified natural resins obtained by heat treatment run gums"" (excluding salts of rosin,of resin acids or salts of derivatives of rosin or resin acids,and ester gums)""",518204
 202504,502,United States,380700,"Wood tar; wood tar oils; wood creosote; wood naphtha;  vegetable pitch; brewers' pitch and similar preparations based  on rosin, resin acids or on vegetable pitch.",905076
 202504,502,United States,380869,"Articles under subheading note 2 of this chapter, in packings of a net weight content exceeding7.5 kg",11345334
 202504,502,United States,380891,Insecticides,12534252
@@ -908,20 +908,20 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,390422,Plasticised,13718083
 202504,502,United States,390461,Polytetrafluoroethylene,13619565
 202504,502,United States,390469,"Fluoropolymers of vinyl chloride or of other halogenated olefins, in primary forms (excluding polytetrafluoroethylene)",69598350
-202504,502,"United States,390490,Polymers of vinyl chloride or other halogenated olefins, in primary forms (excluding polyvinyl chloride""",copolymers of vinyl chloride,"polymers of vinyl chloride and fluoropolymers)""",22690
+202504,502,United States,390490,"Polymers of vinyl chloride or other halogenated olefins, in primary forms (excluding polyvinyl chloride"",copolymers of vinyl chloride,polymers of vinyl chloride and fluoropolymers)""",22690
 202504,502,United States,390521,"Vinyl acetate copolymers, in aqueous dispersion",496713
 202504,502,United States,390530,"Poly(vinyl alcohol), whether or not containing unhydrolysed acetate groups",3116373
 202504,502,United States,390591,Copolymers,32577444
-202504,502,"United States,390599,Polymers of vinyl esters and other vinyl polymers, in primary forms (excluding those of vinyl chloride or other halogenated olefins, polyvinyl acetate""","vinyl acetate copolymers and poly""vinyl alcohol""","whether or not containing unhydrolised acetate groups)""",15288002
-202504,502,"United States,390610","Polymethyl methacrylate""","in primary forms""",2846104
+202504,502,United States,390599,"Polymers of vinyl esters and other vinyl polymers, in primary forms (excluding those of vinyl chloride or other halogenated olefins, polyvinyl acetate"",vinyl acetate copolymers and poly""vinyl alcohol"",whether or not containing unhydrolised acetate groups)""",15288002
+202504,502,United States,390610,"Polymethyl methacrylate"",in primary forms""",2846104
 202504,502,United States,390690,"Acrylic polymers, in primary forms (excluding polymethyl methacrylate"")""",69185551
 202504,502,United States,390710,Polyacetals,41105476
 202504,502,United States,390729,"Other polyethers, in primary forms",97625440
 202504,502,United States,390730,Epoxide resins,26821908
 202504,502,United States,390740,Polycarbonates,76096390
 202504,502,United States,390750,Alkyd resins,7003
-202504,502,"United States,390761,Polyethylene terephthalate""",in primary forms,"having a viscosity number of 78 ml/g or higher""",1308496
-202504,502,"United States,390769,Polyethylene terephthalate""",in primary forms,"having a viscosity number of ＜ 78 ml/g""",10100250
+202504,502,United States,390761,"Polyethylene terephthalate"",in primary forms,having a viscosity number of 78 ml/g or higher""",1308496
+202504,502,United States,390769,"Polyethylene terephthalate"",in primary forms,having a viscosity number of ＜ 78 ml/g""",10100250
 202504,502,United States,390770,Poly(lactic acid) in primary forms,53914786
 202504,502,United States,390791,Unsaturated polyesters in primary forms,1334633
 202504,502,United States,390799,"Saturated polyesters in primary forms (excluding polycarbonates, alkyd resins, polyethylene terephthalate"" and poly""lactic acid"")""",249912253
@@ -964,15 +964,15 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,392030,"Plates, sheets, foil, film and strip, of non-cellular polymers of styrene, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products, and floor, wall and ceiling coverings of heading 3918)",265859
 202504,502,United States,392043,"Plates, sheets, film, foil and strip, of non-cellular polymers of vinyl chloride, containing by weight ≥ 6% of plasticisers, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products, and floor, wall and ceiling coverings of heading 3918)",8133477
 202504,502,United States,392049,"Plates, sheets, film, foil and strip, of non-cellular polymers of vinyl chloride, containing by weight ＜ 6% of plasticisers, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products, and floor, wall and ceiling coverings of heading 3918)",2546803
-202504,502,"United States,392051,Plates, sheets, film, foil and strip, of non-cellular polymethyl methacrylate"",not reinforced,laminated,supported or similarly combined with other materials,without backing,unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products",and floor,"wall and ceiling coverings of heading 3918)""",14521635
-202504,502,"United States,392059,Plates, sheets, film, foil and strip, of non-cellular acrylic polymers, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding those of polymethyl methacrylate"",self-adhesive products",and floor,"wall and ceiling coverings of heading 3918)""",2980178
-202504,502,"United States,392061,Plates, sheets, film, foil and strip, of non-cellular polycarbonates, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding those of polymethyl methacrylate"",self-adhesive products",and floor,"wall and ceiling coverings of heading 3918)""",1050007
-202504,502,"United States,392062,Plates, sheets, film, foil and strip, of non-cellular polyethylene terephthalate"",not reinforced,laminated,supported or similarly combined with other materials,without backing,unworked or merely surface-worked or merely cut into squares or rectangles (excluding those of poly""methyl methacrylate"",self-adhesive products",and floor,"wall and ceiling coverings of heading 3918)""",105871876
-202504,502,"United States,392063,Plates, sheets, film, foil and strip, of non-cellular unsaturated polyesters, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding those of polymethyl methacrylate"",self-adhesive products",and floor,"wall and ceiling coverings of heading 3918)""",215710
+202504,502,United States,392051,"Plates, sheets, film, foil and strip, of non-cellular polymethyl methacrylate"",not reinforced,laminated,supported or similarly combined with other materials,without backing,unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products,and floor,wall and ceiling coverings of heading 3918)""",14521635
+202504,502,United States,392059,"Plates, sheets, film, foil and strip, of non-cellular acrylic polymers, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding those of polymethyl methacrylate"",self-adhesive products,and floor,wall and ceiling coverings of heading 3918)""",2980178
+202504,502,United States,392061,"Plates, sheets, film, foil and strip, of non-cellular polycarbonates, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding those of polymethyl methacrylate"",self-adhesive products,and floor,wall and ceiling coverings of heading 3918)""",1050007
+202504,502,United States,392062,"Plates, sheets, film, foil and strip, of non-cellular polyethylene terephthalate"",not reinforced,laminated,supported or similarly combined with other materials,without backing,unworked or merely surface-worked or merely cut into squares or rectangles (excluding those of poly""methyl methacrylate"",self-adhesive products,and floor,wall and ceiling coverings of heading 3918)""",105871876
+202504,502,United States,392063,"Plates, sheets, film, foil and strip, of non-cellular unsaturated polyesters, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding those of polymethyl methacrylate"",self-adhesive products,and floor,wall and ceiling coverings of heading 3918)""",215710
 202504,502,United States,392069,"Plates, sheets, film, foil and strip, of non-cellular polyesters, not reinforced, laminated, supported or similarly combined with other materials, not worked or only surface-worked, or only cut to rectangular, incl. square, shapes (excluding polycarbonates, polythylene terephthalate and other unsaturated polyesters, self-adhesive products, and floor, wall and ceiling coverings in heading 3918)",46257805
 202504,502,United States,392073,"Plates, sheets, film, foil and strip, of non-cellular cellulose acetates, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products, and floor, wall and ceiling coverings of heading 3918)",4756
 202504,502,United States,392079,"Plates, sheets, film, foil and strip, of non-cellular cellulose derivatives, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding products of cellulose acetates, self-adhesive products, floor, wall and ceiling coverings of heading 3918)",79720
-202504,502,"United States,392091,Plates, sheets, film, foil and strip, of non-cellular polyvinyl butyral"",not reinforced,laminated,supported or similarly combined with other materials,without backing,unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products",floor,"wall and ceiling coverings of heading 3918)""",49759
+202504,502,United States,392091,"Plates, sheets, film, foil and strip, of non-cellular polyvinyl butyral"",not reinforced,laminated,supported or similarly combined with other materials,without backing,unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products,floor,wall and ceiling coverings of heading 3918)""",49759
 202504,502,United States,392092,"Plates, sheets, film, foil and strip, of non-cellular polyamides, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products, floor, wall and ceiling coverings of heading 3918)",2197096
 202504,502,United States,392093,"Plates, sheets, film, foil and strip, of non-cellular amino-resins, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products, floor, wall and ceiling coverings of heading 3918)",118991
 202504,502,United States,392094,"Plates, sheets, film, foil and strip, of non-cellular phenolic resins, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles (excluding self-adhesive products, floor, wall and ceiling coverings of heading 3918)",440326
@@ -1004,20 +1004,20 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,392630,"Fittings for furniture, coachwork or the like, of plastics",527369
 202504,502,United States,392640,"Statuettes and other ornamental articles, of plastics",111709
 202504,502,United States,392690,"Articles of plastics and articles of other materials of heading 3901 to 3914, n.e.s (excluding goods of 9619)",420323682
-202504,502,"United States,400129","Natural rubber in primary forms or in plates, sheets or strip (excluding smoked sheets, technically specified natural rubber TSNR"" and natural rubber latex","whether or not prevulcanised)""",9632
+202504,502,United States,400129,"Natural rubber in primary forms or in plates, sheets or strip (excluding smoked sheets, technically specified natural rubber TSNR"" and natural rubber latex,whether or not prevulcanised)""",9632
 202504,502,United States,400211,Latex,11468900
-202504,502,"United States,400219,Styrene-butadiene rubber SBR""; carboxylated styrene-butadiene rubber ""XSBR""",in primary forms or in plates,"sheets or strip (excluding latex)""",31237822
+202504,502,United States,400219,"Styrene-butadiene rubber SBR""; carboxylated styrene-butadiene rubber ""XSBR"",in primary forms or in plates,sheets or strip (excluding latex)""",31237822
 202504,502,United States,400220,Butadiene rubber (BR),2872419
 202504,502,United States,400231,Isobuteneisoprene (butyl) rubber (IIR),33398
-202504,502,"United States,400239,Halo-isobutene-isoprene rubber CIIR"" or ""BIIR""",in primary forms or in plates,"sheets or strip""",20030041
-202504,502,"United States,400241",Chloroprene latex chlorobutadiene rubber,"CR""""",185374
+202504,502,United States,400239,"Halo-isobutene-isoprene rubber CIIR"" or ""BIIR"",in primary forms or in plates,sheets or strip""",20030041
+202504,502,United States,400241,"Chloroprene latex chlorobutadiene rubber,CR""""",185374
 202504,502,United States,400251,"Latex of acrylonitrile-butadiene rubber NBR""""",1106066
-202504,502,"United States,400259,Acrylonitrile-butadiene rubber NBR""",in primary forms or in plates,"sheets or strip (excluding latex)""",11212936
+202504,502,United States,400259,"Acrylonitrile-butadiene rubber NBR"",in primary forms or in plates,sheets or strip (excluding latex)""",11212936
 202504,502,United States,400260,Isoprene rubber (IR),2978726
 202504,502,United States,400270,Ethylenepropylenenonconjugated diene rubber (EPDM),2257005
 202504,502,United States,400280,Mixtures of any product of heading 40.01 with any product of this heading,3132
 202504,502,United States,400291,Latex,2129259
-202504,502,"United States,400299,Synthetic rubber and factice derived from oils, in primary forms or in plates, sheets or strip (excluding latex, styrene-butadiene rubber SBR"",carboxylated styrene-butadiene rubber ""XSBR"",butadiene rubber ""BR"",isobutylene isoprene rubber ""IIR"",halo-isobutene-isoprene rubber ""CIIR"" or ""BIIR"",chloroprene rubber ""CR""","acrylonitrile-butadiene rubber ""NBR""","isoprene rubber ""IR"" and non-conjugated ethylene-propylene diene rubber ""EPDM"")""",39466033
+202504,502,United States,400299,"Synthetic rubber and factice derived from oils, in primary forms or in plates, sheets or strip (excluding latex, styrene-butadiene rubber SBR"",carboxylated styrene-butadiene rubber ""XSBR"",butadiene rubber ""BR"",isobutylene isoprene rubber ""IIR"",halo-isobutene-isoprene rubber ""CIIR"" or ""BIIR"",chloroprene rubber ""CR"",acrylonitrile-butadiene rubber ""NBR"",isoprene rubber ""IR"" and non-conjugated ethylene-propylene diene rubber ""EPDM"")""",39466033
 202504,502,United States,400300,"Reclaimed rubber in primary forms or in plates, sheets or strip.",799897
 202504,502,United States,400510,"Compounded rubber with carbon black or silica, unvulcanized",8090225
 202504,502,United States,400520,Solutions of unvulcanized compounded rubber; dispersions other than those of subheading 4005.10,1794521
@@ -1073,18 +1073,18 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,410150,"Whole hides and skins, of a weight exceeding 16 kg",242837008
 202504,502,United States,410210,"Raw skins of sheep or lambs, with wool on, fresh or salted, dried, limed, pickled or otherwise preserved (excluding those of Astrakhan, Caracul, Persian, Broadtail or similar lambs, or of Indian, Chinese, Mongolian or Tibetan lambs and tanned, parchment-dressed or further prepared)",656403
 202504,502,United States,410330,"Raw hides and skins of swine, fresh, or salted, dried, limed, pickled or otherwise preserved, whether or not dehaired or split (excluding tanned, parchment-dressed or further prepared)",2899114
-202504,502,"United States,410390,Raw hides and skins, fresh, or salted, dried, limed, pickled or otherwise preserved, whether or not dehaired, incl. birdskins without feathers or down (excluding tanned, parchment-dressed or further prepared, hides and skins of bovine incl. buffalo"" animals,equine animals,sheep",lambs,"reptiles and s""",2869609
-202504,502,"United States,410411,Full grains, unsplit and grain splits, in the wet state incl. wet-blue"",of hides and skins of bovine ""incl. buffalo"" or equine animals",tanned,"without hair on (excluding further prepared)""",55310795
-202504,502,"United States,410419,Hides and skins of bovine incl. buffalo"" or equine animals,in the wet state ""incl. wet-blue"",tanned,without hair on",whether or not split (excluding further prepared and full grains,"unsplit and grain splits)""",2791840
+202504,502,United States,410390,"Raw hides and skins, fresh, or salted, dried, limed, pickled or otherwise preserved, whether or not dehaired, incl. birdskins without feathers or down (excluding tanned, parchment-dressed or further prepared, hides and skins of bovine incl. buffalo"" animals,equine animals,sheep,lambs,reptiles and s""",2869609
+202504,502,United States,410411,"Full grains, unsplit and grain splits, in the wet state incl. wet-blue"",of hides and skins of bovine ""incl. buffalo"" or equine animals,tanned,without hair on (excluding further prepared)""",55310795
+202504,502,United States,410419,"Hides and skins of bovine incl. buffalo"" or equine animals,in the wet state ""incl. wet-blue"",tanned,without hair on,whether or not split (excluding further prepared and full grains,unsplit and grain splits)""",2791840
 202504,502,United States,410640,"Tanned or crust hides and skins of reptiles, whether or not split (excluding further prepared)",945771
-202504,502,"United States,410711,Full grains leather incl. parchment-dressed leather"",unsplit,of the whole hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding chamois leather",patent leather and patent laminated leather,"and metallised leather)""",286334
-202504,502,"United States,410712,Grain splits leather incl. parchment-dressed leather"",of the whole hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding chamois leather",patent leather and patent laminated leather,"and metallised leather)""",375196
-202504,502,"United States,410719,Leather incl. parchment-dressed leather"" of the whole hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding unsplit full grains leather,grain splits leather,chamois leather",patent leather and patent laminated leather,"and metallised leather)""",22496
-202504,502,"United States,410791,Full grains leather incl. parchment-dressed leather"",unsplit,of the portions,strips or sheets of hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding chamois leather",patent leather and patent laminated leather,"and metallised leather)""",42935
-202504,502,"United States,410792,Grain splits leather incl. parchment-dressed leather"",of the portions,strips or sheets of hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding chamois leather",patent leather and patent laminated leather,"and metallised leather)""",1175686
-202504,502,"United States,410799,Leather incl. parchment-dressed leather"" of the portions,strips or sheets of hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding unsplit full grains leather,grain splits leather,chamois leather",patent leather and patent laminated leather,"and metallised leather)""",158708
+202504,502,United States,410711,"Full grains leather incl. parchment-dressed leather"",unsplit,of the whole hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding chamois leather,patent leather and patent laminated leather,and metallised leather)""",286334
+202504,502,United States,410712,"Grain splits leather incl. parchment-dressed leather"",of the whole hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding chamois leather,patent leather and patent laminated leather,and metallised leather)""",375196
+202504,502,United States,410719,"Leather incl. parchment-dressed leather"" of the whole hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding unsplit full grains leather,grain splits leather,chamois leather,patent leather and patent laminated leather,and metallised leather)""",22496
+202504,502,United States,410791,"Full grains leather incl. parchment-dressed leather"",unsplit,of the portions,strips or sheets of hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding chamois leather,patent leather and patent laminated leather,and metallised leather)""",42935
+202504,502,United States,410792,"Grain splits leather incl. parchment-dressed leather"",of the portions,strips or sheets of hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding chamois leather,patent leather and patent laminated leather,and metallised leather)""",1175686
+202504,502,United States,410799,"Leather incl. parchment-dressed leather"" of the portions,strips or sheets of hides and skins of bovine ""incl. buffalo"" or equine animals,further prepared after tanning or crusting,without hair on (excluding unsplit full grains leather,grain splits leather,chamois leather,patent leather and patent laminated leather,and metallised leather)""",158708
 202504,502,United States,411200,"Leather further prepared after tanning or crusting, including  parchmentdressed leather, of sheep or lamb, without wool on,  whether or not split, other than leather of heading 41.14",215
-202504,502,"United States,411310,Leather further prepared after tanning or crusting incl. parchment-dressed leather"",of goats or kids,without wool or hair on,whether or not split (excluding chamois leather",patent leather and patent laminated leather,"and metallised leather)""",6045
+202504,502,United States,411310,"Leather further prepared after tanning or crusting incl. parchment-dressed leather"",of goats or kids,without wool or hair on,whether or not split (excluding chamois leather,patent leather and patent laminated leather,and metallised leather)""",6045
 202504,502,United States,411410,Chamois (including combination chamois) leather,1089
 202504,502,United States,411510,"Composition leather with a basis of leather or leather fibre, inslabs, sheets or strip, whether or not in rolls",235867
 202504,502,United States,420100,"Saddlery and harness for any animal, incl. traces, leads, knee pads, muzzles, saddle cloths, saddlebags, dog coats and the like, of any material",22100
@@ -1116,7 +1116,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,440391,Wood in the rough of oak (Quercus spp.),84431319
 202504,502,United States,440399,"Other non-coniferous wood in the rough,",165128212
 202504,502,United States,440711,"Pine (Pinus spp.) sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness＞6 mm",9375836
-202504,502,"United States,440719","Coniferous wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness of＞6mm (excl. pine Pinus spp.""","fir ""Abies spp."" and spruce ""Picea spp."")""",3215673
+202504,502,United States,440719,"Coniferous wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness of＞6mm (excl. pine Pinus spp."",fir ""Abies spp."" and spruce ""Picea spp."")""",3215673
 202504,502,United States,440729,Other Tropical wood,266704
 202504,502,United States,440791,"Oak (Quercus spp.)Tropical wood specified in Subheading Note 2 to this chapter, sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness of ＞ 6 mm",206700396
 202504,502,United States,440793,"Maple (Acer spp.)Tropical wood specified in Subheading Note 2 to this chapter, sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness of ＞ 6 mm",15296649
@@ -1126,9 +1126,9 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,440799,"Wood, sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness of ＞ 6 mm",127364803
 202504,502,United States,440839,"Sheets for veneering, incl. those obtained by slicing laminated wood, for plywood or for other similar laminated wood and other wood, sawn lengthwise, sliced or peeled, whether or not planed, sanded, spliced or end-jointed, of a thickness of ≤ 6 mm, of tropical wood specified in Subheading Note 1 to this chapter (excluding dark red meranti, light red meranti and meranti bakau)",1200
 202504,502,United States,440890,"Sheets for veneering, incl. those obtained by slicing laminated wood, for plywood or for other similar laminated wood and other wood, sawn lengthwise, sliced or peeled, whether or not planed, sanded, spliced or end-jointed, of a thickness of ≤ 6 mm (excluding tropical wood specified in Subheading Note 2 to this chapter and coniferous wood)",1029120
-202504,502,"United States,440929,Wood, incl. strips and friezes for parquet flooring, not assembled, continuously shaped tongued,grooved,rebated,chamfered,V-jointed beaded,moulded,rounded or the like"" along any of its edges,ends or faces",whether or not planed,"sanded or end-jointed (excluding coniferous wood and bamboo)""",3560
+202504,502,United States,440929,"Wood, incl. strips and friezes for parquet flooring, not assembled, continuously shaped tongued,grooved,rebated,chamfered,V-jointed beaded,moulded,rounded or the like"" along any of its edges,ends or faces,whether or not planed,sanded or end-jointed (excluding coniferous wood and bamboo)""",3560
 202504,502,United States,441011,"Particle board of wood, whether or not agglomerated with resins or other organic binding substances (excluding oriented strand board and waferboard, fibreboard and cellular wood panels)",115874
-202504,502,"United States,441012","Oriented strand board OSB""","of wood""",1472
+202504,502,United States,441012,"Oriented strand board OSB"",of wood""",1472
 202504,502,United States,441019,"Waferboard and similar board, of wood, whether or not agglomerated with resins or other organic binding substances (excluding particle board, oriented strand board, fibreboard and cellular wood panels)",1598
 202504,502,United States,441112,Medium density fibreboard (MDF) of a thickness not exceeding 5 mm,1166
 202504,502,United States,441113,Medium density fibreboard (MDF) of a thickness exceeding 5 mm but not exceeding 9 mm,687
@@ -1208,7 +1208,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,481031,"Kraft paper and paperboard, bleached uniformly throughout the mass and containing ＞ 95% chemically processed wood fibres by weight in relation to the total fibre content, coated on one or both sides with kaolin or other inorganic substances, in rolls or in square or rectangular sheets, of any size, weighing ≤ 150 g/m2 (excluding that for writing, printing or other graphic purposes)",3929
 202504,502,United States,481032,"Kraft paper and paperboard, bleached uniformly throughout the mass and containing ＞ 95% chemically processed wood fibres by weight in relation to the total fibre content, coated on one or both sides with kaolin or other inorganic substances, in rolls or in square or rectangular sheets, of any size, weighing ＞ 150 g/m2 (excluding that for writing, printing or other graphic purposes)",3749565
 202504,502,United States,481039,"Kraft paper and paperboard, coated on one or both sides with kaolin or other inorganic substances, in rolls or in square or rectangular sheets, of any size (excluding that for writing, printing or other graphic purposes; paper and paperboard bleached uniformly in the mass and containing ＞ 95% chemically processed wood fibres by weight in relation to the total fibre content)",23755095
-202504,502,"United States,481099,Paper and paperboard, coated on one or both sides with kaolin China clay"" or other inorganic substances,with or without a binder,and with no other coating,whether or not surface-coloured,surface-decorated or printed,in rolls or in square or rectangular sheets,of any size (excluding that for writing,printing or other graphic purposes,kraft paper and paperboard",multi-ply paper and paperboard,"and with no other coating)""",458324
+202504,502,United States,481099,"Paper and paperboard, coated on one or both sides with kaolin China clay"" or other inorganic substances,with or without a binder,and with no other coating,whether or not surface-coloured,surface-decorated or printed,in rolls or in square or rectangular sheets,of any size (excluding that for writing,printing or other graphic purposes,kraft paper and paperboard,multi-ply paper and paperboard,and with no other coating)""",458324
 202504,502,United States,481141,"Self-adhesive paper and paperboard, surface-coloured, surface-decorated or printed, in rolls or in square or rectangular sheets, of any size",11288693
 202504,502,United States,481149,"Gummed or adhesive paper and paperboard, surface-coloured, surface-decorated or printed, in rolls or in square or rectangular sheets, of any size",61407
 202504,502,United States,481151,"Paper and paperboard, coated or impregnated or covered with plastics,bleached, weighing more than 150 g/m2",11664171
@@ -1328,12 +1328,12 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,540248,"Other, of polypropylene",16628
 202504,502,United States,540249,"Other,Filament yarn of polypropylene, incl. monofilament of ＜ 67 decitex, single, untwisted or with a twist of ≤ 50 turns per metre",39714
 202504,502,United States,540259,"Synthetic filament yarn, incl. synthetic monofilament of ＜ 67 decitex, single, with a twist of ＞ 50 turns per metre",14709477
-202504,502,"United States,540261","Multiple folded"" or cabled filament yarn of nylon or other polyamides","incl. monofilament of ＜ 67 decitex""",98949
-202504,502,"United States,540262","Multiple folded"" or cabled filament yarn of polyester","incl. monofilament of ＜ 67 decitex""",794
-202504,502,"United States,540269","Multiple folded"" or cabled synthetic filament yarn","incl. synthetic monofilament of ＜ 67 decitex""",105675
+202504,502,United States,540261,"Multiple folded"" or cabled filament yarn of nylon or other polyamides,incl. monofilament of ＜ 67 decitex""",98949
+202504,502,United States,540262,"Multiple folded"" or cabled filament yarn of polyester,incl. monofilament of ＜ 67 decitex""",794
+202504,502,United States,540269,"Multiple folded"" or cabled synthetic filament yarn,incl. synthetic monofilament of ＜ 67 decitex""",105675
 202504,502,United States,540310,High tenacity yarn of viscose rayon,140
 202504,502,United States,540333,"Filament yarn of cellulose acetate, incl. monofilament of ＜ 67 decitex, single",32154487
-202504,502,"United States,540342","Multiple folded"" or cabled filament yarn of cellulose acetate","incl. monofilament of ＜ 67 decitex""",2351277
+202504,502,United States,540342,"Multiple folded"" or cabled filament yarn of cellulose acetate,incl. monofilament of ＜ 67 decitex""",2351277
 202504,502,United States,540411,Elastomeric monofilament of ≥ 67 decitex and with a cross sectional dimension of ≤ 1 mm,4524586
 202504,502,United States,540412,Polypropylene monofilament of ≥ 67 decitex and with a cross sectional dimension of ≤ 1 mm (excluding elastomers),71118
 202504,502,United States,540419,Synthetic monofilament of ≥ 67 decitex and with a cross sectional dimension of ≤ 1 mm (excluding of elastomers and polypropylene),5603281
@@ -1377,7 +1377,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,550610,"Staple fibres of nylon or other polyamides, carded, combed or otherwise processed for spinning",21635
 202504,502,United States,550810,"Sewing thread of synthetic staple fibres, whether or not put up for retail sale",3497
 202504,502,United States,550932,"Multiple folded"" or cabled yarn containing ≥ 85% acrylic or modacrylic staple fibres by weight (excluding sewing thread and yarn put up for retail sale)""",265
-202504,502,"United States,550942,Multiple folded"" or cabled yarn containing ≥ 85% synthetic staple fibres by weight (excluding sewing thread,yarn put up for retail sale and yarn of acrylic,modacrylic",polyester,"nylon or other polyamide staple fibres)""",48126
+202504,502,United States,550942,"Multiple folded"" or cabled yarn containing ≥ 85% synthetic staple fibres by weight (excluding sewing thread,yarn put up for retail sale and yarn of acrylic,modacrylic,polyester,nylon or other polyamide staple fibres)""",48126
 202504,502,United States,550999,"Yarn containing predominantly, but ＜ 85% synthetic staple fibres by weight, other than that mixed principally or solely with cotton, wool or fine animal hair (excluding sewing thread, yarn put up for retail sale and yarn of polyester, acrylic or modacrylic staple fibres)",789
 202504,502,United States,551211,"Woven fabrics containing ≥ 85% polyester staple fibres by weight, unbleached or bleached",108390
 202504,502,United States,551219,"Woven fabrics containing ≥ 85% polyester staple fibres by weight, dyed, made of yarn of different colours, or printed",4236486
@@ -1434,7 +1434,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,570242,"Carpets and other floor coverings, of man-made textile materials, woven, not tufted or flocked, of pile construction, made up (excluding Kelem, Schumacks, Karamanie and similar hand-woven rugs)",747627
 202504,502,United States,570292,"Carpets and other floor coverings, of man-made textile materials, woven, not tufted or flocked, not of pile construction, made up (excluding Kelem, Schumacks, Karamanie and similar hand-woven rugs)",1560
 202504,502,United States,570299,"Carpets and other floor coverings, of vegetable textile materials or coarse animal hair, woven, not tufted or flocked, not of pile construction, made up (excluding Kelem, Schumacks, Karamanie and similar hand-woven rugs, and floor coverings of coconut fibres coir"")""",72
-202504,502,"United States,570310","Carpets and other floor coverings, of wool or fine animal hair, tufted needle punched""","whether or not made up""",85271
+202504,502,United States,570310,"Carpets and other floor coverings, of wool or fine animal hair, tufted needle punched"",whether or not made up""",85271
 202504,502,United States,570329,"Carpets and other floor coverings,tufted, of nylon or other polyamides",41201
 202504,502,United States,570331,"Turf,tufted, of other man-made textile materials",4262
 202504,502,United States,570339,"Carpets and other floor coverings,tufted, of other man-made textile materials",612
@@ -1465,7 +1465,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,590210,"Tyre cord fabric of high-tenacity yarn of nylon or other polyamides, whether or not dipped or impregnated with rubber or plastic",4230
 202504,502,United States,590310,"Textile fabrics impregnated, coated, covered or laminated with polyvinyl chloride"" (excluding wallcoverings of textile materials impregnated or covered with poly""vinyl chloride""; floor coverings consisting of a textile backing and a top layer or covering of poly""vinyl chloride"")""",1205411
 202504,502,United States,590320,"Textile fabrics impregnated, coated, covered or laminated with polyurethane (excluding wallcoverings of textile materials impregnated or covered with polyurethane; floor coverings consisting of a textile backing and a top layer or covering of polyurethane)",869131
-202504,502,"United States,590390","Textile fabrics impregnated, coated, covered or laminated with plastics other than polyvinyl chloride"" or polyurethane (excluding tyre cord fabric of high-tenacity yarn of nylon or other polyamides","polyesters or viscose rayon; wallcoverings of textile materials impregnated or covered with plastic; floor coverings consisting of a textile backing and a top layer or covering of plastics)""",15444248
+202504,502,United States,590390,"Textile fabrics impregnated, coated, covered or laminated with plastics other than polyvinyl chloride"" or polyurethane (excluding tyre cord fabric of high-tenacity yarn of nylon or other polyamides,polyesters or viscose rayon; wallcoverings of textile materials impregnated or covered with plastic; floor coverings consisting of a textile backing and a top layer or covering of plastics)""",15444248
 202504,502,United States,590500,Textile wall coverings.,29427
 202504,502,United States,590610,Adhesive tape of a width not exceeding 20 cm,403843
 202504,502,United States,590691,"Knitted or crocheted textile fabrics, rubberised, n.e.s.",197278
@@ -1494,11 +1494,11 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,600390,Knitted or crocheted fabrics of a width of ≤ 30 cm,594
 202504,502,United States,600410,"Knitted or crocheted fabrics, of a width of ＞ 30 cm, containing ≥ 5% by weight elastomeric yarn",905414
 202504,502,United States,600490,"Knitted or crocheted fabrics, of a width of ＞ 30 cm, containing ≥ 5% by weight elastomeric yarn and rubber thread or rubber thread only",582
-202504,502,"United States,600521","Unbleached or bleached cotton warp knit fabrics incl. those made on galloon knitting machines""","of a width of ＞ 30 cm""",1291
-202504,502,"United States,600522","Dyed cotton warp knit fabrics incl. those made on galloon knitting machines""","of a width of ＞ 30 cm""",1205
-202504,502,"United States,600536","Unbleached or bleached warp knit fabrics of synthetic fibres incl. those made on galloon knitting machines""","of a width of ＞ 30 cm""",742874
-202504,502,"United States,600537","Dyed warp knit fabrics of synthetic fibres incl. those made on galloon knitting machines""","of a width of ＞ 30 cm""",1617701
-202504,502,"United States,600542","Dyed warp knit fabrics of artificial fibres incl. those made on galloon knitting machines""","of a width of ＞ 30 cm""",188
+202504,502,United States,600521,"Unbleached or bleached cotton warp knit fabrics incl. those made on galloon knitting machines"",of a width of ＞ 30 cm""",1291
+202504,502,United States,600522,"Dyed cotton warp knit fabrics incl. those made on galloon knitting machines"",of a width of ＞ 30 cm""",1205
+202504,502,United States,600536,"Unbleached or bleached warp knit fabrics of synthetic fibres incl. those made on galloon knitting machines"",of a width of ＞ 30 cm""",742874
+202504,502,United States,600537,"Dyed warp knit fabrics of synthetic fibres incl. those made on galloon knitting machines"",of a width of ＞ 30 cm""",1617701
+202504,502,United States,600542,"Dyed warp knit fabrics of artificial fibres incl. those made on galloon knitting machines"",of a width of ＞ 30 cm""",188
 202504,502,United States,600610,"Fabrics, knitted or crocheted, of a width of ＞ 30 cm, of wool or fine animal hair",211
 202504,502,United States,600621,"Unbleached or bleached cotton fabrics, knitted or crocheted, of a width of ＞ 30 cm",390
 202504,502,United States,600622,"Dyed cotton fabrics, knitted or crocheted, of a width of ＞ 30 cm",20725
@@ -1562,7 +1562,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,610892,"Women's or girls' négligés, bathrobes, dressing gowns, housejackets and similar articles of man-made fibres, knitted or crocheted (excluding vests, slips, petticoats, briefs and panties, nightdresses, pyjamas, brassiéres, girdles, corsets and similar articles)",13760
 202504,502,United States,610910,"T-shirts, singlets and other vests of cotton, knitted or crocheted",5746903
 202504,502,United States,610990,"T-shirts, singlets and other vests of textile materials, knitted or crocheted (excluding cotton)",2151359
-202504,502,"United States,611011","Jerseys, pullovers, cardigans, waistcoats and similar articles, of hair of Kashmir cashmere"" goats","knitted or crocheted (excluding quilted articles)""",122471
+202504,502,United States,611011,"Jerseys, pullovers, cardigans, waistcoats and similar articles, of hair of Kashmir cashmere"" goats,knitted or crocheted (excluding quilted articles)""",122471
 202504,502,United States,611012,"Jerseys, pullovers, cardigans, waistcoats and similar articles, of fine animal hair, knitted or crocheted (excluding from hair of Kashmir cashmere"" goats and quilted articles)""",14959
 202504,502,United States,611019,"Jerseys, pullovers, cardigans, waistcoats and similar articles, of cotton, knitted or crocheted (excluding wadded waistcoats)",1636
 202504,502,United States,611020,"Jerseys, pullovers, cardigans, waistcoats and similar articles, of man-made fibres, knitted or crocheted (excluding wadded waistcoats)",2106765
@@ -1814,13 +1814,13 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,700232,"Tubes of glass having a linear coefficient of expansion ≤ 5 x 10-6 per kelvin within a temperature range of 0°C to 300°C, unworked (excluding tubes of glass having a linear coefficient of expansion ≤ 5 x 10-6 per kelvin within a temperature range of 0°C to 300°C)",999344
 202504,502,United States,700239,"Tubes of glass, unworked (excluding tubes of glass having a linear coefficient of expansion ≤ 5 x 10-6 per kelvin within a temperature range of 0°C to 300°C or of fused quartz or other fused silica)",1587475
 202504,502,United States,700312,"Coloured throughout the mass (body tinted), opacified, flashed or having an absorbent, reflecting or nonreflecting layer",459
-202504,502,"United States,700319,Cast glass and rolled glass, in non-wired sheets, not otherwise worked (excluding glass coloured throughout the mass body tinted"",opacified",flashed or having an absorbent,"reflecting or non-reflecting layer)""",229602192
+202504,502,United States,700319,"Cast glass and rolled glass, in non-wired sheets, not otherwise worked (excluding glass coloured throughout the mass body tinted"",opacified,flashed or having an absorbent,reflecting or non-reflecting layer)""",229602192
 202504,502,United States,700490,"Sheets of glass, drawn or blown, but not otherwise worked",284070
 202504,502,United States,700510,"Nonwired glass, having an absorbent, reflecting or nonreflecting layer",449623
 202504,502,United States,700529,"Float glass and surface ground and polished glass, in sheets, but not otherwise worked, other",51353
 202504,502,United States,700600,"Glass of heading 70.03, 70.04 or 70.05, bent, edgeworked,  engraved, drilled, enamelled or otherwise worked, but not  framed or fitted with other materials.",42327
-202504,502,"United States,700711,Toughened tempered"" safety glass,of size and shape suitable for incorporation in motor vehicles,aircraft",spacecraft,"vessels and other vehicles""",4463818
-202504,502,"United States,700719,Toughened tempered"" safety glass (excluding glass of size and shape suitable for incorporation in motor vehicles,aircraft,spacecraft,vessels and other vehicles,and lenses for spectacles and goggles",etc.,"and for clocks and watches)""",821239
+202504,502,United States,700711,"Toughened tempered"" safety glass,of size and shape suitable for incorporation in motor vehicles,aircraft,spacecraft,vessels and other vehicles""",4463818
+202504,502,United States,700719,"Toughened tempered"" safety glass (excluding glass of size and shape suitable for incorporation in motor vehicles,aircraft,spacecraft,vessels and other vehicles,and lenses for spectacles and goggles,etc.,and for clocks and watches)""",821239
 202504,502,United States,700721,"Laminated safety glass, of size and shape suitable for incorporation in motor vehicles, aircraft, spacecraft, vessels and other vehicles (excluding multiple-walled insulating units of glass)",3568730
 202504,502,United States,700729,"Laminated safety glass (excluding glass of size and shape suitable for incorporation in motor vehicles, aircraft, spacecraft, vessels or other vehicles, multiple-walled insulating units)",3143
 202504,502,United States,700800,Multiplewalled insulating units of glass.,3052
@@ -1834,9 +1834,9 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,701310,"Glassware of glass ceramics, of a kind used for table, kitchen, toilet, office, indoor decoration or similar purposes (excluding goods of heading 7018, cooking hobs, leaded lights and the like, lighting fittings and parts thereof, atomizers for perfume and the like)",29322
 202504,502,United States,701328,"Drinking glasses, stemware (excluding of glass ceramics or of lead crystal)",1996
 202504,502,United States,701337,Drinking glasses (excluding glasses of glass ceramics or of lead crystal and stemware),12551
-202504,502,"United States,701341","Glassware of lead crystal, of a kind used for table or kitchen purposes (excluding articles of heading 7018, drinking glasses, glass preserving jars sterilising jars""","vacuum flasks and other vacuum vessels)""",486
-202504,502,"United States,701342","Glassware for table or kitchen purposes of glass having a linear coefficient of expansion ≤ 5 x 10 -6 per kelvin within a temperature range of 0°C to 300°C (excluding glassware of glass ceramics or lead crystal, articles of heading 7018, drinking glasses, glass preserving jars sterilising jars""","vacuum flasks and other vacuum vessels)""",1363657
-202504,502,"United States,701349","Glassware for table or kitchen purposes (excluding glass having a linear coefficient of expansion ≤ 5 x 10 -6 per kelvin within a temperature range of 0°C to 300°C, glassware of glass ceramics or lead crystal, articles of heading 7018, drinking glasses, glass preserving jars sterilising jars""","vacuum flasks and other vacuum vessels)""",154487
+202504,502,United States,701341,"Glassware of lead crystal, of a kind used for table or kitchen purposes (excluding articles of heading 7018, drinking glasses, glass preserving jars sterilising jars"",vacuum flasks and other vacuum vessels)""",486
+202504,502,United States,701342,"Glassware for table or kitchen purposes of glass having a linear coefficient of expansion ≤ 5 x 10 -6 per kelvin within a temperature range of 0°C to 300°C (excluding glassware of glass ceramics or lead crystal, articles of heading 7018, drinking glasses, glass preserving jars sterilising jars"",vacuum flasks and other vacuum vessels)""",1363657
+202504,502,United States,701349,"Glassware for table or kitchen purposes (excluding glass having a linear coefficient of expansion ≤ 5 x 10 -6 per kelvin within a temperature range of 0°C to 300°C, glassware of glass ceramics or lead crystal, articles of heading 7018, drinking glasses, glass preserving jars sterilising jars"",vacuum flasks and other vacuum vessels)""",154487
 202504,502,United States,701391,"Glassware, of lead crystal, of a kind used for toilet, office, indoor decoration or similar purposes (excluding glassware of a kind used for table or kitchen purposes, glassware of glass ceramics or lead crystal, articles of heading 7018, mirrors, leaded lights and the like, lighting fittings and parts thereof, atomizers for perfume and the like)",55697
 202504,502,United States,701399,"Glassware of a kind used for toilet, office, indoor decoration or similar purposes (excluding glassware of lead crystal or of a kind used for table or kitchen purposes, articles of heading 7018, mirrors, leaded lights and the like, lighting fittings and parts thereof, atomizers for perfume and the like)",83803
 202504,502,United States,701400,"Signalling glassware and optical elements of glass (other than those of heading 70.15), not optically worked.",5898000
@@ -1861,7 +1861,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,701971,"Thin sheets voiles"" of irregularly laminated glass fibres""",956580
 202504,502,United States,701972,Other compact fabrics,2724899
 202504,502,United States,701980,Glass wool and articles,17444394
-202504,502,"United States,701990,Glass fibres, incl. glass wool, and articles thereof (excluding staple fibres, rovings, yarn, chopped strands, woven fabrics, incl. narrow fabrics, thin sheets voiles"",webs,mats,mattresses and boards and similar nonwoven products,mineral wool and articles thereof,electrical insulators or parts thereof,optical fibres,fibre bundles or cable",brushes of glass fibres,"and dolls' wigs)""",37187857
+202504,502,United States,701990,"Glass fibres, incl. glass wool, and articles thereof (excluding staple fibres, rovings, yarn, chopped strands, woven fabrics, incl. narrow fabrics, thin sheets voiles"",webs,mats,mattresses and boards and similar nonwoven products,mineral wool and articles thereof,electrical insulators or parts thereof,optical fibres,fibre bundles or cable,brushes of glass fibres,and dolls' wigs)""",37187857
 202504,502,United States,702000,Other articles of glass,40223896
 202504,502,United States,710122,"Cultured pearls, worked, whether or not graded, but not strung, mounted or set, worked cultured pearls, temporarily strung for convenience of transport",304
 202504,502,United States,710310,"Precious stones and semi-precious stones, unworked or simply sawn or roughly shaped, whether or not graded (excluding diamonds and imitation precious stones and semi-precious stones)",665491
@@ -1892,7 +1892,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,711411,"Articles of goldsmiths' or silversmiths' wares or parts thereof, of silver, whether or not plated or clad with other precious metal (excluding jewellery, watch-and clockmakers' wares, musical instruments, weapons, perfume atomizers and heads for these, original sculptures or statuary, collectors' pieces and antiques)",54107
 202504,502,United States,711590,"Articles of precious metal or of metal clad with precious metal, n.e.s.",24844539
 202504,502,United States,711610,"Articles of natural or cultured pearls, n.e.s.",48370
-202504,502,"United States,711620,Articles of precious or semi-precious stones natural","synthetic or reconstructed""","n.e.s.""",913012
+202504,502,United States,711620,"Articles of precious or semi-precious stones natural,synthetic or reconstructed"",n.e.s.""",913012
 202504,502,United States,711711,"Cuff links and studs, of base metal, whether or not clad with silver, gold or platinum",2503
 202504,502,United States,711719,"Imitation jewellery, of base metal, whether or not plated with precious metal (excluding cuff links and studs)",2701591
 202504,502,United States,711790,"Imitation jewellery (excluding jewellery, of base metal, whether or not clad with silver, gold or platinum)",145080
@@ -1909,24 +1909,24 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,720826,"Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, in coils, simply hot-rolled, not clad, plated or coated, of a thickness of ≥ 3 mm but ＜ 4,75 mm, pickled, without patterns in relief",7634
 202504,502,United States,720827,"Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, in coils, simply hot-rolled, not clad, plated or coated, of a thickness of ＜ 3 mm, pickled, without patterns in relief",125373
 202504,502,United States,720851,"Flat-rolled products of iron or non-alloy steel, of a width ≥ 600 mm, not in coils, simply hot-rolled, not clad, plated or coated, of a thickness of ＞ 10 mm, without patterns in relief",70622
-202504,502,"United States,720916,Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, in coils, simply cold-rolled cold-reduced"",not clad",plated or coated,"of a thickness of ＞ 1 mm but ＜ 3 mm""",8639
-202504,502,"United States,720917,Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, in coils, simply cold-rolled cold-reduced"",not clad",plated or coated,"0.5mm≤thk＜15mm""",823016
-202504,502,"United States,720925,Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, not in coils, simply cold-rolled cold-reduced"",not clad",plated or coated,"of a thickness of ≥ 3 mm""",14331
-202504,502,"United States,720926,Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, not in coils, simply cold-rolled cold-reduced"",not clad",plated or coated,"of a thickness of ＞ 1 mm but ＜ 3 mm""",43295
-202504,502,"United States,720927,Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, not in coils, simply cold-rolled cold-reduced"",not clad,plated or coated",of a thickness of ≥ 0,"5 mm but ≤ 1 mm""",363102
-202504,502,"United States,720990,Flat-rolled products of iron or steel, of a width of ≥ 600 mm, cold-rolled cold-reduced"",and further worked",but not clad,"plated or coated""",27167
-202504,502,"United States,721030","Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, hot-rolled or cold-rolled cold-reduced""","electrolytically plated or coated with zinc""",707744
-202504,502,"United States,721049,Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, hot-rolled or cold-rolled cold-reduced""",not corrugated,"plated or coated with zinc (excluding electrolytically plated or coated with zinc)""",48164
-202504,502,"United States,721090,Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, hot-rolled or cold-rolled cold-reduced"",clad,plated or coated (excluding tinned,plated or coated with lead,zinc,chromium oxides,chromium and chromium oxides,or aluminium",painted,"varnished or coated with plastics)""",23044186
+202504,502,United States,720916,"Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, in coils, simply cold-rolled cold-reduced"",not clad,plated or coated,of a thickness of ＞ 1 mm but ＜ 3 mm""",8639
+202504,502,United States,720917,"Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, in coils, simply cold-rolled cold-reduced"",not clad,plated or coated,0.5mm≤thk＜15mm""",823016
+202504,502,United States,720925,"Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, not in coils, simply cold-rolled cold-reduced"",not clad,plated or coated,of a thickness of ≥ 3 mm""",14331
+202504,502,United States,720926,"Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, not in coils, simply cold-rolled cold-reduced"",not clad,plated or coated,of a thickness of ＞ 1 mm but ＜ 3 mm""",43295
+202504,502,United States,720927,"Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, not in coils, simply cold-rolled cold-reduced"",not clad,plated or coated,of a thickness of ≥ 0,5 mm but ≤ 1 mm""",363102
+202504,502,United States,720990,"Flat-rolled products of iron or steel, of a width of ≥ 600 mm, cold-rolled cold-reduced"",and further worked,but not clad,plated or coated""",27167
+202504,502,United States,721030,"Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, hot-rolled or cold-rolled cold-reduced"",electrolytically plated or coated with zinc""",707744
+202504,502,United States,721049,"Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, hot-rolled or cold-rolled cold-reduced"",not corrugated,plated or coated with zinc (excluding electrolytically plated or coated with zinc)""",48164
+202504,502,United States,721090,"Flat-rolled products of iron or non-alloy steel, of a width of ≥ 600 mm, hot-rolled or cold-rolled cold-reduced"",clad,plated or coated (excluding tinned,plated or coated with lead,zinc,chromium oxides,chromium and chromium oxides,or aluminium,painted,varnished or coated with plastics)""",23044186
 202504,502,United States,721119,"Flat-rolled products of iron or non-alloy steel, of a width ＜ 600 mm, simply hot-rolled, not clad, plated or coated, of a thickness ＜ 4,75 mm (excluding wide flats"")""",162408
-202504,502,"United States,721123,Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, simply cold-rolled cold-reduced"",not clad,plated or coated",containing by weight ＜ 0,"25% of carbon""",254033
-202504,502,"United States,721190,Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"" and further worked",but not clad,"plated or coated""",53339
-202504,502,"United States,721210","Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced""","tinned""",48242
-202504,502,"United States,721220","Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced""","electrolytically plated or coated with zinc""",55846
-202504,502,"United States,721230","Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced""","tinned (excluding electrolytically plated or coated with zinc)""",1460228
-202504,502,"United States,721240,Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced""",painted,"varnished or coated with plastics""",1465170
-202504,502,"United States,721250,Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"",plated or coated (excluding tinned,plated or coated with zinc",painted,"varnished or coated with plastics)""",1666499
-202504,502,"United States,721260","Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced""","clad""",3520517
+202504,502,United States,721123,"Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, simply cold-rolled cold-reduced"",not clad,plated or coated,containing by weight ＜ 0,25% of carbon""",254033
+202504,502,United States,721190,"Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"" and further worked,but not clad,plated or coated""",53339
+202504,502,United States,721210,"Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"",tinned""",48242
+202504,502,United States,721220,"Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"",electrolytically plated or coated with zinc""",55846
+202504,502,United States,721230,"Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"",tinned (excluding electrolytically plated or coated with zinc)""",1460228
+202504,502,United States,721240,"Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"",painted,varnished or coated with plastics""",1465170
+202504,502,United States,721250,"Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"",plated or coated (excluding tinned,plated or coated with zinc,painted,varnished or coated with plastics)""",1666499
+202504,502,United States,721260,"Flat-rolled products of iron or non-alloy steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"",clad""",3520517
 202504,502,United States,721499,"Bars and rods, of iron or non-alloy steel, only hot-rolled, only hot-drawn or only hot-extruded (excluding of rectangular [other than square] cross-section and those containing indentations, ribs, grooves or other deformations produced during the rolling process, and of non-alloy free-cutting steel)",36284
 202504,502,United States,721510,"Bars and rods, of non-alloy free-cutting steel, not further worked than cold-formed or cold-finished",27840
 202504,502,United States,721550,"Bars and rods, of iron or non-alloy steel, not further worked than cold-formed or cold-finished (excluding of free-cutting steel)",23422
@@ -1942,11 +1942,11 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,721922,"Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than hot-rolled, not in coils, of a thickness of ≥ 4,75 mm and ≤ 10 mm",99230
 202504,502,United States,721923,"Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than hot-rolled, not in coils, of a thickness of ≥ 3 mm and ＜ 4,75 mm",8014
 202504,502,United States,721924,"Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than hot-rolled, not in coils, of a thickness of ＜ 3 mm",40823
-202504,502,"United States,721931,Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than cold-rolled cold-reduced""",of a thickness of ≥ 4,"75 mm""",16980
-202504,502,"United States,721932,Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than cold-rolled cold-reduced""",of a thickness of ≥ 3 mm but ＜ 4,"75 mm""",60670
-202504,502,"United States,721933","Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than cold-rolled cold-reduced""","of a thickness of ＞ 1 mm but ＜ 3 mm""",1899974
-202504,502,"United States,721934,Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than cold-rolled cold-reduced""",of a thickness of ≥ 0,"5 mm but ≤ 1 mm""",571818
-202504,502,"United States,721935,Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than cold-rolled cold-reduced""",of a thickness of ＜ 0,"5 mm""",789149
+202504,502,United States,721931,"Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than cold-rolled cold-reduced"",of a thickness of ≥ 4,75 mm""",16980
+202504,502,United States,721932,"Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than cold-rolled cold-reduced"",of a thickness of ≥ 3 mm but ＜ 4,75 mm""",60670
+202504,502,United States,721933,"Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than cold-rolled cold-reduced"",of a thickness of ＞ 1 mm but ＜ 3 mm""",1899974
+202504,502,United States,721934,"Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than cold-rolled cold-reduced"",of a thickness of ≥ 0,5 mm but ≤ 1 mm""",571818
+202504,502,United States,721935,"Flat-rolled products of stainless steel, of a width of ≥ 600 mm, not further worked than cold-rolled cold-reduced"",of a thickness of ＜ 0,5 mm""",789149
 202504,502,United States,721990,"Flat-rolled products of stainless steel, of a width of ≥ 600 mm, hot-rolled or cold-rolled cold-reduced"" and further worked""",2793533
 202504,502,United States,722011,"Flat-rolled products of stainless steel, of a width of ＜ 600 mm, not further worked than hot-rolled, of a thickness of ≥ 4,75 mm",3153
 202504,502,United States,722012,"Flat-rolled products of stainless steel, of a width of ＜ 600 mm, not further worked than hot-rolled, of a thickness of ＜ 4,75 mm",16048
@@ -1964,7 +1964,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,722550,"Flat-rolled products of alloy steel other than stainless, of a width of ≥ 600 mm, not further worked than hot-rolled, not in coils (excluding products of silicon-electrical steel)",122113
 202504,502,United States,722592,"Flat-rolled products of alloy steel other than stainless, of a width of ≥ 600 mm, hot-rolled or cold-rolled cold-reduced"" and electrolytically plated or coated with zinc (excluding products of silicon-electrical steel)""",12787
 202504,502,United States,722599,"Flat-rolled products of alloy steel other than stainless, of a width of ≥ 600 mm, hot-rolled or cold-rolled cold-reduced"" and plated or coated with zinc (excluding electrolytically plated or coated and products of silicon-electrical steel)""",328184
-202504,502,"United States,722619","Flat-rolled products of silicon-electrical steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced""","not grain-oriented""",76806
+202504,502,United States,722619,"Flat-rolled products of silicon-electrical steel, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"",not grain-oriented""",76806
 202504,502,United States,722691,"Flat-rolled products of alloy steel other than stainless, of a width of ＜ 600 mm, not further worked than hot-rolled (excluding products of high-speed steel or silicon-electrical steel)",39249
 202504,502,United States,722692,"Flat-rolled products of alloy steel other than stainless, of a width of ＜ 600 mm, not further worked than cold-rolled cold-reduced"" (excluding products of high-speed steel or silicon-electrical steel)""",273281
 202504,502,United States,722699,"Flat-rolled products of alloy steel other than stainless, of a width of ＜ 600 mm, hot-rolled or cold-rolled cold-reduced"" and further worked (excluding products of high-speed steel or silicon-electrical steel)""",1868879
@@ -1983,10 +1983,10 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,730411,"Line pipe of a kind used for oil or gas pipelines, seamless, of stainless steel",117460
 202504,502,United States,730422,"Drill pipe, seamless, of stainless steel, of a kind used in drilling for oil or gas",2652
 202504,502,United States,730431,"Tubes, pipes and hollow profiles, seamless, of circular cross-section, of iron or non-alloy steel, cold-drawn or cold-rolled cold-reduced"" (excluding cast iron products and line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used for drilling for oil or gas)""",45263
-202504,502,"United States,730441","Tubes, pipes and hollow profiles, seamless, of circular cross-section, of stainless steel, cold-drawn or cold-rolled cold-reduced"" (excluding line pipe of a kind used for oil or gas pipelines","casing and tubing of a kind used for drilling for oil or gas)""",4387474
+202504,502,United States,730441,"Tubes, pipes and hollow profiles, seamless, of circular cross-section, of stainless steel, cold-drawn or cold-rolled cold-reduced"" (excluding line pipe of a kind used for oil or gas pipelines,casing and tubing of a kind used for drilling for oil or gas)""",4387474
 202504,502,United States,730449,"Tubes, pipes and hollow profiles, seamless, of circular cross-section, of stainless steel, not cold-drawn or cold-rolled cold-reduced"" (excluding line pipe of a kind used for oil or gas pipelines or of a kind used for drilling for oil or gas)""",634430
-202504,502,"United States,730451","Tubes, pipes and hollow profiles, seamless, of circular cross-section, of alloy steel other than stainless, cold-drawn or cold-rolled cold-reduced"" (excluding line pipe of a kind used for oil or gas pipelines","casing and tubing of a kind used for drilling for oil)""",42116
-202504,502,"United States,730459","Tubes, pipes and hollow profiles, seamless, of circular cross-section, of alloy steel other than stainless, not cold-drawn or cold-rolled cold-reduced"" (excluding line pipe of a kind used for oil or gas pipelines","casing and tubing of a kind used for drilling for oil)""",36126
+202504,502,United States,730451,"Tubes, pipes and hollow profiles, seamless, of circular cross-section, of alloy steel other than stainless, cold-drawn or cold-rolled cold-reduced"" (excluding line pipe of a kind used for oil or gas pipelines,casing and tubing of a kind used for drilling for oil)""",42116
+202504,502,United States,730459,"Tubes, pipes and hollow profiles, seamless, of circular cross-section, of alloy steel other than stainless, not cold-drawn or cold-rolled cold-reduced"" (excluding line pipe of a kind used for oil or gas pipelines,casing and tubing of a kind used for drilling for oil)""",36126
 202504,502,United States,730490,"Tubes, pipes and hollow profiles, seamless, of non-circular cross-section, of iron or steel (excluding products of cast iron)",1631770
 202504,502,United States,730630,"Tubes, pipes and hollow profiles, welded, of circular cross-section, of iron or non-alloy steel (excluding products having internal and external circular cross-sections and an external diameter of ＞ 406,4 mm, or line pipe of a kind used for oil or gas pipelines or casing and tubing of a kind used in drilling for oil or gas)",238386
 202504,502,United States,730640,"Tubes, pipes and hollow profiles, welded, of circular cross-section, of stainless steel (excluding products having internal and external circular cross-sections and an external diameter of ＞ 406,4 mm, and products of a kind used for oil or gas pipelines or of a kind used in drilling for oil or gas)",3530512
@@ -2070,7 +2070,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,740610,Powders of nonlamellar structure,4213615
 202504,502,United States,740620,Powders of lamellar structure; flakes,872968
 202504,502,United States,740710,"Bars, rods and profiles, of refined copper, n.e.s.",121041
-202504,502,"United States,740721","Bars, rods and profiles, of copper-zinc base alloys brass""","n.e.s.""",18523
+202504,502,United States,740721,"Bars, rods and profiles, of copper-zinc base alloys brass"",n.e.s.""",18523
 202504,502,United States,740729,"Bars, rods and profiles of copper alloys, n.e.s. (excluding such articles of copper-zinc base alloys brass"")""",5508632
 202504,502,United States,740819,"Wire of refined copper, other",975367
 202504,502,United States,740821,Wire of copper-zinc base alloys (brass),2091915
@@ -2078,23 +2078,23 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,740829,"Wire of copper alloys (other than copper-zinc alloys [brass], copper-nickel alloys [cupro-nickel] or copper-nickel-zinc alloys [nickel silver])",235306
 202504,502,United States,740911,"Plates, sheets and strip, of refined copper, in coils, of a thickness of ＞ 0,15 mm",2111526
 202504,502,United States,740919,"Plates, sheets and strip, of refined copper, not in coils, of a thickness of ＞ 0,15 mm",320411
-202504,502,"United States,740921,Plates, sheets and strip, of copper-zinc base alloys brass"",of a thickness of ＞ 0",15 mm,"in coils""",49808
-202504,502,"United States,740929,Plates, sheets and strip, of copper-zinc base alloys brass"",of a thickness of ＞ 0",15 mm,"not in coils""",2555
-202504,502,"United States,740940,Plates, sheets and strip, of copper-nickel base alloys cupro-nickel"" or copper-nickel-zinc base alloys ""nickel silver"",of a thickness of ＞ 0",15 mm,"not in coils""",2644412
+202504,502,United States,740921,"Plates, sheets and strip, of copper-zinc base alloys brass"",of a thickness of ＞ 0,15 mm,in coils""",49808
+202504,502,United States,740929,"Plates, sheets and strip, of copper-zinc base alloys brass"",of a thickness of ＞ 0,15 mm,not in coils""",2555
+202504,502,United States,740940,"Plates, sheets and strip, of copper-nickel base alloys cupro-nickel"" or copper-nickel-zinc base alloys ""nickel silver"",of a thickness of ＞ 0,15 mm,not in coils""",2644412
 202504,502,United States,740990,"Plates, sheets and strip, of copper alloys, of a thickness of ＞ 0,15 mm, other",6666169
 202504,502,United States,741011,"Refined copper foil, not backed, of a thickness of ≤ 0,15 mm",15912839
 202504,502,United States,741012,"Copper alloy foil, not backed, of a thickness of ≤ 0,15 mm",8048752
-202504,502,"United States,741021","Refined copper foil, backed, of a thickness excluding any backing"" of ≤ 0","15 mm""",18957029
-202504,502,"United States,741022","Copper alloy foil, backed, of a thickness excluding any backing"" of ≤ 0","15 mm""",2948
+202504,502,United States,741021,"Refined copper foil, backed, of a thickness excluding any backing"" of ≤ 0,15 mm""",18957029
+202504,502,United States,741022,"Copper alloy foil, backed, of a thickness excluding any backing"" of ≤ 0,15 mm""",2948
 202504,502,United States,741110,Tubes and pipes of refined copper,1972704
 202504,502,United States,741121,"Tubes and pipes of copper-zinc base alloys brass""""",184766
 202504,502,United States,741122,"Tubes and pipes of copper-nickel base alloys cupro-nickel"" or copper-nickel-zinc base alloys ""nickel silver""""",4221760
-202504,502,"United States,741129","Tubes and pipes of copper alloys (excluding copper-zinc base alloys brass""","copper-nickel base alloys ""cupro-nickel"" and copper-nickel-zinc base alloys ""nickel silver"")""",3594767
-202504,502,"United States,741210,Refined copper tube or pipe fittings e.g.,couplings",elbows,"sleeves""""",165563
-202504,502,"United States,741220,Copper alloy tube or pipe fittings e.g.,couplings",elbows,"sleeves""""",6052203
+202504,502,United States,741129,"Tubes and pipes of copper alloys (excluding copper-zinc base alloys brass"",copper-nickel base alloys ""cupro-nickel"" and copper-nickel-zinc base alloys ""nickel silver"")""",3594767
+202504,502,United States,741210,"Refined copper tube or pipe fittings e.g.,couplings,elbows,sleeves""""",165563
+202504,502,United States,741220,"Copper alloy tube or pipe fittings e.g.,couplings,elbows,sleeves""""",6052203
 202504,502,United States,741300,"Stranded wire, cables, plaited bands and the like, of copper, not electrically insulated.",1382692
 202504,502,United States,741510,"Nails and tacks, drawing pins, staples and similar articles",91672
-202504,502,"United States,741521","Washers, incl. spring washers and spring lock washers""","of copper""",2275150
+202504,502,United States,741521,"Washers, incl. spring washers and spring lock washers"",of copper""",2275150
 202504,502,United States,741529,"Rivets, cotters, cotter pins and the like, not threaded, of copper (excluding spring washers and spring lock washers)",2207283
 202504,502,United States,741533,"Screws, bolts, nuts and similar articles, threaded, of copper (other than screw hooks, ring- and eyebolts, lag screws, plugs, bungs and the like, with screw thread)",1643851
 202504,502,United States,741539,"Screw hooks, screw rings and the like, threaded, of copper (excluding standard screws and bolts and nuts)",660250
@@ -2293,7 +2293,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,840890,Other engines,230133513
 202504,502,United States,840910,"Parts suitable for use solely or principally with internal combustion piston engine for aircraft, n.e.s.",4320468
 202504,502,United States,840991,"Parts suitable for use solely or principally with spark-ignition internal combustion piston engine, n.e.s.",27847470
-202504,502,"United States,840999","Parts suitable for use solely or principally with compression-ignition internal combustion piston engine diesel or semi-diesel engine""","n.e.s.""",102939144
+202504,502,United States,840999,"Parts suitable for use solely or principally with compression-ignition internal combustion piston engine diesel or semi-diesel engine"",n.e.s.""",102939144
 202504,502,United States,841112,Turbojets of a thrust exceeding 25 kN,600864878
 202504,502,United States,841181,"Gas turbines of a power not exceeding 5,000 kW",53487282
 202504,502,United States,841191,"Parts of turbojets or turbopropellers, n.e.s.",2765818167
@@ -2473,7 +2473,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,845819,"Horizontal lathes, incl. turning centres, for removing metal, not numerically controlled",2373882
 202504,502,United States,846022,"Centreless grinding machines for finishing metal, numerically controlled (other than gear finishing machines)",5447033
 202504,502,United States,846029,"Grinding machines, for working metals, metal carbides or cermets, in which the positioning in any one axis can be set up to an accuracy of at least 0,01 mm, not numerically controlled (excluding flat-surface grinding machines and gear cutting, gear grinding and gear finishing machines)",73132
-202504,502,"United States,846031","Sharpening tool or cutter grinding"" machines","numerically controlled""",6682808
+202504,502,United States,846031,"Sharpening tool or cutter grinding"" machines,numerically controlled""",6682808
 202504,502,United States,846090,"Machines for deburring, grinding or polishing metals, metal carbides or cermets (excluding grinding machines in which the positioning in any one axis can be set up to an accuracy of at least 0,01 mm, gear cutting, gear grinding or gear finishing machines and machines for working in the hand)",1754357
 202504,502,United States,846150,Sawing or cuttingoff machines,2434529
 202504,502,United States,846190,"Planing machines and other machine tools for working metals, metal carbides or cermets by removing material, n.e.s.",1435
@@ -3085,7 +3085,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202504,502,United States,940592,"Parts of lamps and lighting fittings, illuminated signs and nameplates and the like, of plastics, n.e.s.",4577206
 202504,502,United States,940599,"Parts of lamps and lighting fittings, illuminated signs and nameplates and the like, n.e.s.",1126176
 202504,502,United States,940690,"Prefabricated buildings, whether or not complete or already assembled (excl. of wood)",268574
-202504,502,"United States,950300","Tricycles, scooters, pedal cars and similar wheeled toys; dolls' carriages; dolls; other toys; reducedsize (scale"") models and similar recreational models","working or not; puzzles of all kinds.""",907031
+202504,502,United States,950300,"Tricycles, scooters, pedal cars and similar wheeled toys; dolls' carriages; dolls; other toys; reducedsize (scale"") models and similar recreational models,working or not; puzzles of all kinds.""",907031
 202504,502,United States,950420,Articles and accessories for billiards of all kinds,2906616
 202504,502,United States,950430,"Other games, operated by coins, banknotes, bank cards, tokens or by any other means of payment, other than automatic bowling alley equipment",1562703
 202504,502,United States,950440,Playing cards,3703388
