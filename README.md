@@ -19,13 +19,17 @@
 |---|---|---|---|---|
 | `hs8-imp-rmb` / `hs8-exp-rmb` | 8 | 进口 / 出口 | 人民币 | 2015-01 → 最新 |
 | `hs6-imp-rmb` / `hs6-exp-rmb` | 6 | 进口 / 出口 | 人民币 | 2015-01 → 最新 |
-| `hs6-imp-usd` / `hs6-exp-usd` | 6 | 进口 / 出口 | 美元 | 近 24 个月 |
-| `hs8-imp-usd` / `hs8-exp-usd` | 8 | 进口 / 出口 | 美元 | 近 24 个月 |
+| `hs6-imp-usd` / `hs6-exp-usd` | 6 | 进口 / 出口 | 美元 | 2015-01 → 最新 |
+| `hs8-imp-usd` / `hs8-exp-usd` | 8 | 进口 / 出口 | 美元 | 2015-01 → 最新 |
 | `hs4-imp-rmb` / `hs4-exp-rmb` | 4 | 进口 / 出口 | 人民币 | 近 24 个月 |
 | `hs4-imp-usd` / `hs4-exp-usd` | 4 | 进口 / 出口 | 美元 | 近 24 个月 |
 | `hs2-imp-rmb` / `hs2-exp-rmb` | 2（章） | 进口 / 出口 | 人民币 | 近 24 个月 |
 | `hs2-imp-usd` / `hs2-exp-usd` | 2（章） | 进口 / 出口 | 美元 | 近 24 个月 |
 | `us-hs6-imp-rmb` / `us-hs6-exp-rmb` | 6 | 进口 / 出口 | 人民币 | 近 24 个月（对美口径） |
+| `world-hs2-imp-rmb` / `world-hs2-exp-rmb` | 2（章） | 进口 / 出口 | 人民币 | 近 24 个月（贸易伙伴 × 章） |
+
+目前共 20 个数据集、约 1100 个 CSV。其中 HS6 / HS8 × 进/出 × 人民币/美元 这 8 个是深历史
+（2015-01 起，各 142 个月），其余是近 24 个月滚动。
 
 ## 字段
 
@@ -42,10 +46,33 @@ Date of data, Commodity code, Commodity, Quantity, Unit,
 Supplementary Quantity, Supplementary Unit, Renminbi Yuan | US dollar
 ```
 
+贸易伙伴维度（`world-hs2-*`）：
+
+```
+Date of data, Trading partner code, Trading partner, Commodity code, Commodity, Renminbi Yuan
+```
+
+- `Trading partner code`：海关自编的伙伴代码（如 502 美国、110 香港、116 日本）
+- 一行 = 某伙伴 × 某章；伙伴总量对同一文件按月加总即可得到
+
 - `Date of data`：统计月，`YYYYMM`
 - `Commodity code`：HS 编码，按数据集补零到 2/4/6/8 位
 - 金额单位为元 / 美元，已去掉千分位逗号（整数）
 - `Quantity` / `Supplementary Quantity`：第一/第二计量单位下的数量
+
+## 派生表（`_derived/`）
+
+| 文件 | 内容 |
+|---|---|
+| `_derived/top40-partners.csv` | 按最近 12 个月进出口合计排出的前 40 个贸易伙伴：`rank, partner_code, partner, import_rmb, export_rmb, total_rmb, share` |
+
+`share` 是占全部伙伴合计的比例（不含中国自身口径的行）。每放一次数自动重算，
+所以"Top 40"是可复算的滚动结果，不是人工挑选。当前 Top 40 合计约占 87%。
+
+## 放数记录（`_releases/`）
+
+`_releases/<YYYYMM>.csv`，字段 `month, detected_at, run`：这个月的数是什么时候被探到已发布的。
+攒几个月可以看出真实放数日期分布（海关并不固定在 20 号）。
 
 ## 更新节奏
 
