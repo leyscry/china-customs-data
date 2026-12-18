@@ -24,6 +24,28 @@
     "world-hs2-imp-rmb": 6364,
     "world-hs2-exp-rmb": 15437
   },
+  "sha256": {
+    "hs2-imp-rmb": "b3db239d932659e9",
+    "hs2-exp-rmb": "aa55a126224da83d",
+    "hs2-imp-usd": "4a9d354491a2b5e7",
+    "hs2-exp-usd": "d1cb523714a1e554",
+    "hs4-imp-rmb": "f61e2941d21af331",
+    "hs4-exp-rmb": "b8d324f3459a3019",
+    "hs4-imp-usd": "19227b0fdef5fbac",
+    "hs4-exp-usd": "c72cecc4c988d950",
+    "hs6-imp-rmb": "8a559646ec9f7a37",
+    "hs6-exp-rmb": "8680f6f8553b55bc",
+    "hs6-imp-usd": "b2a8464d88640f7d",
+    "hs6-exp-usd": "0c38dc774bde8175",
+    "hs8-imp-rmb": "396ddfc1895b6d58",
+    "hs8-exp-rmb": "98de0ee1a4306adf",
+    "hs8-imp-usd": "437e37081c1764a9",
+    "hs8-exp-usd": "364b0a71ffc782e0",
+    "us-hs6-imp-rmb": "c058382845e74ed4",
+    "us-hs6-exp-rmb": "3da1fa4930018b3e",
+    "world-hs2-imp-rmb": "595f3474c4305f18",
+    "world-hs2-exp-rmb": "1ef5b0092cda8da9"
+  },
   "site": {
     "hs2-imp-rmb": 97,
     "hs2-exp-rmb": 98,
@@ -48,5 +70,5 @@
   },
   "missing": [],
   "mismatch": [],
-  "checked_at": "2026-12-18T08:37:37+0000"
+  "checked_at": "2026-12-18T15:34:54+0000"
 }
