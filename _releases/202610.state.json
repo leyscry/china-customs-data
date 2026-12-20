@@ -1,6 +1,6 @@
 {
   "month": "202610",
-  "ok": true,
+  "ok": false,
   "checked_site": true,
   "rows": {
     "hs2-imp-rmb": 97,
@@ -63,12 +63,19 @@
     "hs8-exp-rmb": 7714,
     "hs8-imp-usd": 6751,
     "hs8-exp-usd": 7714,
-    "us-hs6-imp-rmb": 3056,
+    "us-hs6-imp-rmb": 3053,
     "us-hs6-exp-rmb": 3848,
     "world-hs2-imp-rmb": 6364,
     "world-hs2-exp-rmb": 15437
   },
   "missing": [],
-  "mismatch": [],
-  "checked_at": "2026-12-18T15:34:54+0000"
+  "mismatch": [
+    {
+      "dataset": "us-hs6-imp-rmb",
+      "local": 3056,
+      "site": 3053,
+      "why": "行数不一致"
+    }
+  ],
+  "checked_at": "2026-12-20T22:41:25+0000"
 }
