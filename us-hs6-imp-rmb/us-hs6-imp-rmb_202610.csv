@@ -9,8 +9,8 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,020322,"Hams, shoulders and cuts thereof, with bone in",51576314
 202610,502,United States,020329,Other frozen meat of swine,745719
 202610,502,United States,020629,"Other edible offal of bovine animals,frozen",10511840
-202610,502,United States,020649,"Other edible offal of swine,frozen",258032467
-202610,502,United States,020714,"Cuts and offal, frozen",128951827
+202610,502,United States,020649,"Other edible offal of swine,frozen",258029762
+202610,502,United States,020714,"Cuts and offal, frozen",128622374
 202610,502,United States,020727,"Cuts and offal of turkeys , frozen",4157756
 202610,502,United States,030119,Other ornamental fish,232135
 202610,502,United States,030311,"Sockeye salmon (red salmon) (Oncorhynchus nerka) ,frozen",188004
@@ -142,7 +142,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,152190,"Beeswax, other insect waxes and spermaceti",285666
 202610,502,United States,160100,"Sausages and similar products, of meat, meat offal,blood or insects; food preparations based on these products",105945
 202610,502,United States,160231,Meat or offal of turkeys,533764
-202610,502,United States,160232,Meat or offal of fowls of the species Gallus domesticus,177410923
+202610,502,United States,160232,Meat or offal of fowls of the species Gallus domesticus,176857794
 202610,502,United States,170199,"Cane or beet sugar and chemically pure sucrose, in solid form (excluding cane and beet sugar containing added flavouring or colouring and raw sugar)",369435
 202610,502,United States,170211,"Lactose in solid form and lactose syrup, not containing added flavouring or colouring matter, containing by weight 99% or more lactose, expressed as anhydrous lactose, calculated on the dry matter",70632550
 202610,502,United States,170219,"Lactose in solid form and lactose syrup, not containing added flavouring or colouring matter, containing by weight ＜ 99% lactose, expressed as anhydrous lactose, calculated on the dry matter",1042
@@ -206,7 +206,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,210420,Homogenised composite food preparations,8845
 202610,502,United States,210500,"Ice cream and other edible ice, whether or not containing cocoa.",631660
 202610,502,United States,210610,Protein concentrates and textured protein substances,3307475
-202610,502,United States,210690,"Food preparations, n.e.s.",788447760
+202610,502,United States,210690,"Food preparations, n.e.s.",788430410
 202610,502,United States,220110,"Mineral waters and aerated waters, not containing added sugar, other sweetening matter or flavoured",4985
 202610,502,United States,220190,"Ordinary natural water, not containing added sugar, other sweetening matter or flavoured; ice and snow (excluding mineral waters and aerated waters, sea water, distilled water, conductivity water or water of similar purity)",20829
 202610,502,United States,220210,"Waters, including mineral waters and aerated waters, containing added sugar or other sweetening matter or flavoured",568790
@@ -283,7 +283,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,271012,Light oils and preparations,6367029
 202610,502,United States,271019,"Medium oils and preparations, of petroleum or bituminous minerals, n.e.s.",35982445
 202610,502,United States,271020,"Petroleum oils and oils obtained from bituminous minerals (other than crude) and preparations not elsewhere specified or included, containing by weight 70% or more of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations, containing biodiesel, other than waste oils",456874
-202610,502,United States,271112,Liquefied propane,8672681632
+202610,502,United States,271112,Liquefied propane,8883883481
 202610,502,United States,271129,"Hydrocarbons in gaseous state, n.e.s. (excluding natural gas)",201158
 202610,502,United States,271210,Petroleum jelly,1482710
 202610,502,United States,271220,Paraffin wax containing by weight less than 0.75% of oil,2586878
@@ -419,7 +419,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,284990,"Carbides, whether or not chemically defined (excluding of calcium or silicon, and inorganic or organic compounds of mercury whether or not chemically defined)",284427
 202610,502,United States,285000,"Hydrides, nitrides, azides, silicides and borides, whether or not  chemically defined, other than compounds which are also  carbides of heading 28.49.",15660122
 202610,502,United States,285390,"Phosphides, whether or not chemically defined (excl. ferrophosphorus); inorganic compounds, incl. distilled or conductivity water and water of similar purity, n.e.s.; liquid air, whether or not rare gases have been removed; compressed air; amalgams (excl. amalgams of precious metals)",5077144
-202610,502,United States,290110,Saturated acyclic hydrocarbons,3911146442
+202610,502,United States,290110,Saturated acyclic hydrocarbons,3976484704
 202610,502,United States,290121,Ethylene,159651201
 202610,502,United States,290122,Propene (propylene),279648
 202610,502,United States,290123,Butene (butylene) and isomers thereof,384668
@@ -432,7 +432,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,290244,Mixed xylene isomers,2522
 202610,502,United States,290290,"Cyclic hydrocarbons (excluding cyclanes, cyclenes, benzene, toluene, xylenes, styrene, ethylbenzene and cumene)",856085
 202610,502,United States,290312,Dichloromethane (methylene chloride),48206
-202610,502,United States,290315,"Ethylene dichloride (ISO) (1,2dichloroethane)",17831828
+202610,502,United States,290315,"Ethylene dichloride (ISO) (1,2dichloroethane)",18036000
 202610,502,United States,290329,"Unsaturated chlorinated derivatives of acyclic hydrocarbons (excluding vinyl chloride chloroethylene"",trichloroethylene and tetrachloroethylene ""perchloroethylene"")""",1762236
 202610,502,United States,290342,Difluoromethane (HFC-32),1048374
 202610,502,United States,290343,"Fluoromethane (HFC-41), 1,2-difluoroethane (HFC-152) and 1,1-difluoroethane (HFC-152a)",1971650
@@ -521,7 +521,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,291550,"Propionic acid, its salts and esters",496
 202610,502,United States,291560,"Butanoic acids, pentanoic acids, their salts and esters",3095064
 202610,502,United States,291570,"Palmitic acid, stearic acid, their salts and esters",1023848
-202610,502,United States,291590,"Saturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding formic acid and acetic acid, mono-, di- or trichloroacetic acids, propionic acid, butanoic and pentanoic acids, palmitic and stearic acids, their salts and esters, and acetic anhydride)",12928513
+202610,502,United States,291590,"Saturated acyclic monocarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives (excluding formic acid and acetic acid, mono-, di- or trichloroacetic acids, propionic acid, butanoic and pentanoic acids, palmitic and stearic acids, their salts and esters, and acetic anhydride)",12929201
 202610,502,United States,291612,Esters of acrylic acid,1142387
 202610,502,United States,291613,Methacrylic acid and its salts,563316
 202610,502,United States,291614,Esters of methacrylic acid,420855
@@ -724,10 +724,10 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,330290,"Mixtures of odoriferous substances and mixtures, incl. alcoholic solutions, based on one or more of these substances, of a kind used as raw materials in industry (excluding food or drink industries)",12879142
 202610,502,United States,330300,Perfumes and toilet waters.,13087939
 202610,502,United States,330410,Lip makeup preparations,6120957
-202610,502,United States,330420,Eye makeup preparations,653353
+202610,502,United States,330420,Eye makeup preparations,651360
 202610,502,United States,330430,Manicure or pedicure preparations,4283
 202610,502,United States,330491,"Powders, whether or not compressed",9182601
-202610,502,United States,330499,"Beauty or make-up preparations and preparations for the care of the skin (other than medicaments), incl. sunscreen or suntan preparations (excluding medicaments, lip and eye make-up preparations, manicure or pedicure preparations and make-up or skin care powders, incl. baby powders)",440914220
+202610,502,United States,330499,"Beauty or make-up preparations and preparations for the care of the skin (other than medicaments), incl. sunscreen or suntan preparations (excluding medicaments, lip and eye make-up preparations, manicure or pedicure preparations and make-up or skin care powders, incl. baby powders)",440874737
 202610,502,United States,330510,Shampoos,9414267
 202610,502,United States,330520,Preparations for permanent waving or straightening,652
 202610,502,United States,330530,Hair lacquers,110685
@@ -774,7 +774,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,350510,Dextrins and other modified starches,19206822
 202610,502,United States,350520,"Glues based on starches, dextrins or other modified starches",146
 202610,502,United States,350610,"Products suitable for use as glues or adhesives, put up for retail sale as glues or adhesives, not exceeding a net weight of 1 kg",45852882
-202610,502,United States,350691,Adhesives based on polymers of headings 39.01 to 39.13 or on rubber,49717130
+202610,502,United States,350691,Adhesives based on polymers of headings 39.01 to 39.13 or on rubber,49717003
 202610,502,United States,350699,"Glues, prepared, and other prepared adhesives, n.e.s.",8646678
 202610,502,United States,350790,"Enzymes and prepared enzymes, n.e.s. (excluding rennet and concentrates thereof)",49846520
 202610,502,United States,360100,Propellent powders,9095748
@@ -838,7 +838,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,382100,"Prepared culture media for the development or maintenance of  microorganisms (including viruses and the like) or of plant,  human or animal cells.",71469867
 202610,502,United States,382212,"Diagnostic or laboratory reagents on a backing, prepared diagnostic or laboratory reagents whether or not on a backing, for Zika and other diseases transmitted by mosquitoes of the  genus Aedes",2032
 202610,502,United States,382213,"Diagnostic or laboratory reagents on a backing, prepared diagnostic or laboratory reagents whether or not on a backing, for blood-grouping",404108
-202610,502,United States,382219,"Other diagnostic or laboratory reagents attached to backing and dispensing reagents, whether or not attached to backing",664985059
+202610,502,United States,382219,"Other diagnostic or laboratory reagents attached to backing and dispensing reagents, whether or not attached to backing",665019101
 202610,502,United States,382290,Certified reference sample,12240966
 202610,502,United States,382311,Stearic acid,65212
 202610,502,United States,382312,Oleic acid,38318
@@ -853,7 +853,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,390110,Polyethylene having a specific gravity of less than 0.94,422831902
 202610,502,United States,390120,Polyethylene having a specific gravity of 0.94 or more,397021234
 202610,502,United States,390130,Ethylenevinyl acetate copolymers,12008431
-202610,502,United States,390140,"Ethylenealphaolefin copolymers, having a specific gravity of less than 0.94",784218954
+202610,502,United States,390140,"Ethylenealphaolefin copolymers, having a specific gravity of less than 0.94",784262172
 202610,502,United States,390190,"Polymers of ethylene, in primary forms (excluding polyethylene and ethylene-vinyl acetate copolymers)",106528912
 202610,502,United States,390210,Polypropylene,18689250
 202610,502,United States,390220,Polyisobutylene,9759397
@@ -880,7 +880,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,390610,"Polymethyl methacrylate"",in primary forms""",2196569
 202610,502,United States,390690,"Acrylic polymers, in primary forms (excluding polymethyl methacrylate"")""",86545196
 202610,502,United States,390710,Polyacetals,70459758
-202610,502,United States,390729,"Other polyethers, in primary forms",76433878
+202610,502,United States,390729,"Other polyethers, in primary forms",76385114
 202610,502,United States,390730,Epoxide resins,11485914
 202610,502,United States,390740,Polycarbonates,7984182
 202610,502,United States,390750,Alkyd resins,18583
@@ -899,7 +899,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,390950,"Polyurethanes,in primary forms",40535666
 202610,502,United States,391000,Silicones in primary forms,120317651
 202610,502,United States,391110,"Petroleum resins, coumarone, indene or coumaroneindene resins and polyterpenes",8129635
-202610,502,United States,391190,"Polysulphides, polysulphones and other polymers and prepolymers produced by chemical synthesis, nes, in primary forms",73690787
+202610,502,United States,391190,"Polysulphides, polysulphones and other polymers and prepolymers produced by chemical synthesis, nes, in primary forms",73739551
 202610,502,United States,391211,"Nonplasticised cellulose acetates,in primary forms",114715463
 202610,502,United States,391212,"Plasticised cellulose acetates,in primary forms",335988
 202610,502,United States,391231,"Carboxymethylcellulose and its salts,in primary forms",6225
@@ -918,7 +918,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,391731,"Flexible tubes, pipes and hoses, having a minimum burst pressure of 27.6 Mpa",15498818
 202610,502,United States,391732,"Other plastic tubes, not reinforced or otherwise combined with other materials,without fittings",47344456
 202610,502,United States,391733,"Other plastic tubes, not reinforced or otherwise combined with other materials,with fittings",3051388
-202610,502,United States,391739,"Flexible tubes, pipes and hoses, of plastics, reinforced or otherwise combined with other materials (excluding those with a burst pressure of ≥ 27,6 MPa)",13116642
+202610,502,United States,391739,"Flexible tubes, pipes and hoses, of plastics, reinforced or otherwise combined with other materials (excluding those with a burst pressure of ≥ 27,6 MPa)",13116627
 202610,502,United States,391740,"Fittings for tubes, of plastic",26243477
 202610,502,United States,391810,"Wall or floor coverings, of polymers of vinyl chloride",2441198
 202610,502,United States,391890,"Wall or floor coverings, of other plastics",9767120
@@ -977,7 +977,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,400259,"Acrylonitrile-butadiene rubber NBR"",in primary forms or in plates,sheets or strip (excluding latex)""",5112495
 202610,502,United States,400260,Isoprene rubber (IR),550968
 202610,502,United States,400270,Ethylenepropylenenonconjugated diene rubber (EPDM),6572486
-202610,502,United States,400299,"Synthetic rubber and factice derived from oils, in primary forms or in plates, sheets or strip (excluding latex, styrene-butadiene rubber SBR"",carboxylated styrene-butadiene rubber ""XSBR"",butadiene rubber ""BR"",isobutylene isoprene rubber ""IIR"",halo-isobutene-isoprene rubber ""CIIR"" or ""BIIR"",chloroprene rubber ""CR"",acrylonitrile-butadiene rubber ""NBR"",isoprene rubber ""IR"" and non-conjugated ethylene-propylene diene rubber ""EPDM"")""",39210444
+202610,502,United States,400299,"Synthetic rubber and factice derived from oils, in primary forms or in plates, sheets or strip (excluding latex, styrene-butadiene rubber SBR"",carboxylated styrene-butadiene rubber ""XSBR"",butadiene rubber ""BR"",isobutylene isoprene rubber ""IIR"",halo-isobutene-isoprene rubber ""CIIR"" or ""BIIR"",chloroprene rubber ""CR"",acrylonitrile-butadiene rubber ""NBR"",isoprene rubber ""IR"" and non-conjugated ethylene-propylene diene rubber ""EPDM"")""",39194258
 202610,502,United States,400510,"Compounded rubber with carbon black or silica, unvulcanized",1308841
 202610,502,United States,400520,Solutions of unvulcanized compounded rubber; dispersions other than those of subheading 4005.10,184093
 202610,502,United States,400591,"Compounded rubber, unvulcanised, in the form of plates, sheets or strip",3132846
@@ -992,9 +992,9 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,400912,"Tubes, pipes and hoses, of vulcanised rubber (excluding hard rubber), not reinforced or otherwise combined with other materials, with fittings",1294601
 202610,502,United States,400921,"Tubes, pipes and hoses, of vulcanised rubber (excluding hard rubber), reinforced or otherwise combined only with metal, without fittings",2002222
 202610,502,United States,400922,"Tubes, pipes and hoses, of vulcanised rubber (excluding hard rubber), reinforced or otherwise combined only with metal, with fittings",3810701
-202610,502,United States,400931,"Tubes, pipes and hoses, of vulcanised rubber (excluding hard rubber), reinforced or otherwise combined only with textile materials, without fittings",18081975
+202610,502,United States,400931,"Tubes, pipes and hoses, of vulcanised rubber (excluding hard rubber), reinforced or otherwise combined only with textile materials, without fittings",18081974
 202610,502,United States,400932,"Tubes, pipes and hoses, of vulcanised rubber (excluding hard rubber), reinforced or otherwise combined only with textile materials, with fittings",2873699
-202610,502,United States,400941,"Tubes, pipes and hoses, of vulcanised rubber (excluding hard rubber), reinforced or otherwise combined with materials other than metal or textile materials, without fittings",4714701
+202610,502,United States,400941,"Tubes, pipes and hoses, of vulcanised rubber (excluding hard rubber), reinforced or otherwise combined with materials other than metal or textile materials, without fittings",4714699
 202610,502,United States,400942,"Tubes, pipes and hoses, of vulcanised rubber (excluding hard rubber), reinforced or otherwise combined with materials other than metal or textile materials, with fittings",794593
 202610,502,United States,401012,"Conveyor belts or belting, of vulcanised rubber, reinforced only with textile materials",2351564
 202610,502,United States,401019,"Conveyor belts or belting, of vulcanised rubber (excluding reinforced only with metal or only with textile materials)",127599
@@ -1020,10 +1020,10 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,401610,"Articles of cellular rubber, of valcanized rubber",2489963
 202610,502,United States,401691,"Floor coverings and mats, of valcanized rubber",213506
 202610,502,United States,401692,"Erasers, of valcanized rubber",199
-202610,502,United States,401693,"Gaskets, washers and other seals,of valcanized rubber",100711229
+202610,502,United States,401693,"Gaskets, washers and other seals,of valcanized rubber",100710916
 202610,502,United States,401694,"Boat or dock fenders, whether or not inflatable, of valcanized rubber",2198
 202610,502,United States,401695,"Other inflatable articles, of valcanized rubber",1028878
-202610,502,United States,401699,"Articles of vulcanised rubber (excluding hard rubber), n.e.s",52556036
+202610,502,United States,401699,"Articles of vulcanised rubber (excluding hard rubber), n.e.s",52572222
 202610,502,United States,401700,"Hard rubber (for example, ebonite) in all forms, including waste and scrap; articles of hard rubber",320632
 202610,502,United States,410120,"Whole hides and skins, unsplit, of a weight per skin not exceeding  8 kg when simply dried, 10 kg when drysalted, or 16 kg when  fresh, wetsalted or otherwise preserved",230693
 202610,502,United States,410150,"Whole hides and skins, of a weight exceeding 16 kg",136697700
@@ -1058,7 +1058,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,420321,"Gloves of lather or of composition leather, specially designed for use in sports",9504
 202610,502,United States,420329,"Gloves, mittens and mitts, of leather or composition leather (excluding special sports gloves)",5077
 202610,502,United States,420330,"Belts and bandoliers,of lather or composition leather",453080
-202610,502,United States,420500,Other articles of leather or of composition leather,2441874
+202610,502,United States,420500,Other articles of leather or of composition leather,2353402
 202610,502,United States,430219,"Other tanned or dressed furskins, whole, with or without heads, tails or paws, not assembled",1522
 202610,502,United States,430310,Articles of apparel and clothing accessories,452285
 202610,502,United States,430390,"Articles of furskin (excluding articles of apparel, clothing accessories and goods of chapter 95, e.g. toys, games and sports equipment)",1290
@@ -1231,8 +1231,8 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,520859,"Woven fabrics of cotton, containing ≥ 85% cotton by weight and weighing ≤ 200 g/m2, printed",727
 202610,502,United States,520911,"Plain woven fabrics of cotton, containing ≥ 85% cotton by weight and weighing ＞ 200 g/m2, unbleached",332
 202610,502,United States,520921,"Plain woven fabrics of cotton, containing ≥ 85% cotton by weight and weighing ＞ 200 g/m2, bleached",403
-202610,502,United States,520929,"Woven fabrics of cotton, containing ≥ 85% cotton by weight and weighing ＞ 200 g/m2, bleached (excluding those in three-thread or four-thread twill, incl. cross twill, and plain woven fabrics)",937
-202610,502,United States,520931,"Plain woven fabrics of cotton, containing ≥ 85% cotton by weight and weighing ＞ 200 g/m2, dyed",150869
+202610,502,United States,520929,"Woven fabrics of cotton, containing ≥ 85% cotton by weight and weighing ＞ 200 g/m2, bleached (excluding those in three-thread or four-thread twill, incl. cross twill, and plain woven fabrics)",162
+202610,502,United States,520931,"Plain woven fabrics of cotton, containing ≥ 85% cotton by weight and weighing ＞ 200 g/m2, dyed",151644
 202610,502,United States,520932,"Woven fabrics of cotton, containing ≥ 85% cotton by weight and weighing ＞ 200 g/m2, in three-thread or four-thread twill, incl. cross twill, dyed",405777
 202610,502,United States,520939,"Woven fabrics of cotton, containing ≥ 85% cotton by weight and weighing ＞ 200 g/m2, dyed (excluding those in three-thread or four-thread twill, incl. cross twill, and plain woven fabrics)",813
 202610,502,United States,520941,"Plain woven fabrics of cotton, containing ≥ 85% cotton by weight and weighing ＞ 200 g/m2, made of yarn of different colours",16937
@@ -1284,12 +1284,11 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,540761,"Woven fabrics, containing 85% or more by weight of nontextured polyester filaments",51780
 202610,502,United States,540769,"Woven fabrics of yarn containing ≥ 85% by weight of mixtures of textured and non-textured polyester filaments, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm",2004889
 202610,502,United States,540771,"Woven fabrics of yarn containing ≥ 85% synthetic filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, untreated or not further treated than bleached",891
-202610,502,United States,540772,"Woven fabrics of yarn containing ≥ 85% synthetic filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, dyed",62985
+202610,502,United States,540772,"Woven fabrics of yarn containing ≥ 85% synthetic filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, dyed",65124
 202610,502,United States,540773,"Woven fabrics of yarn containing ≥ 85% synthetic filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, made of yarn of different colours",150782
-202610,502,United States,540774,"Woven fabrics of yarn containing ≥ 85% synthetic filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, printed",2139
 202610,502,United States,540781,"Woven fabrics of yarn containing predominantly, but ＜ 85% synthetic filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, mixed principally or solely with cotton, unbleached or bleached",7106
 202610,502,United States,540792,"Woven fabrics of yarn containing predominantly, but ＜ 85% synthetic filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, dyed, other than those mixed principally or solely with cotton",435
-202610,502,United States,540793,"Woven fabrics of yarn containing predominantly, but ＜ 85% synthetic filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, made of yarn of different colours, other than those mixed principally or solely with cotton",12182
+202610,502,United States,540793,"Woven fabrics of yarn containing predominantly, but ＜ 85% synthetic filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, made of yarn of different colours, other than those mixed principally or solely with cotton",9198
 202610,502,United States,540810,"Woven fabrics of high-tenacity viscose yarn, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm",127
 202610,502,United States,540822,"Woven fabrics of yarn containing ≥ 85% artificial filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, dyed",1425
 202610,502,United States,540832,"Woven fabrics of yarn containing predominantly, but ＜ 85% artificial filament by weight, incl. monofilament of ≥ 67 decitex and a maximum diameter of ≤ 1 mm, dyed",18425
@@ -1312,7 +1311,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,551090,"Yarn containing predominantly, but ＜ 85% artificial staple fibres by weight, other than that mixed principally or solely with cotton, wool or fine animal hair (excluding sewing thread and yarn put up for retail sale)",2840
 202610,502,United States,551211,"Woven fabrics containing ≥ 85% polyester staple fibres by weight, unbleached or bleached",3581
 202610,502,United States,551219,"Woven fabrics containing ≥ 85% polyester staple fibres by weight, dyed, made of yarn of different colours, or printed",8285211
-202610,502,United States,551229,"Woven fabrics containing ≥ 85% acrylic or modacrylic staple fibres by weight, dyed, made of yarn of different colours or printed",6743858
+202610,502,United States,551229,"Woven fabrics containing ≥ 85% acrylic or modacrylic staple fibres by weight, dyed, made of yarn of different colours or printed",6746842
 202610,502,United States,551299,"Woven fabrics containing ≥ 85% synthetic staple fibres by weight, dyed, made of yarn of different colours or printed (excluding those of acrylic, modacrylic or polyester staple fibres)",40162
 202610,502,United States,551329,"Woven fabrics containing predominantly, but ＜ 85% synthetic staple fibres by weight, mixed principally or solely with cotton and weighing ≤ 170 g/m2, dyed (excluding those of polyester staple fibres)",73
 202610,502,United States,551419,"Woven fabrics containing predominantly, but ＜ 85% synthetic staple fibres by weight, mixed principally or solely with cotton and weighing ＞ 170 g/m2, unbleached or bleached (excluding those of plain woven polyester staple fibres and polyester staple fibres in three-thread or four-thread twill, incl. cross twill)",237
@@ -1867,7 +1866,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,722220,"Other bars and rods of stainless steel, not further worked than cold-formed or cold-finished",36660308
 202610,502,United States,722230,"Other bars and rods of stainless steel, cold-formed or cold-finished and further worked, or not further worked than forged, or forged, or hot-formed by other means and further worked, n.e.s.",281593
 202610,502,United States,722240,"Angles, shapes and sections of stainless steel, n.e.s.",727481
-202610,502,United States,722300,Wire of stainless steel,5594552
+202610,502,United States,722300,Wire of stainless steel,5594551
 202610,502,United States,722530,"Flat-rolled products of high-speed steel, of a width of ≥ 600 mm, hot-rolled or cold-rolled cold-reduced""""",366506
 202610,502,United States,722540,"Flat-rolled products of alloy steel other than stainless, of a width of ≥ 600 mm, not further worked than hot-rolled, in coils (excluding products of silicon-electrical steel)",697340
 202610,502,United States,722550,"Flat-rolled products of alloy steel other than stainless, of a width of ≥ 600 mm, not further worked than hot-rolled, not in coils (excluding products of silicon-electrical steel)",25250
@@ -1904,7 +1903,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,730721,Flanges of stainless steel (excluding cast products),4732218
 202610,502,United States,730722,"Threaded elbows, bends and sleeves of stainless steel (excluding cast products)",3233541
 202610,502,United States,730723,Butt welding tube or pipe fittings of stainless steel (excluding cast products),236534
-202610,502,United States,730729,"Tube or pipe fittings of stainless steel (excluding cast products, flanges, threaded elbows, bends and sleeves and butt weldings fittings)",56903139
+202610,502,United States,730729,"Tube or pipe fittings of stainless steel (excluding cast products, flanges, threaded elbows, bends and sleeves and butt weldings fittings)",56911390
 202610,502,United States,730791,Flanges of iron or steel (excluding cast or stainless products),687379
 202610,502,United States,730792,"Threaded elbows, bends and sleeves, of stainless steel (excluding cast or stainless products)",1690999
 202610,502,United States,730793,"Butt welding fittings of iron or steel (excluding cast iron or stainless steel products, and flanges)",7363
@@ -1938,13 +1937,13 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,731812,Other wood screws,966
 202610,502,United States,731813,Screw hooks and screw rings,98782
 202610,502,United States,731814,Selftapping screws,753298
-202610,502,United States,731815,"Other screws and bolts, whether or not with their nuts or washers",94557185
-202610,502,United States,731816,Nuts,112719324
-202610,502,United States,731819,"Threaded articles, of iron or steel, nes",10864757
+202610,502,United States,731815,"Other screws and bolts, whether or not with their nuts or washers",94515234
+202610,502,United States,731816,Nuts,112631897
+202610,502,United States,731819,"Threaded articles, of iron or steel, nes",10836114
 202610,502,United States,731821,Spring washers and other lock washers,11078894
-202610,502,United States,731822,Other washers,39311538
-202610,502,United States,731823,Rivets,6683937
-202610,502,United States,731824,Cotters and cotterpins,25339699
+202610,502,United States,731822,Other washers,39312608
+202610,502,United States,731823,Rivets,6585592
+202610,502,United States,731824,Cotters and cotterpins,25298226
 202610,502,United States,731829,"Non-threaded articles, of iron or steel",11883470
 202610,502,United States,731940,"Safety pins and other pins of iron or steel, n.e.s.",430513
 202610,502,United States,731990,"Knitting needles, bodkins, crochet hooks, embroidery stilettos and similar articles, for use in the hand, of iron or steel",633227
@@ -1972,7 +1971,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,732611,"Grinding balls and similar articles for mills, of iron or steel, forged or stamped, but not further worked",554
 202610,502,United States,732619,"Articles of iron or steel, forged or stamped, but not further worked, n.e.s. (excluding grinding balls and similar articles for mills)",10582122
 202610,502,United States,732620,"Articles of iron or steel wire, n.e.s.",1718018
-202610,502,United States,732690,"Articles of iron or steel, n.e.s. (excluding cast articles or articles of iron or steel wire)",172867691
+202610,502,United States,732690,"Articles of iron or steel, n.e.s. (excluding cast articles or articles of iron or steel wire)",172851829
 202610,502,United States,740322,Coppertinbasealloys(bronze),358683
 202610,502,United States,740329,Othercopperalloys(otherthanmasteralloysofheading74.05),1776704
 202610,502,United States,740400,Copper waste and scrap.,326026919
@@ -2020,19 +2019,19 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,750712,Tubes and pipes of nickel alloys,21184158
 202610,502,United States,750720,"Tube or pipe fittings, of nickel",4082103
 202610,502,United States,750810,"Cloth, grill, netting and fencing, of nickel wire",740984
-202610,502,United States,750890,"Articles of nickel, n.e.s.",89826951
+202610,502,United States,750890,"Articles of nickel, n.e.s.",89823533
 202610,502,United States,760110,"Aluminium, not alloyed",15
 202610,502,United States,760200,Aluminium waste and scrap.,253687542
 202610,502,United States,760310,"Powders of aluminium, of non-lamellar structure",3014991
 202610,502,United States,760320,"Powders of aluminium, of lamellar structure, and flakes of aluminium",135
 202610,502,United States,760410,"Bars, rods and profiles, of non-alloy aluminium, n.e.s.",3024
 202610,502,United States,760421,"Hollow profiles of aluminium alloys, n.e.s.",5985234
-202610,502,United States,760429,"Bars, rods and solid profiles, of aluminium alloys, n.e.s.",40386983
+202610,502,United States,760429,"Bars, rods and solid profiles, of aluminium alloys, n.e.s.",39625762
 202610,502,United States,760519,"Wire of non-alloy aluminium, with a maximum cross-sectional dimension of ≤ 7 mm",283309
 202610,502,United States,760521,"Wire of aluminium alloys, with a maximum cross-sectional dimension of ＞ 7 mm",102484
 202610,502,United States,760529,"Wire, of aluminium alloys, having a maximum cross-sectional dimension of ≤ 7 mm",1251146
 202610,502,United States,760611,"Plates, sheets and strip, of non-alloy aluminium, of a thickness exceeding 0.2 mm, square or rectangular",29379
-202610,502,United States,760612,"Plates, sheets and strip, of aluminium alloys, of a thickness exceeding 0.2 mm, square or rectangular",68996755
+202610,502,United States,760612,"Plates, sheets and strip, of aluminium alloys, of a thickness exceeding 0.2 mm, square or rectangular",69757976
 202610,502,United States,760691,"Plates, sheets and strip, of non-alloy aluminium, of a thickness exceeding 0.2 mm",11970
 202610,502,United States,760692,"Plates, sheets and strip, of aluminium alloys, of a thickness exceeding 0.2 mm , other",483059
 202610,502,United States,760711,"Aluminium foil, not backed, rolled but not further worked, of a thickness not exceeding 0.2 mm. (excluding stamping foils of heading 3212, and foil made up as christmas tree decorating material)",1209997
@@ -2082,7 +2081,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,810590,"Articles of cobalt, n.e.s.",15397805
 202610,502,United States,810690,"Bismuth content of 99% or less by weight Bismuth and its products, including waste and scrap",333452
 202610,502,United States,810820,Unwrought titanium; powders,2055019
-202610,502,United States,810890,"Articles of titanium, nes",157499707
+202610,502,United States,810890,"Articles of titanium, nes",157268296
 202610,502,United States,810999,Other wrought zirconium and zirconium products,40379
 202610,502,United States,811010,Unwrought antimony; powders,2714
 202610,502,United States,811100,"Manganese and articles thereof, including waste and scrap",1625
@@ -2178,7 +2177,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,830710,"Flexible tubing of iron or steel, with or without fittings",18223345
 202610,502,United States,830790,"Flexible tubing of base metal other than iron or steel, with or without fittings",1060370
 202610,502,United States,830810,"Hooks, eyes and eyelets, of base metal, of a kind used for clothing, footwear, awnings, handbags, travel goods or other made-up articles",1348257
-202610,502,United States,830820,"Tubular or bifurcated rivets, of base metal",11440097
+202610,502,United States,830820,"Tubular or bifurcated rivets, of base metal",10952304
 202610,502,United States,830890,"Clasps, frames with clasps without locks, buckles and buckle-clasps, of base metal, for clothing, footwear, handbags, travel goods or other made-up articles, incl. parts of articles of heading 8308, of base metal (excluding hooks, eyes, eyelets and tubular or bifurcated rivets)",2052973
 202610,502,United States,830990,"Stoppers, caps and lids, incl. screw caps and pouring stoppers, capsules for bottles, threaded bungs, bung covers, seals and other packing accessories of base metal (excluding crow corks)",4904040
 202610,502,United States,831000,"Signplates, nameplates, addressplates and similar plates, numbers, letters and other symbols, of base metal, excluding  those of heading 9405",2465506
@@ -2219,13 +2218,13 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,841280,"Engines and motors (excluding steam turbines, internal combustion piston engine, hydraulic turbines, water wheels, gas turbines, reaction engines, hydraulic power engines and motors, pneumatic power engines and motors and electric motors)",2771296
 202610,502,United States,841290,"Parts of non-electrical engines and motors, n.e.s.",18443174
 202610,502,United States,841311,"Pumps for dispensing fuel or lubricants, of the type used in fillingstations or in garages",313522
-202610,502,United States,841319,"Pumps for liquids, fitted or designed to be fitted with a measuring device (excluding pumps for dispensing fuel or lubricants, of the type used in filling stations or in garages)",7551567
+202610,502,United States,841319,"Pumps for liquids, fitted or designed to be fitted with a measuring device (excluding pumps for dispensing fuel or lubricants, of the type used in filling stations or in garages)",7579438
 202610,502,United States,841320,"Hand pumps, other than those of subheading 8413.11 or 8413.19",2761464
 202610,502,United States,841330,"Fuel, lubricating or cooling medium pumps for internal combustion piston engines",20241631
 202610,502,United States,841350,Other reciprocating positive displacement pumps,94788707
 202610,502,United States,841360,Other rotary positive displacement pumps,49428280
 202610,502,United States,841370,Other centrifugal pumps,81455099
-202610,502,United States,841381,"Pumps for liquids, power-driven (excluding those of subheading 8413.11 and 8413.19, fuel, lubricating or cooling medium pumps for internal combustion piston engine, concrete pumps, general reciprocating or rotary positive displacement pumps and centrifugal pumps of all kinds)",2661958
+202610,502,United States,841381,"Pumps for liquids, power-driven (excluding those of subheading 8413.11 and 8413.19, fuel, lubricating or cooling medium pumps for internal combustion piston engine, concrete pumps, general reciprocating or rotary positive displacement pumps and centrifugal pumps of all kinds)",2634087
 202610,502,United States,841391,"Parts of pumps for liquids, n.e.s.",62195190
 202610,502,United States,841392,"Parts of liquid elevators, n.e.s.",29702
 202610,502,United States,841410,Vacuum pumps,17512627
@@ -2285,12 +2284,12 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,842389,Weighing machinery of a maximum weighing capacity ＞ 5.000 kg,661941
 202610,502,United States,842390,"Weighing machine weights of all kinds; parts of weighing machinery, n.e.s.",177302
 202610,502,United States,842410,"Fire extinguishers, whether or not charged",14587803
-202610,502,United States,842420,Spray guns and similar appliances,6186266
+202610,502,United States,842420,Spray guns and similar appliances,6179168
 202610,502,United States,842430,Steam or sand blasting machines and similar jet projecting machines,305945
 202610,502,United States,842449,Agricultural or horticultural sprayers (excl. portable),108529
 202610,502,United States,842482,"Agricultural or horticultural mechanical appliances, whether or not hand-operated, for projecting or dispersing liquids or powders (excl. sprayers)",81113
 202610,502,United States,842489,"Mechanical appliances, whether or not hand-operated, for projecting, dispersing or spraying liquids or powders, n.e.s.",20353383
-202610,502,United States,842490,"Parts of fire extinguishers, spray guns and similar appliances, steam or sand blasting machines and similar jet projecting machines and machinery and apparatus for projecting, dispersing or spraying liquids or powders, n.e.s.",37394971
+202610,502,United States,842490,"Parts of fire extinguishers, spray guns and similar appliances, steam or sand blasting machines and similar jet projecting machines and machinery and apparatus for projecting, dispersing or spraying liquids or powders, n.e.s.",37402069
 202610,502,United States,842511,"Pulley tackle and hoists, powered by electric motor (other than skip hoists or hoists of a kind used for raising vehicles)",942624
 202610,502,United States,842519,"Pulley tackle and hoists (other than skip hoists or hoists of a kind used for raising vehicles), non-powered by electric motor",1875092
 202610,502,United States,842531,Winches and capstans powered by electric motor,1777326
@@ -2351,7 +2350,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,844332,"Other, capable of connecting to an automatic data processing machine or to a network",2988364
 202610,502,United States,844339,"Printers, copying machines and facsimile machines, whether or not combined (excluding those capable of connecting to an automatic data processing machine or to a network and printing machinery used for printing by means of plates, cylinders and other printing components of heading 8442)",83197
 202610,502,United States,844391,"Parts and accessories of printing machinery used for printing by means of plates, cylinders and other printing components of heading 84.42",6425216
-202610,502,United States,844399,"Parts and accessories of printers, copying machines and facsimile machines, n.e.s. (excluding of printing machinery used for printing by means of plates, cylinders and other printing components of heading 8443)",53735175
+202610,502,United States,844399,"Parts and accessories of printers, copying machines and facsimile machines, n.e.s. (excluding of printing machinery used for printing by means of plates, cylinders and other printing components of heading 8443)",53733688
 202610,502,United States,844820,Parts and accessories of machines of heading 84.44 or of their auxiliary machinery,6763
 202610,502,United States,844833,"Spindles, spindle flyers, spinning rings and ring travellers",115859
 202610,502,United States,844839,"Parts and accessories of machines of heading 8445, n.e.s.",293776
@@ -2395,7 +2394,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,846694,"Parts and accessories for machine tools for working metal without removing material, nes",7378162
 202610,502,United States,846711,Rotary type (including combined rotary-percussion),930400
 202610,502,United States,846719,"Pneumatic tools for working in the hand, non-rotary type",1150741
-202610,502,United States,846721,"Drills of all kinds for working in the hand, with self-contained electric motor",39313
+202610,502,United States,846721,"Drills of all kinds for working in the hand, with self-contained electric motor",40813
 202610,502,United States,846722,"Saws for working in the hand, with self-contained electric motor",1020473
 202610,502,United States,846729,"Electromechanical tools for working in the hand, with self-contained electric motor (excluding saws and drills)",1629782
 202610,502,United States,846781,"Chain saws, with self-contained electric motor",105231
@@ -2442,7 +2441,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,847979,Passenger boarding bridges (excluding of a kind used in airports),63750
 202610,502,United States,847981,"Machinery for treating metal, incl. electric wire coil-winders, n.e.s. (excluding industrial robots, furnaces, dryers, spray guns and the like, high-pressure cleaning equipment and other jet cleaners, rolling millls or machines, machine tools and rope or cable-making machines)",2540437
 202610,502,United States,847982,"Mixing, kneading, crushing, grinding, screening, sifting, homogenising, emulsifying or stirring machines",5170396
-202610,502,United States,847989,"Machines and mechanical appliances, n.e.s.",193140688
+202610,502,United States,847989,"Machines and mechanical appliances, n.e.s.",193174423
 202610,502,United States,847990,"Parts of machines and mechanical appliances, n.e.s.",70634430
 202610,502,United States,848020,Mould bases,52097
 202610,502,United States,848030,Moulding patterns,62385
@@ -2456,8 +2455,8 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,848120,Valves for oleohydraulic or pneumatic transmissions,84929282
 202610,502,United States,848130,Check (nonreturn) valves,58488182
 202610,502,United States,848140,Safety or relief valves,29531538
-202610,502,United States,848180,"Appliances for pipes, boiler shells, tanks, vats or the like (excluding pressure-reducing valves, valves for the control of pneumatic power transmission, check non-return"" valves and safety or relief valves)""",516377780
-202610,502,United States,848190,"Parts of valves and similar articles for pipes, boiler shells, tanks, vats or the like, n.e.s.",103532272
+202610,502,United States,848180,"Appliances for pipes, boiler shells, tanks, vats or the like (excluding pressure-reducing valves, valves for the control of pneumatic power transmission, check non-return"" valves and safety or relief valves)""",516360403
+202610,502,United States,848190,"Parts of valves and similar articles for pipes, boiler shells, tanks, vats or the like, n.e.s.",103539883
 202610,502,United States,848210,Ball bearings,67085659
 202610,502,United States,848220,"Tapered roller bearings, including cone and tapered roller assemblies",18326180
 202610,502,United States,848230,Spherical roller bearings,321623
@@ -2466,7 +2465,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,848280,"Other, including combined ball/roller bearings",5698022
 202610,502,United States,848291,"Balls, needles and rollers",1972470
 202610,502,United States,848299,"Parts of ball or roller bearings (excluding balls, needles and rollers), n.e.s.",10726811
-202610,502,United States,848310,Transmission shafts (including cam shafts and crank shafts) and cranks,127205892
+202610,502,United States,848310,Transmission shafts (including cam shafts and crank shafts) and cranks,127211192
 202610,502,United States,848320,"Bearing housings, incorporating ball or roller bearings",3670282
 202610,502,United States,848330,"Bearing housings, not incorporating ball or roller bearings; plain shaft bearings",71866266
 202610,502,United States,848340,"Gears and gearing, other than toothed wheels, chain sprockets and other transmission elements presented separately; ball or roller screws; gear boxes and other speed changers, including torque converters",87984067
@@ -2509,7 +2508,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,850431,Transformers having a power handling capacity not exceeding 1kVA,9449252
 202610,502,United States,850432,Transformers having a power handling capacity exceeding 1kVA but not exceeding 16kVA,3358999
 202610,502,United States,850433,Transformers having a power handling capacity exceeding 16kVA but not exceeding 500kVA,6115257
-202610,502,United States,850440,Static converters,642409536
+202610,502,United States,850440,Static converters,642143432
 202610,502,United States,850450,Other inductors,6027088
 202610,502,United States,850490,"Parts of electrical transformers and inductors, n.e.s.",18305529
 202610,502,United States,850511,"Permanent magnets of metal and articles intended to become permanent magnets after magnetization (excluding chucks, clamps and similar holding devices)",1972032
@@ -2576,7 +2575,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,851713,Smartphones,3725
 202610,502,United States,851714,Other telephones for cellular networks or for other wireless networks,40171
 202610,502,United States,851718,Telephone sets (excluding line telephone sets with cordless handsets and telephones for cellular networks or for other wireless networks),1896095
-202610,502,United States,851762,"Machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus",75799959
+202610,502,United States,851762,"Machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus",75756795
 202610,502,United States,851769,"Apparatus for the transmission or reception of voice, images or other data, incl. apparatus for communication in a wired or wireless network [such as a local or wide area network] (excluding telephone sets, telephones for cellular networks or for other wireless networks, base stations, apparatus for the reception, conversion and transmission or regeneration of voice, images or other data, and transmission or reception apparatus of heading 8443, 8525, 8527 or 8528)",2348228
 202610,502,United States,851771,Aerials and aerial reflectors of all kinds; parts suitable for use therewith,20206499
 202610,502,United States,851779,Parts of heading 85.17,77348757
@@ -2610,12 +2609,11 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,852692,Radio remote control apparatus,945650
 202610,502,United States,852721,"Radio-broadcast receivers not capable of operating without an external source of power, of a kind used in motor vehicles, combined with sound recording or reproducing apparatus",20734
 202610,502,United States,852792,"Radio-broadcast receivers, for mains operation only, not combined with sound recording or reproducing apparatus but combined with a clock (excluding those of a kind used in motor vehicles)",1549
-202610,502,United States,852852,"Monitors capable of directly connecting to and designed for use with an automatic data processing machine of heading 8471 (excl. CRT, with TV receiver)",2596787
+202610,502,United States,852852,"Monitors capable of directly connecting to and designed for use with an automatic data processing machine of heading 8471 (excl. CRT, with TV receiver)",2601475
 202610,502,United States,852859,"Monitors, not incorporating television reception apparatus (excluding with cathode ray tube and those of a kind solely or principally used in an automatic data-processing machine of heading 8471)",15115565
 202610,502,United States,852862,Projectors capable of directly connecting to and designed for use with an automatic data processing machine of heading 8471 (excl. with TV receiver),6763
 202610,502,United States,852869,"Projectors, not incorporating television reception apparatus (excluding of a kind solely or principally used in an automatic data-processing machine of heading 8471)",810181
 202610,502,United States,852871,"Reception apparatus for television, whether or not incorporating radio-broadcast receivers or sound or video recording or reproducing apparatus, not designed to incorporate a video display or screen",55455
-202610,502,United States,852872,"Reception apparatus for television, colour, whether or not incorporating radio-broadcast receivers or sound or video recording or reproducing apparatus, designed to incorporate a video display or screen",4688
 202610,502,United States,852910,"Aerials and aerial reflectors of all kinds; parts suitable for use therewith, of headings 85.25 to 85.28.",23693947
 202610,502,United States,852990,Parts for devices of heading 85.24-85.28,46417409
 202610,502,United States,853010,"Electrical signalling, safety or traffic control equipment for railways or tramways (excluding mechanical or electromechanical equipment of heading 8608)",260519
@@ -2646,20 +2644,20 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,853530,"Isolating switches and make-and-break switches, for a voltage ＞ 1000 V",797820
 202610,502,United States,853540,"Lightning arresters, voltage limiters and surge suppressors, for a voltage ＞ 1000 V",306240
 202610,502,United States,853590,"Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits, for a voltage ＞ 1000 V (excluding fuses, automatic circuit breakers, isolating switches, make-and-break switches, lightning arresters, voltage limiters, surge suppressors and control desks, cabinets, panels etc. of heading 8537)",11256526
-202610,502,United States,853610,Fuses,2157028
+202610,502,United States,853610,Fuses,2148636
 202610,502,United States,853620,Automatic circuit breakers,5282834
-202610,502,United States,853630,Other apparatus for protecting electrical circuits,3708074
+202610,502,United States,853630,Other apparatus for protecting electrical circuits,3843509
 202610,502,United States,853641,For a voltage not exceeding 60 V,10967006
 202610,502,United States,853649,"Other elect relays, 60V＜voltage≤1000V",8917434
-202610,502,United States,853650,Other switches,74625085
+202610,502,United States,853650,Other switches,74677377
 202610,502,United States,853661,Lampholders,456864
-202610,502,United States,853669,Other electrical lamp-holders，voltage≤1000V,24935046
+202610,502,United States,853669,Other electrical lamp-holders，voltage≤1000V,24935101
 202610,502,United States,853670,"Connectors for optical fibres, optical fibre bundles or cables",186713838
-202610,502,United States,853690,Other apparatus,246002828
+202610,502,United States,853690,Other apparatus,245991629
 202610,502,United States,853710,"Boards, cabinets and similar combinations of apparatus for electric control or the distribution of electricity, for a voltage ≤ 1000 V",239065212
 202610,502,United States,853720,"Boards, cabinets and similar combinations of apparatus for electric control or the distribution of electricity, for a voltage ＞ 1000 V",40041230
 202610,502,United States,853810,"Boards, panels, consoles, desks, cabinets and other bases for the goods of heading 85.37, not equipped with their apparatus",1776342
-202610,502,United States,853890,"Other parts suitable for use solely or principally with the apparatus of heading 8535, 8536 or 8537",169492119
+202610,502,United States,853890,"Other parts suitable for use solely or principally with the apparatus of heading 8535, 8536 or 8537",169465926
 202610,502,United States,853910,Sealed beam lamp units,24713
 202610,502,United States,853921,Tungsten halogen filament lamps (excluding sealed beam lamp units),3119317
 202610,502,United States,853922,Filament lamps of a power ≤ 200 W and for a voltage ＞ 100 V (excluding tungsten halogen filament lamps and ultraviolet or infra-red lamps),19587
@@ -2689,7 +2687,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,854159,Other semiconductor devices,7608633
 202610,502,United States,854160,Mounted piezoelectric crystals,126896493
 202610,502,United States,854190,"Parts of diodes, transistors and similar semiconductor devices; photosensitive semiconductor devices, light emitting diodes and mounted piezoelectric crystals, n.e.s.",116861618
-202610,502,United States,854231,"Processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits",16386487274
+202610,502,United States,854231,"Processors and controllers, whether or not combined with memories, converters, logic circuits, amplifiers, clock and timing circuits, or other circuits",16385979793
 202610,502,United States,854232,Memories,1146512920
 202610,502,United States,854233,Amplifiers,2662943717
 202610,502,United States,854239,"Electronic integrated circuits (excluding such as processors, controllers, memories and amplifiers)",8513268906
@@ -2743,7 +2741,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,870830,Brakes and servobrakes; parts thereof,36770379
 202610,502,United States,870840,Gear boxes and parts thereof,38037472
 202610,502,United States,870850,"Driveaxles with differential, whether or not provided with other transmission components, and nondriving axles; parts thereof",64340836
-202610,502,United States,870870,Road wheels and parts and accessories thereof,52907591
+202610,502,United States,870870,Road wheels and parts and accessories thereof,53002614
 202610,502,United States,870880,Suspension systems and parts thereof (including shockabsorbers),14417039
 202610,502,United States,870891,Radiators and parts thereof,2393173
 202610,502,United States,870892,Silencers (mufflers) and exhaust pipes; parts thereof,11388234
@@ -2779,7 +2777,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,900130,Contact lenses,8839253
 202610,502,United States,900140,Spectacle lenses of glass,23670
 202610,502,United States,900150,Spectacle lenses of other materials,4205593
-202610,502,United States,900190,"Lenses, prisms, mirrors and other optical elements, of any material, unmounted (excluding such elements of glass not optically worked, contact lenses and spectacle lenses)",150236056
+202610,502,United States,900190,"Lenses, prisms, mirrors and other optical elements, of any material, unmounted (excluding such elements of glass not optically worked, contact lenses and spectacle lenses)",150220908
 202610,502,United States,900211,"Objective lenses for cameras, projectors or photographic enlargers or reducers",694402
 202610,502,United States,900219,"Objective lenses (excluding for cameras, projectors or photographic enlargers or reducers)",4491134
 202610,502,United States,900220,"Filters, optical, being parts of or fittings for instruments, apparatus and appliances, framed or mounted",6160599
@@ -2787,7 +2785,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,900311,Frames and mountings of plastics,542251
 202610,502,United States,900319,Frames and mountings of other materials,34507
 202610,502,United States,900390,Parts thereof,120112
-202610,502,United States,900410,Sunglasses,46507122
+202610,502,United States,900410,Sunglasses,46492995
 202610,502,United States,900490,"Spectacles, goggles and the like, corrective, protective or other (excluding spectacles for testing eyesight, sunglasses, contact lenses, spectacle lenses and frames and mountings for spectacles)",6289641
 202610,502,United States,900510,Binoculars,1759
 202610,502,United States,900580,"Monoculars, astronomical and other optical telescopes and other astronomical instruments (excluding binoculars, instruments for radio-astronomy and other instruments or apparatus specified elsewhere)",1835
@@ -2831,10 +2829,10 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,901820,Ultraviolet or infrared ray apparatus,77599
 202610,502,United States,901831,"Syringes, with or without needles",17162809
 202610,502,United States,901832,Tubular metal needles and needles for sutures,70471280
-202610,502,United States,901839,"Needles, catheters, cannulae and the like, used in medical, surgical, dental or veterinary sciences (excluding syringes, tubular metal needles and needles for sutures)",154329998
+202610,502,United States,901839,"Needles, catheters, cannulae and the like, used in medical, surgical, dental or veterinary sciences (excluding syringes, tubular metal needles and needles for sutures)",150004468
 202610,502,United States,901849,"Instruments and appliances used in dental sciences, n.e.s.",11525862
 202610,502,United States,901850,Other ophthalmic instruments and appliances,152956014
-202610,502,United States,901890,Other instruments and appliances,516098397
+202610,502,United States,901890,Other instruments and appliances,488898970
 202610,502,United States,901910,Mechanotherapy appliances; massage apparatus; psychological aptitudetesting apparatus,918118
 202610,502,United States,901920,"Ozone therapy, oxygen therapy, aerosol therapy, artificial respiration or other therapeutic respiration apparatus",11113855
 202610,502,United States,902000,"Other breathing appliances and gas masks, excluding protective masks having neither mechanical parts nor replaceable filters.",6730351
@@ -2848,15 +2846,14 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,902190,"Articles and appliances, which are worn or carried, or implanted in the body, to compensate for a defect or disability (excluding artificial parts of the body, complete hearing aids and complete pacemakers for stimulating heart muscles)",141211802
 202610,502,United States,902212,Computed tomography apparatus,337710
 202610,502,United States,902219,"Apparatus based on the use of X-rays (other than for medical, surgical, dental or veterinary uses)",74308468
-202610,502,United States,902229,"Apparatus based on the use of alpha, beta or gamma or other ionising radiations (other than for medical, surgical, dental or veterinary uses)",5967
 202610,502,United States,902230,X-ray tubes,170886106
 202610,502,United States,902290,"X-ray generators other than X-ray tubes, high tension generators, control panels and desks, screens, examination or treatment tables, chairs and the like, and general parts and accessories for apparatus of heading 9022, n.e.s.",74902467
-202610,502,United States,902300,"Instruments, apparatus and models, designed for 90.23 demonstrational purposes (for example, in education or exhibitions), unsuitable for other uses.",8849647
+202610,502,United States,902300,"Instruments, apparatus and models, designed for 90.23 demonstrational purposes (for example, in education or exhibitions), unsuitable for other uses.",8990272
 202610,502,United States,902410,Machines and appliances for testing metals,1451907
 202610,502,United States,902480,Other machines and appliances,41534956
 202610,502,United States,902490,Parts and accessories,3878578
 202610,502,United States,902511,"Liquidfilled, for direct reading",3967
-202610,502,United States,902519,"Thermometers and pyrometers, not combined with other instruments (excluding liquid-filled thermometers for direct reading)",72031124
+202610,502,United States,902519,"Thermometers and pyrometers, not combined with other instruments (excluding liquid-filled thermometers for direct reading)",72031352
 202610,502,United States,902580,"Hydrometers, areometers and similar floating instruments, barometers, hygrometers and psychrometers, whether or not combined with each other or with thermometers",3906464
 202610,502,United States,902590,"Parts and accessories for hydrometers, areometers and similar floating instruments, thermometers, pyrometers, barometers, hygrometers and psychrometers, n.e.s.",14485163
 202610,502,United States,902610,Instruments and apparatus for measuring or checking the flow or level of liquids (excluding meters and regulators),37835731
@@ -2864,9 +2861,9 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,902680,"Instruments or apparatus for measuring or checking variables of liquids or gases, n.e.s.",25574507
 202610,502,United States,902690,"Parts and accessories for instruments and apparatus for measuring or checking the flow, level, pressure or other variables of liquids or gases, n.e.s.",44914019
 202610,502,United States,902710,Gas or smoke analysis apparatus,37877908
-202610,502,United States,902720,Chromatographs and electrophoresis instruments,25337725
+202610,502,United States,902720,Chromatographs and electrophoresis instruments,25302618
 202610,502,United States,902730,"Spectrometers, spectrophotometers and spectrographs using optical radiations (UV, visible, IR)",58884204
-202610,502,United States,902750,"Other instruments and apparatus using optical radiations (UV, visible, IR)",270502601
+202610,502,United States,902750,"Other instruments and apparatus using optical radiations (UV, visible, IR)",270397083
 202610,502,United States,902781,Mass spectrometers,65910116
 202610,502,United States,902789,Other instruments and apparatus,118194367
 202610,502,United States,902790,Microtomes; parts and accessories,172396155
@@ -2877,26 +2874,26 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,902910,"Revolution counters, production counters, taximeters, mileometers, pedometers and the like",500836
 202610,502,United States,902920,Speed indicators and tachometers; stroboscopes,4047641
 202610,502,United States,902990,"Parts and accessories,in heading of 90.29",1976265
-202610,502,United States,903010,Instruments and apparatus for measuring or detecting ionising radiations,46860209
+202610,502,United States,903010,Instruments and apparatus for measuring or detecting ionising radiations,46866176
 202610,502,United States,903020,Oscilloscopes and oscillographs,2935428
 202610,502,United States,903031,Multimeters without a recording device,749234
 202610,502,United States,903032,Multimeters with a recording device,127215
-202610,502,United States,903033,"Instruments and apparatus for measuring or checking voltage, current, resistance or electrical power (other than those for measuring or  checking semiconductor wafers or devices), without recording device (excluding multimeters, and oscilloscopes and oscillographs)",14175884
+202610,502,United States,903033,"Instruments and apparatus for measuring or checking voltage, current, resistance or electrical power (other than those for measuring or  checking semiconductor wafers or devices), without recording device (excluding multimeters, and oscilloscopes and oscillographs)",14176510
 202610,502,United States,903039,"Instruments and apparatus for measuring or checking voltage, current, resistance or electrical power (other than those for measuring or  checking semiconductor wafers or devices), with recording device (excluding multimeters, and oscilloscopes and oscillographs)",7179643
 202610,502,United States,903040,"Other instruments and apparatus, specially designed for telecommunications (for example, crosstalk meters, gain measuring instruments, distortion factor meters, psophometers)",29014739
 202610,502,United States,903082,For measuring or checking semiconductor wafers or devices  (including integrated circuits),62460344
 202610,502,United States,903084,"Instruments and apparatus for measuring or checking electrical quantities, with recording device (excluding appliances specially designed for telecommunications, multimeters, oscilloscopes and oscillographs, and apparatus for measuring or checking semiconductor wafers or devices)",5305229
 202610,502,United States,903089,"Instruments and apparatus for measuring or checking electrical quantities, without recording device, n.e.s.",30913278
-202610,502,United States,903090,Parts and accessories,50230641
+202610,502,United States,903090,Parts and accessories,50021609
 202610,502,United States,903110,Machines for balancing mechanical parts,440
 202610,502,United States,903120,Test benches,9054878
 202610,502,United States,903141,For inspecting semiconductor wafers or devices (including  integrated circuits) or for inspecting photomasks or reticles used in  manufacturing semiconductor devices (including integrated  circuits),878571921
-202610,502,United States,903149,"Optical instruments, appliances and machines for measuring or checking, not elsewhere specified or included in chapter 90",72773141
-202610,502,United States,903180,"Other instruments, appliances and machines",340127882
+202610,502,United States,903149,"Optical instruments, appliances and machines for measuring or checking, not elsewhere specified or included in chapter 90",72948975
+202610,502,United States,903180,"Other instruments, appliances and machines",339651737
 202610,502,United States,903190,"Parts and accessories, in heading of 90.31",119528681
 202610,502,United States,903210,Thermostats,13688167
 202610,502,United States,903220,Manostats,5126214
-202610,502,United States,903281,Hydraulic or pneumatic,14085401
+202610,502,United States,903281,Hydraulic or pneumatic,14017031
 202610,502,United States,903289,"Regulating or controlling instruments and apparatus (excluding hydraulic or pneumatic, manostats, thermostats, and taps, cocks and valves of heading 8481)",347087375
 202610,502,United States,903290,"Parts and accessories for regulating or controlling instruments and apparatus, n.e.s.",47721605
 202610,502,United States,903300,"Parts and accessories (not specified or included elsewhere in this Chapter) for machines, appliances, instruments or apparatus of Chapter 90.",1248838
@@ -2940,7 +2937,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,940179,"Seats, with metal frames (excluding upholstered, swivel seats with variable height adjustments and medical, dental or surgical furniture)",72904
 202610,502,United States,940180,"Seats, n.e.s.",4488684
 202610,502,United States,940191,"Parts of seats,of wood,nes",158242
-202610,502,United States,940199,"Parts of seats,of non-wooden, nes",45043609
+202610,502,United States,940199,"Parts of seats,of non-wooden, nes",45031549
 202610,502,United States,940210,"Dentists', barbers' or similar chairs and parts thereof",40040
 202610,502,United States,940290,"Operating tables, examination tables, and other medical, dental, surgical or veterinary furniture (excluding dentists' or similar chairs, special tables for X-ray examination, and stretchers and litters, incl. trolley-stretchers)",1783998
 202610,502,United States,940310,Metal furniture of a kind used in offices,369502
@@ -2957,7 +2954,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,940429,"Mattresses, fitted with springs or stuffed or internally filled with any material (excluding cellular rubber or plastics, pneumatic or water mattresses and pillows)",2793535
 202610,502,United States,940430,"Sleeping bags, whether or non-electrically heated",1333
 202610,502,United States,940440,"Quilts, bedspreads, eiderdowns and duvets (comforters)",6449
-202610,502,United States,940490,"Articles of bedding and similar furnishing, fitted with springs or stuffed or internally filled with any material or of cellular rubber or plastics (excluding mattress supports, mattresses, sleeping bags, pneumatic or water mattresses and pillows, blankets and covers)",5732932
+202610,502,United States,940490,"Articles of bedding and similar furnishing, fitted with springs or stuffed or internally filled with any material or of cellular rubber or plastics (excluding mattress supports, mattresses, sleeping bags, pneumatic or water mattresses and pillows, blankets and covers)",5666036
 202610,502,United States,940511,"Chandeliers and other electric ceiling or wall lighting fittings,  excluding those of a kind used for lighting public open spaces or  thoroughfares，designed for use solely with light-emitting diode (LED) light  sources",37004
 202610,502,United States,940519,"Other chandeliers and other electric ceiling or wall lighting fittings,  excluding those of a kind used for lighting public open spaces or  thoroughfares",33460
 202610,502,United States,940521,"Electric table, desk, bedside or floor-standing luminaires，designed for use solely with light-emitting diode (LED) light  sources",33188
@@ -2969,7 +2966,7 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,940549,Other electric luminaires and lighting fittings,8112088
 202610,502,United States,940550,Non-electrical luminaires and lighting fittings,17822
 202610,502,United States,940561,"Illuminated signs, illuminated name-plates & the like，designed for use solely with light-emitting diode (LED) light  sources",180953
-202610,502,United States,940569,"Other illuminated signs, illuminated name-plates & the like",434522
+202610,502,United States,940569,"Other illuminated signs, illuminated name-plates & the like",434516
 202610,502,United States,940591,"Parts of lamps and lighting fittings, illuminated signs and nameplates and the like, of glass, n.e.s.",1493730
 202610,502,United States,940592,"Parts of lamps and lighting fittings, illuminated signs and nameplates and the like, of plastics, n.e.s.",2292802
 202610,502,United States,940599,"Parts of lamps and lighting fittings, illuminated signs and nameplates and the like, n.e.s.",1051533
@@ -2990,8 +2987,8 @@ Date of data,Trading partner code,Trading partner,Commodity code,Commodity,Renmi
 202610,502,United States,950639,Golf equipment (excluding balls and complete clubs),1436241
 202610,502,United States,950640,Articles and equipment for table-tennis,1379
 202610,502,United States,950659,"Badminton and similar rackets, whether or not strung (other than tennis rackets and table-tennis bats)",250535
-202610,502,United States,950662,Inflatable balls,12502
-202610,502,United States,950669,"Balls (excluding inflatable, tennis balls, golf balls, and table-tennis balls)",7286
+202610,502,United States,950662,Inflatable balls,16548
+202610,502,United States,950669,"Balls (excluding inflatable, tennis balls, golf balls, and table-tennis balls)",3240
 202610,502,United States,950670,"Ice skates and roller skates, incl. skating boots with skates or rollers attached",145421
 202610,502,United States,950691,"Articles and equipment for general physical exercise, gymnastics or athletics",9299537
 202610,502,United States,950699,Articles and equipment for sport and outdoor games n.e.s; swimming and paddling pools,3013538
