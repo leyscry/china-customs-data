@@ -11,13 +11,13 @@
     "hs4-exp-rmb": 1204,
     "hs4-imp-usd": 1172,
     "hs4-exp-usd": 1204,
-    "hs6-imp-rmb": 4685,
+    "hs6-imp-rmb": 4683,
     "hs6-exp-rmb": 5018,
-    "hs6-imp-usd": 4685,
+    "hs6-imp-usd": 4683,
     "hs6-exp-usd": 5018,
-    "hs8-imp-rmb": 6780,
+    "hs8-imp-rmb": 6777,
     "hs8-exp-rmb": 7763,
-    "hs8-imp-usd": 6780,
+    "hs8-imp-usd": 6777,
     "hs8-exp-usd": 7763,
     "us-hs6-imp-rmb": 3088,
     "us-hs6-exp-rmb": 3859,
@@ -33,13 +33,13 @@
     "hs4-exp-rmb": "3ae4d4ca694cd900",
     "hs4-imp-usd": "f97029bdd8657213",
     "hs4-exp-usd": "7658630afe716e96",
-    "hs6-imp-rmb": "bc5de335f8ee6fc8",
+    "hs6-imp-rmb": "57772fb12f572d49",
     "hs6-exp-rmb": "ea151f13720dad17",
-    "hs6-imp-usd": "163127f5fab225b8",
+    "hs6-imp-usd": "f342241efe9e7ca1",
     "hs6-exp-usd": "c1383656792f51bf",
-    "hs8-imp-rmb": "3d7627716d676d76",
+    "hs8-imp-rmb": "c299113fe4610b02",
     "hs8-exp-rmb": "c49d36142aec5a40",
-    "hs8-imp-usd": "f16e9ee68fd6d77e",
+    "hs8-imp-usd": "b8d13106a296cb46",
     "hs8-exp-usd": "222f879fb5101c7b",
     "us-hs6-imp-rmb": "6d33f6f7a429ad3a",
     "us-hs6-exp-rmb": "07798bfd9b33f9ed",
@@ -71,30 +71,6 @@
   "missing": [],
   "mismatch": [
     {
-      "dataset": "hs6-imp-rmb",
-      "local": 4685,
-      "site": 4683,
-      "why": "行数不一致"
-    },
-    {
-      "dataset": "hs6-imp-usd",
-      "local": 4685,
-      "site": 4683,
-      "why": "行数不一致"
-    },
-    {
-      "dataset": "hs8-imp-rmb",
-      "local": 6780,
-      "site": 6777,
-      "why": "行数不一致"
-    },
-    {
-      "dataset": "hs8-imp-usd",
-      "local": 6780,
-      "site": 6777,
-      "why": "行数不一致"
-    },
-    {
       "dataset": "world-hs2-imp-rmb",
       "local": 6441,
       "site": 6440,
@@ -107,5 +83,5 @@
       "why": "行数不一致"
     }
   ],
-  "checked_at": "2026-12-20T22:50:50+0000"
+  "checked_at": "2026-12-21T09:47:59+0000"
 }
