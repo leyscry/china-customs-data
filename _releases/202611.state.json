@@ -1,6 +1,6 @@
 {
   "month": "202611",
-  "ok": false,
+  "ok": true,
   "checked_site": true,
   "rows": {
     "hs2-imp-rmb": 97,
@@ -58,8 +58,8 @@
     "hs6-imp-rmb": 4675,
     "hs6-exp-rmb": 5035,
     "hs6-imp-usd": 4675,
-    "hs6-exp-usd": -1,
-    "hs8-imp-rmb": -1,
+    "hs6-exp-usd": 5035,
+    "hs8-imp-rmb": 6772,
     "hs8-exp-rmb": 7786,
     "hs8-imp-usd": 6772,
     "hs8-exp-usd": 7786,
@@ -69,19 +69,6 @@
     "world-hs2-exp-rmb": 15622
   },
   "missing": [],
-  "mismatch": [
-    {
-      "dataset": "hs6-exp-usd",
-      "local": 5035,
-      "site": -1,
-      "why": "站点读取失败"
-    },
-    {
-      "dataset": "hs8-imp-rmb",
-      "local": 6772,
-      "site": -1,
-      "why": "站点读取失败"
-    }
-  ],
-  "checked_at": "2026-12-21T08:57:34+0000"
+  "mismatch": [],
+  "checked_at": "2026-12-21T09:17:09+0000"
 }
